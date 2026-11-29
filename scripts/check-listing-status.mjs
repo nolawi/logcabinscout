@@ -1,6 +1,6 @@
 import {readFile,writeFile,mkdir,open,rm,rename}from'node:fs/promises';
 import{execFile}from'node:child_process';import{promisify}from'node:util';
-import{statusFromPage,applyStatusResults}from'./lib/listing-status.mjs';
+import{statusFromPage,applyStatusResults,statusSourceSupported}from'./lib/listing-status.mjs';
 import{buildFeed}from'./lib/build-feed.mjs';import{STATE_NAMES}from'./lib/discovery-schedule.mjs';
 const execute=promisify(execFile),args=process.argv.slice(2);let apply=false,limit=10,days=7,state='',ids=[];
 const usage='npm run listings:status -- [--apply] [--limit 1-100] [--days 0-365] [--state VA] [--id zillow:123 ...]';
@@ -25,7 +25,7 @@ try{
  const cache=new Map(),results=[];let sourceRequests=0;
  for(const row of selected){
   let result;
-  if(!/^https:\/\/www\.zillow\.com\/homedetails\/[^?#]+\/\d+_zpid\/$/.test(row.listingUrl)||!row.id.startsWith('zillow:'))result={status:'unknown',reason:'Source adapter not yet supported'};
+  if(!statusSourceSupported(row))result={status:'unknown',reason:'Source adapter not yet supported'};
   else{
    if(!cache.has(row.listingUrl)){
     sourceRequests++;

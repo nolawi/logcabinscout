@@ -2,8 +2,11 @@
 
 Ask Codex to “check listing statuses” to run the existing command. No scheduler,
 paid API, database, or credentials are needed. The command never deploys the site
-or posts to Instagram. It uses original public Zillow pages, not search snippets.
-Other source types return **unconfirmed** until an adapter is implemented.
+or posts to Instagram. It uses original public listing pages, not search snippets:
+Zillow property pages, and Bright MLS listings on the Funkhouser broker site
+(`www.funkhousergroup.com/property/...`). Other sources, including the three
+Bright MLS homes linked from other broker sites, return **unconfirmed** until an
+adapter is implemented.
 
 ```sh
 # Preview up to ten due records (not attempted in the last seven days):
@@ -25,7 +28,12 @@ There is no automatic retry. Failed attempts are not retried until due, unless
 explicit IDs or `--days 0` are requested. Limits and serial fetching bound traffic;
 identical URLs are fetched only once per run.
 
-Every supported page must match the known Zillow property ID. Supported explicit
+Every supported page must match the known Zillow property ID. A Bright MLS page
+must carry a `RealEstateListing` record for the exact listing URL and a Bright MLS
+number matching the record's `mls:` ID. Its printed status maps as follows: ACT /
+Active to active; Active Under Contract, AUC, PND, or Pending to pending; CLS,
+Closed, or Sold to sold; Withdrawn, Expired, Canceled, or Temp Off Market (or
+their abbreviations) to off market. Coming Soon and anything else stay unconfirmed. Supported explicit
 statuses become `active`, `pending`, `sold`, or `off_market`. FOR_SALE paired with
 an explicit under-contract status becomes pending. Conflicts, unrecognized
 statuses, missing pages, 403s, timeouts, malformed data, and unsupported sources
