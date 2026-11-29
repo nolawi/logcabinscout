@@ -52,3 +52,9 @@ invent a verification token or add one until Google supplies it.
 Search Console and search-engine indexing have not been configured by this code
 change. Indexing and rankings are controlled by search engines. Future source
 pushes remain separate from the site's manual deployment workflow.
+
+## Search Console record
+
+On November 28, 2026, Google verified the domain property through the GoDaddy
+DNS TXT record and reported Success for the submitted sitemap. The verification
+record remains in DNS. Sitemap acceptance does not establish indexing.

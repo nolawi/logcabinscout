@@ -310,3 +310,19 @@ HTTP 200 for the feed, sitemap and robots file. Meta account URLs and the Instag
 The [brand guide](../brand-guide.md) and [exports](../../public/brand/README.md)
 cover the editable cabin mark, horizontal lockup, favicon, circular-crop avatar
 and social preview. Website assets are ready for the next manual release.
+
+### Search verification and content pilot — November 28, 2026
+
+Google Search Console verified the domain via DNS and reported Success for the
+submitted sitemap. GoDaddy displays a November 28, 2027 renewal at $22.99 per year.
+The receipt, auto-renew preference, and Meta account-side URLs remain unverified.
+The new Instagram avatar is live. The profile website link is deferred by the
+owner because Instagram requires its mobile app.
+
+The free discovery CLI could not fetch the West Virginia or Pennsylvania Zillow
+state page. A broker IDX listing confirmed an active log home at 225 Maple Dr,
+Mathias, WV (Bright MLS WVHD2003884). The address and MLS number did not match
+the reviewed catalog, plan, queue or history. The existing caption builder
+produced the same draft on a second pass. The gallery and ready-post workflow
+remain open because the current gallery adapter accepts Zillow only. No queue
+entry or post was created.
