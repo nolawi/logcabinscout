@@ -423,8 +423,12 @@
     {
       "queueId": "courtney-hollow-va",
       "listingId": "mls:VAMA2002994",
-      "state": "publishing",
-      "startedAt": "2026-11-29T18:00:21.217Z"
+      "state": "published",
+      "startedAt": "2026-11-29T18:00:21.217Z",
+      "publishedAt": "2026-11-29T18:01:11.658Z",
+      "mediaId": "18115665035269406",
+      "permalink": "https://www.instagram.com/p/DgVbMSDjTuL/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
