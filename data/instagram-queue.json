@@ -1873,6 +1873,377 @@
           "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8056/1142/0002/805611420002_1440_1080_WM_F1uydxP5cYMeUGf7.jpg"
         }
       ]
+    },
+    {
+      "id": "hunting-ridge-va",
+      "headline": "Ten Wooded Acres Near Winchester",
+      "checkedAt": "2026-11-29T01:21:39.277Z",
+      "listing": {
+        "id": "mls:VAFV2046150",
+        "title": "2456 Hunting Ridge Road",
+        "location": "Winchester, Virginia",
+        "price": 995000,
+        "acreage": 10,
+        "bedrooms": 4,
+        "bathrooms": 3.5,
+        "squareFeet": 4384,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.funkhousergroup.com/property/2456-hunting-ridge-road-winchester-va-22603/112044827/",
+        "photo": {
+          "url": "https://bright-media01.prd.brightmls.com/bright/images/0000/8055/9744/0598/805597440598_1440_1080_WM_W-lBkLpMf39UdnGx.jpg",
+          "sourceUrl": "https://www.funkhousergroup.com/property/2456-hunting-ridge-road-winchester-va-22603/112044827/",
+          "alt": "Exterior of the log home at 2456 Hunting Ridge Road in Winchester, Virginia",
+          "credit": "Bright MLS / Colony Realty",
+          "width": 1440,
+          "height": 960,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-29T01:21:35.948Z"
+      },
+      "caption": "Ten Wooded Acres Near Winchester\n\n2456 Hunting Ridge Road · Winchester, Virginia\n$995,000 · 10 acres\n4 beds · 3.5 baths · 4,384 sq ft\n\nhttps://www.funkhousergroup.com/property/2456-hunting-ridge-road-winchester-va-22603/112044827/\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #VirginiaRealEstate\n\nPhotos: Bright MLS / Colony Realty.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8055/9744/0598/805597440598_1440_1080_WM_W-lBkLpMf39UdnGx.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/dadddd9828725985f931.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/9744/0650/805597440650_1440_1080_WM_bQGODqwvZ5ULbPkR.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/9744/0650/805597440650_1440_1080_WM_bQGODqwvZ5ULbPkR.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8055/9744/1546/805597441546_1440_1080_WM_PWQ1DoYs7VwqXLgX.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8055/9744/1546/805597441546_1440_1080_WM_PWQ1DoYs7VwqXLgX.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/9744/0824/805597440824_1440_1080_WM_rOqDJKs8sDrnLzEt.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/9744/0824/805597440824_1440_1080_WM_rOqDJKs8sDrnLzEt.jpg"
+        }
+      ]
+    },
+    {
+      "id": "frederick-pike-va",
+      "headline": "A Log Cabin Among the Trees",
+      "checkedAt": "2026-11-29T01:21:40.027Z",
+      "listing": {
+        "id": "mls:VAFV2045640",
+        "title": "4694 N Frederick Pike",
+        "location": "Winchester, Virginia",
+        "price": 449900,
+        "acreage": 5,
+        "bedrooms": 3,
+        "bathrooms": 2.5,
+        "squareFeet": 1716,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.funkhousergroup.com/property/4694-n-frederick-pike-winchester-va-22603/111484148/",
+        "photo": {
+          "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/8889/5356/805588895356_1440_1080_WM_1obd9KBfOc0bidGB.jpg",
+          "sourceUrl": "https://www.funkhousergroup.com/property/4694-n-frederick-pike-winchester-va-22603/111484148/",
+          "alt": "Exterior of the log home at 4694 N Frederick Pike in Winchester, Virginia",
+          "credit": "Bright MLS / Realty ONE Group Old Towne",
+          "width": 1440,
+          "height": 960,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-29T01:21:35.948Z"
+      },
+      "caption": "A Log Cabin Among the Trees\n\n4694 N Frederick Pike · Winchester, Virginia\n$449,900 · 5 acres\n3 beds · 2.5 baths · 1,716 sq ft\n\nhttps://www.funkhousergroup.com/property/4694-n-frederick-pike-winchester-va-22603/111484148/\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #VirginiaRealEstate\n\nPhotos: Bright MLS / Realty ONE Group Old Towne.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/8889/5356/805588895356_1440_1080_WM_1obd9KBfOc0bidGB.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/2ab1a40a8493170a29f2.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/8889/4816/805588894816_1440_1080_WM_ZcHW3dgytb11ibA4.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/8889/4816/805588894816_1440_1080_WM_ZcHW3dgytb11ibA4.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/8889/4896/805588894896_1440_1080_WM_SecYzDyxWblN3l6F.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/8889/4896/805588894896_1440_1080_WM_SecYzDyxWblN3l6F.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/8889/5424/805588895424_1440_1080_WM_4mWUQLRAp_6UcGF-.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/8889/5424/805588895424_1440_1080_WM_4mWUQLRAp_6UcGF-.jpg"
+        }
+      ]
+    },
+    {
+      "id": "courtney-hollow-va",
+      "headline": "Thirty-Three Wooded Acres in Madison",
+      "checkedAt": "2026-11-29T01:21:44.852Z",
+      "listing": {
+        "id": "mls:VAMA2002994",
+        "title": "1048 Courtney Hollow Lane",
+        "location": "Madison, Virginia",
+        "price": 815000,
+        "acreage": 33.04,
+        "bedrooms": 3,
+        "bathrooms": 3,
+        "squareFeet": 2296,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.funkhousergroup.com/property/1048-courtney-hollow-lane-madison-va-22727/110373469/",
+        "photo": {
+          "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8054/9425/7128/805494257128_1440_1080_WM_ZGG9D2my_xYOSYka.jpg",
+          "sourceUrl": "https://www.funkhousergroup.com/property/1048-courtney-hollow-lane-madison-va-22727/110373469/",
+          "alt": "Exterior of the log home at 1048 Courtney Hollow Lane in Madison, Virginia",
+          "credit": "Bright MLS / RE/MAX Gateway",
+          "width": 1440,
+          "height": 959,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-29T01:21:35.948Z"
+      },
+      "caption": "Thirty-Three Wooded Acres in Madison\n\n1048 Courtney Hollow Lane · Madison, Virginia\n$815,000 · 33.04 acres\n3 beds · 3 baths · 2,296 sq ft\n\nhttps://www.funkhousergroup.com/property/1048-courtney-hollow-lane-madison-va-22727/110373469/\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #VirginiaRealEstate\n\nPhotos: Bright MLS / RE/MAX Gateway.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8054/9425/7128/805494257128_1440_1080_WM_ZGG9D2my_xYOSYka.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/d08cc52029d46807c1f8.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8054/9425/6240/805494256240_1440_1080_WM_IJe6l5TFoTDoZdRQ.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8054/9425/6240/805494256240_1440_1080_WM_IJe6l5TFoTDoZdRQ.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8055/4113/3690/805541133690_1440_1080_WM_Opwt8k8vpCtx3CU9.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8055/4113/3690/805541133690_1440_1080_WM_Opwt8k8vpCtx3CU9.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/3898/8646/805538988646_1440_1080_WM_qcAEExmzUwp7OJic.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8055/3898/8646/805538988646_1440_1080_WM_qcAEExmzUwp7OJic.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ganders-drive-va",
+      "headline": "A Historic Log Cabin by the Shenandoah",
+      "checkedAt": "2026-11-29T01:21:47.153Z",
+      "listing": {
+        "id": "mls:VAPA2006204",
+        "title": "315 Ganders Drive",
+        "location": "Luray, Virginia",
+        "price": 1790000,
+        "acreage": 24.27,
+        "bedrooms": 4,
+        "bathrooms": 5,
+        "squareFeet": 3596,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.funkhousergroup.com/property/315-ganders-drive-luray-va-22835/101930447/",
+        "photo": {
+          "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8047/6076/9834/804760769834_1440_1080_WM_mbWFMf5JIknfQMSA.jpg",
+          "sourceUrl": "https://www.funkhousergroup.com/property/315-ganders-drive-luray-va-22835/101930447/",
+          "alt": "Exterior of the log home at 315 Ganders Drive in Luray, Virginia",
+          "credit": "Bright MLS / Keller Williams Realty",
+          "width": 1440,
+          "height": 960,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-29T01:21:35.948Z"
+      },
+      "caption": "A Historic Log Cabin by the Shenandoah\n\n315 Ganders Drive · Luray, Virginia\n$1,790,000 · 24.27 acres\n4 beds · 5 baths · 3,596 sq ft\n\nhttps://www.funkhousergroup.com/property/315-ganders-drive-luray-va-22835/101930447/\n\nA larger residence incorporates the restored original log cabin.\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #VirginiaRealEstate\n\nPhotos: Bright MLS / Keller Williams Realty.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8047/6076/9834/804760769834_1440_1080_WM_mbWFMf5JIknfQMSA.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/d07e07122057a574e5a3.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8047/6076/9872/804760769872_1440_1080_WM_8WpAB1K4anUuxZnB.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8047/6076/9872/804760769872_1440_1080_WM_8WpAB1K4anUuxZnB.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8047/6077/0508/804760770508_1440_1080_WM_VuPnSagUl5_iCGP9.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8047/6077/0508/804760770508_1440_1080_WM_VuPnSagUl5_iCGP9.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8047/6076/9816/804760769816_1440_1080_WM_rc-5d4cshhmFdzri.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8047/6076/9816/804760769816_1440_1080_WM_rc-5d4cshhmFdzri.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cross-mountain-va",
+      "headline": "A Log Home Near Shenandoah National Park",
+      "checkedAt": "2026-11-29T01:21:47.844Z",
+      "listing": {
+        "id": "mls:VAPA2005886",
+        "title": "550 Cross Mountain Road",
+        "location": "Luray, Virginia",
+        "price": 659000,
+        "acreage": 0.84,
+        "bedrooms": 3,
+        "bathrooms": 2.5,
+        "squareFeet": 1768,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.funkhousergroup.com/property/550-cross-mountain-road-luray-va-22835/98989566/",
+        "photo": {
+          "url": "https://bright-media01.prd.brightmls.com/bright/images/0000/8044/4045/3576/804440453576_1440_1080_WM_Sd0EAAX0uId3eUrV.jpg",
+          "sourceUrl": "https://www.funkhousergroup.com/property/550-cross-mountain-road-luray-va-22835/98989566/",
+          "alt": "Exterior of the log home at 550 Cross Mountain Road in Luray, Virginia",
+          "credit": "Bright MLS / Virginia Country Homes & Cabins Realty",
+          "width": 810,
+          "height": 1080,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-29T01:21:35.948Z"
+      },
+      "caption": "A Log Home Near Shenandoah National Park\n\n550 Cross Mountain Road · Luray, Virginia\n$659,000 · 0.84 acres\n3 beds · 2.5 baths · 1,768 sq ft\n\nhttps://www.funkhousergroup.com/property/550-cross-mountain-road-luray-va-22835/98989566/\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #VirginiaRealEstate\n\nPhotos: Bright MLS / Virginia Country Homes & Cabins Realty.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8044/4045/3576/804440453576_1440_1080_WM_Sd0EAAX0uId3eUrV.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/d11fd5c0562acc11dea2.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8044/4048/1668/804440481668_1440_1080_WM_5c1cz2HPc05l-NS7.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8044/4048/1668/804440481668_1440_1080_WM_5c1cz2HPc05l-NS7.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8044/4045/5982/804440455982_1440_1080_WM_qWdeHP2dRJHmCACZ.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8044/4045/5982/804440455982_1440_1080_WM_qWdeHP2dRJHmCACZ.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8044/4045/3730/804440453730_1440_1080_WM_Vng_-VoeEPyJXzN5.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8044/4045/3730/804440453730_1440_1080_WM_Vng_-VoeEPyJXzN5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "riverview-drive-va",
+      "headline": "A Four-Bedroom Log Cabin in Luray",
+      "checkedAt": "2026-11-29T01:21:50.732Z",
+      "listing": {
+        "id": "mls:VAPA2005396",
+        "title": "207 Riverview Drive",
+        "location": "Luray, Virginia",
+        "price": 379000,
+        "acreage": null,
+        "bedrooms": 4,
+        "bathrooms": 2,
+        "squareFeet": 2202,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.funkhousergroup.com/property/207-riverview-drive-luray-va-22835/93343188/",
+        "photo": {
+          "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8024/9339/9014/802493399014_1440_1080_WM_sEwEyaxFxG9DXjCM.jpg",
+          "sourceUrl": "https://www.funkhousergroup.com/property/207-riverview-drive-luray-va-22835/93343188/",
+          "alt": "Exterior of the log home at 207 Riverview Drive in Luray, Virginia",
+          "credit": "Bright MLS / Virginia Country Homes & Cabins Realty",
+          "width": 810,
+          "height": 1080,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-29T01:21:35.948Z"
+      },
+      "caption": "A Four-Bedroom Log Cabin in Luray\n\n207 Riverview Drive · Luray, Virginia\n$379,000\n4 beds · 2 baths · 2,202 sq ft\n\nhttps://www.funkhousergroup.com/property/207-riverview-drive-luray-va-22835/93343188/\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #VirginiaRealEstate\n\nPhotos: Bright MLS / Virginia Country Homes & Cabins Realty.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8024/9339/9014/802493399014_1440_1080_WM_sEwEyaxFxG9DXjCM.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/c98dbdfae3f2c36c8a19.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8024/9340/0916/802493400916_1440_1080_WM_p_3pvNboH8CAIp9Y.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8024/9340/0916/802493400916_1440_1080_WM_p_3pvNboH8CAIp9Y.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8024/9340/3448/802493403448_1440_1080_WM_gOJnxJ3qNFGMEeZx.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8024/9340/3448/802493403448_1440_1080_WM_gOJnxJ3qNFGMEeZx.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8024/9339/1146/802493391146_1440_1080_WM_5apMpPYsNJi46YKZ.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8024/9339/1146/802493391146_1440_1080_WM_5apMpPYsNJi46YKZ.jpg"
+        }
+      ]
+    },
+    {
+      "id": "kings-acre-va",
+      "headline": "Three Acres in Fort Valley",
+      "checkedAt": "2026-11-29T01:21:51.400Z",
+      "listing": {
+        "id": "mls:VASH2015698",
+        "title": "126 Kings Acre Lane",
+        "location": "Fort Valley, Virginia",
+        "price": 260000,
+        "acreage": 3,
+        "bedrooms": 3,
+        "bathrooms": 1,
+        "squareFeet": 1332,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.funkhousergroup.com/property/126-kings-acre-lane-fort-valley-va-22652/109280611/",
+        "photo": {
+          "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/7761/0956/805377610956_1440_1080_WM_mn3wGkTTHLwtfFff.jpg",
+          "sourceUrl": "https://www.funkhousergroup.com/property/126-kings-acre-lane-fort-valley-va-22652/109280611/",
+          "alt": "Exterior of the log home at 126 Kings Acre Lane in Fort Valley, Virginia",
+          "credit": "Bright MLS / Homegrown Real Estate",
+          "width": 1440,
+          "height": 1080,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-29T01:21:35.948Z"
+      },
+      "caption": "Three Acres in Fort Valley\n\n126 Kings Acre Lane · Fort Valley, Virginia\n$260,000 · 3 acres\n3 beds · 1 bath · 1,332 sq ft\n\nhttps://www.funkhousergroup.com/property/126-kings-acre-lane-fort-valley-va-22652/109280611/\n\nThe listing says the home is being cleared out.\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #VirginiaRealEstate\n\nPhotos: Bright MLS / Homegrown Real Estate.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/7761/0956/805377610956_1440_1080_WM_mn3wGkTTHLwtfFff.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/a65545fe99fb2554fdff.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8053/7761/4330/805377614330_1440_1080_WM_RqCRbKmOLGYwSgqg.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8053/7761/4330/805377614330_1440_1080_WM_RqCRbKmOLGYwSgqg.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/7761/4352/805377614352_1440_1080_WM_B0idlcAAyF5jUu7a.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/7761/4352/805377614352_1440_1080_WM_B0idlcAAyF5jUu7a.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8054/4725/4362/805447254362_1440_1080_WM_73k3QPfNWykHJjHh.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8054/4725/4362/805447254362_1440_1080_WM_73k3QPfNWykHJjHh.jpg"
+        }
+      ]
     }
   ]
 }

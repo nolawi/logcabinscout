@@ -62,7 +62,7 @@ stable across this file, GitHub issues, and Notion. No arbitrary delivery dates.
 | LCS-11 | P1 | Backlog | Connect Supabase when the dashboard needs it | Review the existing schema, migrate a small sample, apply access rules, keep tokens server-side, and preserve stable IDs/history. Document rollback/export. Stay file-backed until persistence needs justify migration. | 08, 10 |
 | LCS-12 | P1 | Ready | Expand reliable nationwide discovery | Improve free-first state rotation, source coverage, log-home evidence, and deduplication. Review a small new batch across several states; measure candidate quality and requests. Do not introduce paid API usage by default. | — |
 | LCS-13 | P1 | Done | Keep older cabins and automate on-demand status checks | Retain aging records; build a reusable check-and-apply command with evidence and change history. Label confirmed sold/pending/off-market states; preserve uncertain checks. Replace age-only expiry with honest status labels and correct for-sale counts/SEO when implemented. See listing-lifecycle.md. | 08 |
-| LCS-14 | P1 | Backlog | Automate preparation and maintain a seven-post ready buffer | Build on existing tools: repeatable discovery/check/selection/caption/cover preparation, resumable queue, exception report and seven distinct ready posts. Preserve current four-slide/caption format. Manual/source uncertainty review where needed; no posting merely from preparation. | 08 (existing file tools first; dashboard optional) |
+| LCS-14 | P1 | In progress | Automate preparation and maintain a seven-post ready buffer | Build on existing tools: repeatable discovery/check/selection/caption/cover preparation, resumable queue, exception report and seven distinct ready posts. Preserve current four-slide/caption format. Manual/source uncertainty review where needed; no posting merely from preparation. | 08 (existing file tools first; dashboard optional) |
 | LCS-15 | P1 | Backlog | Track operational health and recover publication failures | Generate a low-cost report of source failures, token/permission health, queue depth, receipts, status/photo checks and deployment drift. Preserve idempotency, backups, bounded retries and a kill switch before enabling scheduled jobs. | 08, 14 (dashboard optional) |
 
 ### Consider / Later — automate and grow (16–20)
@@ -341,3 +341,13 @@ the reviewed catalog, plan, queue or history. The existing caption builder
 produced the same draft on a second pass. The gallery and ready-post workflow
 remain open because the current gallery adapter accepts Zillow only. No queue
 entry or post was created.
+
+
+### Broker-source proof of concept — November 28, 2026
+
+The owner deferred further domain administration for this proof of concept.
+Mathias was published as a four-photo Instagram carousel through the existing
+queue workflow after live Bright MLS verification. Seven distinct follow-up
+drafts were prepared and matched against their source listings and photo
+galleries. Recheck the listing and photos immediately before any publication.
+A separate post will test revised cropping after this baseline.

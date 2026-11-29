@@ -443,6 +443,92 @@
         "interior": 19
       },
       "notes": "A wood-burning fireplace, a main-level primary bedroom, and a front porch with mountain views."
+    },
+    {
+      "id": "hunting-ridge-va",
+      "listingId": "mls:VAFV2046150",
+      "coverLocation": "Winchester, VA",
+      "headline": "Ten Wooded Acres Near Winchester",
+      "photoIndexes": {
+        "cover": 2,
+        "exterior": 3,
+        "land": 81,
+        "interior": 10
+      }
+    },
+    {
+      "id": "frederick-pike-va",
+      "listingId": "mls:VAFV2045640",
+      "coverLocation": "Winchester, VA",
+      "headline": "A Log Cabin Among the Trees",
+      "photoIndexes": {
+        "cover": 3,
+        "exterior": 0,
+        "land": 65,
+        "interior": 14
+      }
+    },
+    {
+      "id": "courtney-hollow-va",
+      "listingId": "mls:VAMA2002994",
+      "coverLocation": "Madison, VA",
+      "headline": "Thirty-Three Wooded Acres in Madison",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 48,
+        "land": 97,
+        "interior": 18
+      }
+    },
+    {
+      "id": "ganders-drive-va",
+      "listingId": "mls:VAPA2006204",
+      "coverLocation": "Luray, VA",
+      "headline": "A Historic Log Cabin by the Shenandoah",
+      "photoIndexes": {
+        "cover": 1,
+        "exterior": 0,
+        "land": 69,
+        "interior": 7
+      },
+      "notes": "A larger residence incorporates the restored original log cabin."
+    },
+    {
+      "id": "cross-mountain-va",
+      "listingId": "mls:VAPA2005886",
+      "coverLocation": "Luray, VA",
+      "headline": "A Log Home Near Shenandoah National Park",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 10,
+        "land": 9,
+        "interior": 1
+      }
+    },
+    {
+      "id": "riverview-drive-va",
+      "listingId": "mls:VAPA2005396",
+      "coverLocation": "Luray, VA",
+      "headline": "A Four-Bedroom Log Cabin in Luray",
+      "photoIndexes": {
+        "cover": 21,
+        "exterior": 25,
+        "land": 28,
+        "interior": 14
+      }
+    },
+    {
+      "id": "kings-acre-va",
+      "listingId": "mls:VASH2015698",
+      "coverLocation": "Fort Valley, VA",
+      "headline": "Three Acres in Fort Valley",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 1,
+        "land": 40,
+        "interior": 12
+      },
+      "notes": "The listing says the home is being cleared out."
     }
   ]
 }
