@@ -75,6 +75,21 @@ stable across this file, GitHub issues, and Notion. No arbitrary delivery dates.
 | LCS-19 | P2 | Backlog | Test log-home editorial themes and light audience growth | Use the reference review without copying Cheap Old Houses: test affordable/wooded/waterfront/mountain themes, keep source links, measure outcomes and consider a quiet opt-in digest or submitted cabins later. No subscription-heavy homepage, invented success stories or unauthorized outreach. | 06, 17 |
 | LCS-20 | P2 | Ready | Run a weekly project and backlog review | Review inventory, published content, failures, spend, and results; select the next item; update statuses and evidence; maintain this repository backlog. Consider alerts, email digests, or advanced filters only after core usage supports them. | — |
 
+## Photo framing and selection
+
+- **LCS-07, website cards.** Review wide, portrait, and ordinary landscape source
+  photos at desktop and mobile widths. Compare gallery originals with the image
+  variants used on cards. Select a stronger exterior or use a full-frame image
+  when a source variant clips the cabin, porch, roof, or watermark.
+- **LCS-14, Instagram carousels.** Preview the cover in the feed and profile grid,
+  then review all four slides together. Keep the cabin recognizable and the
+  location and price readable. Use a stronger exterior or add padding when the
+  carousel framing would cut off important details. Preserve source credits and
+  watermarks. Use the Mathias pilot to check this before building the seven-post buffer.
+
+The current website feed has 49 records with cropping disabled on the cards.
+Compare the actual source image and Instagram previews before changing site CSS.
+
 ## Work after the domain launch
 
 1. **Finish the cutover (LCS-01–04).** Check Meta URLs
