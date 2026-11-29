@@ -1,4 +1,5 @@
 import { pageData } from './public-listings.mjs';
+import { brightField, brightListingRecord } from './bright-listings.mjs';
 
 const states = new Set(['active','pending','sold','off_market','unknown']);
 export const saleStatus = value => states.has(value) ? value : 'unknown';
@@ -15,7 +16,35 @@ function propertyFrom(value,zpid){
  if(String(value.zpid)===zpid&&'homeStatus'in value)return value;
  for(const child of Object.values(value)){const found=propertyFrom(child,zpid);if(found)return found;}
 }
+const zillowUrl=/^https:\/\/www\.zillow\.com\/homedetails\/[^?#]+\/\d+_zpid\/$/;
+const brightUrl=/^https:\/\/www\.funkhousergroup\.com\/property\/[^?#]+\/\d+\/$/;
+// Status adapters exist for Zillow pages and Bright MLS pages on the Funkhouser broker site.
+export const statusSourceSupported=row=>typeof row?.listingUrl==='string'&&typeof row.id==='string'&&(
+ (zillowUrl.test(row.listingUrl)&&row.id.startsWith('zillow:'))||(brightUrl.test(row.listingUrl)&&/^mls:[A-Z]{2,5}\d{6,}$/.test(row.id)));
+// Bright MLS statuses as broker pages print them, in full or abbreviated. Coming soon and anything else stay unconfirmed.
+const brightMapped=value=>{
+ const key=String(value??'').trim().toUpperCase().replace(/[_-]+/g,' ').replace(/\s+/g,' ');
+ if(['ACT','ACTIVE'].includes(key))return 'active';
+ if(['ACT UNDER CONTRACT','ACTIVE UNDER CONTRACT','AUC','PND','PENDING'].includes(key))return 'pending';
+ if(['CLS','CLOSED','SOLD'].includes(key))return 'sold';
+ if(['WTH','WITHDRAWN','EXP','EXPIRED','CAN','CANCELED','CANCELLED','TOM','TEMP OFF MARKET','TEMPORARILY OFF MARKET'].includes(key))return 'off_market';
+ return null;
+};
+export function brightStatusFromPage(html,row){
+ let url;try{url=new URL(row.listingUrl);}catch{return {status:'unknown',reason:'Unsupported source URL'};}
+ if(url.protocol!=='https:'||url.hostname!=='www.funkhousergroup.com'||url.username||url.password||!statusSourceSupported(row))return {status:'unknown',reason:'Unsupported source or identity'};
+ try{
+  const mls=brightField(html,'bright-mls');
+  if(!brightListingRecord(html,url.href)||!mls||`mls:${mls.toUpperCase()}`!==row.id)return {status:'unknown',reason:'Property identity not confirmed'};
+  const raw=brightField(html,'status');
+  if(!raw)return {status:'unknown',reason:'No explicit supported status'};
+  const status=brightMapped(raw);
+  if(!status)return {status:'unknown',reason:'Unrecognized source status'};
+  return {status,evidence:`brightMls=${mls}; status=${raw}`,sourceUrl:url.href};
+ }catch{return {status:'unknown',reason:'Source data unreadable'};}
+}
 export function statusFromPage(html,row){
+ if(typeof row?.listingUrl==='string'&&row.listingUrl.startsWith('https://www.funkhousergroup.com/'))return brightStatusFromPage(html,row);
  let url;try{url=new URL(row.listingUrl);}catch{return {status:'unknown',reason:'Unsupported source URL'};}
  const zpid=url.pathname.match(/\/(\d+)_zpid\//)?.[1];
  if(url.protocol!=='https:'||url.hostname!=='www.zillow.com'||url.username||url.password||!zpid||row.id!==`zillow:${zpid}`)return {status:'unknown',reason:'Unsupported source or identity'};

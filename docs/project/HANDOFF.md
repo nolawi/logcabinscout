@@ -77,7 +77,9 @@ decision remain unverified.
   status/price freshness labels, not deletion. Failed source checks never mean sold.
 - On-demand status checker has preview/apply, limits, due intervals, identity
   checks, evidence/attempt/change history, rollback, and a shared review lock.
-  Zillow supported; other adapters safely return unconfirmed.
+  Zillow and Funkhouser-hosted Bright MLS pages (8 of 11 Bright homes) supported;
+  other adapters safely return unconfirmed. Bright checks have fixture tests only;
+  no live Bright run yet.
 - A three-home trial confirmed Harpers Ferry pending; Greenbush and Floyd active.
   Price/fact-review timestamps/photos and Instagram history were preserved.
   No all-property status run has been performed. Do not imply all 49 were refreshed.

@@ -1,16 +1,23 @@
 import { cabinEvidence } from './public-listings.mjs';
 
+export const brightField = (html, key) =>
+  html.match(new RegExp(`<li class="field ${key}">\\s*<span[^>]*>[^<]*</span>\\s*<span[^>]*>([^<]*)</span>`, 'i'))?.[1].trim();
+
+export function brightListingRecord(html, href) {
+  const documents = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+  return documents.map(match => {
+    try { return JSON.parse(match[1]); } catch { return undefined; }
+  }).find(record => record?.['@type'] === 'RealEstateListing' && record.url === href);
+}
+
 export function brightListingGallery(html, url) {
   const source = new URL(url);
   if (source.protocol !== 'https:' ||
       source.hostname !== 'www.funkhousergroup.com' ||
       source.username || source.password) throw new Error('Unsupported Bright MLS listing URL');
 
-  const documents = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
-  const listing = documents.map(match => {
-    try { return JSON.parse(match[1]); } catch { return undefined; }
-  }).find(record => record?.['@type'] === 'RealEstateListing' && record.url === source.href);
-  const field = key => html.match(new RegExp(`<li class="field ${key}">\\s*<span[^>]*>[^<]*</span>\\s*<span[^>]*>([^<]*)</span>`, 'i'))?.[1].trim();
+  const listing = brightListingRecord(html, source.href);
+  const field = key => brightField(html, key);
   const summary = key => html.match(new RegExp(`<li class="${key} long">\\s*<span>([\\d,.]+)</span>`, 'i'))?.[1];
   const numeric = value => value == null ? null : Number(value.replaceAll(',', ''));
   const mls = field('bright-mls');
