@@ -12,6 +12,7 @@ export function structuredData(listings) {
       {
         '@type': 'CollectionPage', '@id': SITE_URL + '#collection', url: SITE_URL,
         name: SITE_TITLE, description: SITE_DESCRIPTION, isPartOf: { '@id': SITE_URL + '#website' },
+        relatedLink: ['https://madisoncova.logcabinscout.com/'],
         mainEntity: {
           '@type': 'ItemList', numberOfItems: listings.length,
           itemListElement: listings.map((listing, index) => ({

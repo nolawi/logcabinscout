@@ -1,6 +1,7 @@
 import ArrowIcon from './ArrowIcon';
 import CabinPhoto from './CabinPhoto';
 import type { Cabin } from '../types/cabin';
+import { localGuideFor } from '../lib/local-guides.mjs';
 
 type CabinCardProps = { cabin: Cabin; variant?: number; isSaved: boolean; onToggleSaved: (id: string) => void };
 
@@ -16,6 +17,7 @@ export default function CabinCard({ cabin, variant = 1, isSaved, onToggleSaved }
     cabin.bathrooms == null ? null : `${cabin.bathrooms} ${cabin.bathrooms === 1 ? 'bath' : 'baths'}`,
     cabin.squareFeet == null ? null : `${cabin.squareFeet.toLocaleString('en-US')} sq ft`,
   ].filter(Boolean).join(' · ');
+  const guide = localGuideFor(cabin.location);
   return (
     <article className="card">
       <div className="card-media">
@@ -36,6 +38,7 @@ export default function CabinCard({ cabin, variant = 1, isSaved, onToggleSaved }
           {cabin.acreage !== null && <span className="acreage">{cabin.acreage.toLocaleString()} acres</span>}
         </div>
         {cabin.instagramUrl && <a className="card-instagram-link" href={cabin.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label={`View ${cabin.title} on Instagram (opens in a new tab)`}>View on Instagram <ArrowIcon /></a>}
+        {guide && <a className="card-guide-link" href={guide.href}>{guide.label}</a>}
       </div>
     </article>
   );

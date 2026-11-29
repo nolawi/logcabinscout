@@ -104,6 +104,9 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14
 
 .card-instagram-link { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin-top: 10px; color: var(--pine); font-size: 12px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .card-instagram-link:hover { color: var(--rust); }
+.card-guide-link { display: inline-flex; align-items: center; min-height: 36px; margin-top: 4px; color: var(--pine); font-size: 12px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.card-guide-link:hover { color: var(--rust); }
+footer a { color: var(--paper); text-decoration: underline; text-underline-offset: 2px; display: inline-block; min-height: 24px; line-height: 24px; }
 
 .listing-status { margin-top: 7px; color: var(--ink-soft); font-size: 12px; font-weight: 600; }
 .status-sold, .status-off_market { color: var(--rust); }

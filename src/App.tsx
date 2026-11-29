@@ -5,6 +5,7 @@ import { useListings, type ListingSnapshot } from './hooks/useListings';
 
 import postHistory from '../data/instagram-post-history.json';
 import { publishedInstagramLinks, withInstagramLinks } from './lib/instagram';
+import { MADISON_GUIDE } from './lib/local-guides.mjs';
 
 const instagramLinks = publishedInstagramLinks(postHistory);
 
@@ -96,6 +97,6 @@ export default function App({ initialFeed }: { initialFeed?: ListingSnapshot } =
       </section>
 
     </main>
-    <footer><span>© {new Date(initialFeed?.renderedAt ?? Date.now()).getFullYear()} Log Cabin Scout</span></footer>
+    <footer><span>© {new Date(initialFeed?.renderedAt ?? Date.now()).getFullYear()} Log Cabin Scout</span><nav aria-label="Guides"><span>Guides: </span><a href={MADISON_GUIDE.href}>Madison County, Virginia guide</a></nav></footer>
   </>;
 }
