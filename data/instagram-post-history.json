@@ -463,8 +463,12 @@
     {
       "queueId": "kings-acre-va",
       "listingId": "mls:VASH2015698",
-      "state": "publishing",
-      "startedAt": "2026-11-29T18:03:49.181Z"
+      "state": "published",
+      "startedAt": "2026-11-29T18:03:49.181Z",
+      "publishedAt": "2026-11-29T18:04:18.069Z",
+      "mediaId": "18152211370562801",
+      "permalink": "https://www.instagram.com/p/DgVbjskDZLe/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
