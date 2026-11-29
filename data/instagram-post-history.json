@@ -453,8 +453,12 @@
     {
       "queueId": "riverview-drive-va",
       "listingId": "mls:VAPA2005396",
-      "state": "publishing",
-      "startedAt": "2026-11-29T18:02:45.976Z"
+      "state": "published",
+      "startedAt": "2026-11-29T18:02:45.976Z",
+      "publishedAt": "2026-11-29T18:03:16.548Z",
+      "mediaId": "18075048119784531",
+      "permalink": "https://www.instagram.com/p/DgVbb5upYCc/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
