@@ -6,6 +6,8 @@ import { useListings, type ListingSnapshot } from './hooks/useListings';
 import postHistory from '../data/instagram-post-history.json';
 import { publishedInstagramLinks, withInstagramLinks } from './lib/instagram';
 import { MADISON_GUIDE } from './lib/local-guides.mjs';
+import { PROJECTS } from './lib/projects.mjs';
+import ProjectsMenu from './components/ProjectsMenu';
 
 const instagramLinks = publishedInstagramLinks(postHistory);
 
@@ -44,6 +46,7 @@ export default function App({ initialFeed }: { initialFeed?: ListingSnapshot } =
   return <>
     <header className="header">
       <a className="brand" href={import.meta.env.BASE_URL} aria-label="Log Cabin Scout home"><img src={import.meta.env.BASE_URL + "logo-mark.svg"} alt="" width="40" height="40" /><span className="brand-wordmark">LOG CABIN <strong>SCOUT</strong></span></a>
+      <nav className="main-nav" aria-label="Main"><ProjectsMenu /></nav>
       <a className="instagram-link" href="https://www.instagram.com/logcabinscout/" target="_blank" rel="noopener noreferrer" aria-label="Log Cabin Scout on Instagram (opens in a new tab)">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
         <span>Instagram</span>
@@ -97,6 +100,6 @@ export default function App({ initialFeed }: { initialFeed?: ListingSnapshot } =
       </section>
 
     </main>
-    <footer><span>© {new Date(initialFeed?.renderedAt ?? Date.now()).getFullYear()} Log Cabin Scout</span><nav aria-label="Guides"><span>Guides: </span><a href={MADISON_GUIDE.href}>Madison County, Virginia guide</a></nav></footer>
+    <footer><span>© {new Date(initialFeed?.renderedAt ?? Date.now()).getFullYear()} Log Cabin Scout</span><nav aria-label="Guides"><span>Guides: </span><a href={MADISON_GUIDE.href}>Madison County, Virginia guide</a></nav><nav aria-label="Projects" className="footer-projects"><span>Projects: </span>{PROJECTS.map(project => <span key={project.href}><a href={project.href}>{project.label}</a><span className="footer-project-note">{project.description}</span></span>)}</nav></footer>
   </>;
 }
