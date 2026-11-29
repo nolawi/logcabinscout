@@ -20,14 +20,19 @@ decision remain unverified.
 
 ## Current work
 
-The [domain launch checklist](godaddy-domain-launch.md) records the verified
-cutover. Public DNS, apex HTTPS and the www redirect are complete. The latest
-verified production release is [run 46149875312](https://github.com/nolawi/logcabinscout/actions/runs/46149875312).
-Check Meta settings actually in use before changing any integration URLs.
-
-The editable SVG kit and profile PNG are in [the brand assets](../../public/brand/README.md).
-The website brand assets ship through the manual Pages workflow. The Instagram
-avatar and profile website are account-level updates.
+- The site is live at https://logcabinscout.com/. The
+  [brand deployment](https://github.com/nolawi/logcabinscout/actions/runs/46153186320)
+  verified the cabin mark, favicon, and social preview. The matching Instagram
+  avatar is live. The profile link and further domain administration are deferred
+  for this proof of concept.
+- [Mathias](https://www.instagram.com/p/DgTo2QPmilF/) is published and confirmed
+  in the ledger with four photos. Use it as the baseline if the crop test resumes.
+- The queue accepts supported Funkhouser Group Bright MLS listings alongside
+  Zillow. Seven distinct follow-up carousels are saved with verified cover URLs.
+  Recheck listing facts and galleries before publishing. No additional posts or
+  crop experiment are scheduled.
+- The new listings are in the repository feed. The last verified site release
+  displayed 49 cards. A manual site deployment is required to publish newer data.
 
 ## Repo, tools and operating rules
 

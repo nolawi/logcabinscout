@@ -351,3 +351,7 @@ queue workflow after live Bright MLS verification. Seven distinct follow-up
 drafts were prepared and matched against their source listings and photo
 galleries. Recheck the listing and photos immediately before any publication.
 A separate post will test revised cropping after this baseline.
+
+### Proof-of-concept checkpoint — November 28, 2026
+
+[Mathias](https://www.instagram.com/p/DgTo2QPmilF/) is confirmed live with four photos. The seven follow-up drafts are saved in the queue and remain unpublished. The separate crop experiment is parked. No additional publishing or site release is scheduled.
