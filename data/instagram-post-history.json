@@ -433,8 +433,12 @@
     {
       "queueId": "ganders-drive-va",
       "listingId": "mls:VAPA2006204",
-      "state": "publishing",
-      "startedAt": "2026-11-29T18:01:40.737Z"
+      "state": "published",
+      "startedAt": "2026-11-29T18:01:40.737Z",
+      "publishedAt": "2026-11-29T18:02:10.593Z",
+      "mediaId": "18113396267255979",
+      "permalink": "https://www.instagram.com/p/DgVbT_GoXYs/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
