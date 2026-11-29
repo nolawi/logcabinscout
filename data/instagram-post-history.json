@@ -413,8 +413,12 @@
     {
       "queueId": "frederick-pike-va",
       "listingId": "mls:VAFV2045640",
-      "state": "publishing",
-      "startedAt": "2026-11-29T17:59:30.524Z"
+      "state": "published",
+      "startedAt": "2026-11-29T17:59:30.524Z",
+      "publishedAt": "2026-11-29T18:00:19.912Z",
+      "mediaId": "18102430427656075",
+      "permalink": "https://www.instagram.com/p/DgVbGE8DR9l/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
