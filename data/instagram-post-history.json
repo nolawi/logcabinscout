@@ -403,8 +403,12 @@
     {
       "queueId": "hunting-ridge-va",
       "listingId": "mls:VAFV2046150",
-      "state": "publishing",
-      "startedAt": "2026-11-29T17:58:41.961Z"
+      "state": "published",
+      "startedAt": "2026-11-29T17:58:41.961Z",
+      "publishedAt": "2026-11-29T17:59:29.381Z",
+      "mediaId": "17956286505349833",
+      "permalink": "https://www.instagram.com/p/DgVa_tQDbdr/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
