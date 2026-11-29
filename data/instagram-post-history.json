@@ -443,8 +443,12 @@
     {
       "queueId": "cross-mountain-va",
       "listingId": "mls:VAPA2005886",
-      "state": "publishing",
-      "startedAt": "2026-11-29T18:02:12.170Z"
+      "state": "published",
+      "startedAt": "2026-11-29T18:02:12.170Z",
+      "publishedAt": "2026-11-29T18:02:44.428Z",
+      "mediaId": "18137818108783268",
+      "permalink": "https://www.instagram.com/p/DgVbXyMj2cn/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
