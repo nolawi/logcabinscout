@@ -430,6 +430,19 @@
         "land": 1,
         "interior": 11
       }
+    },
+    {
+      "id": "mathias-wv",
+      "listingId": "mls:WVHD2003884",
+      "coverLocation": "Mathias, WV",
+      "headline": "Five Acres and a Mountain-View Porch",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 2,
+        "land": 13,
+        "interior": 19
+      },
+      "notes": "A wood-burning fireplace, a main-level primary bedroom, and a front porch with mountain views."
     }
   ]
 }

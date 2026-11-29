@@ -1225,5 +1225,30 @@
     "statusCheckedAt": "2026-11-28T06:10:06.370Z",
     "statusSourceUrl": "https://www.zillow.com/homedetails/183-Pine-Mountain-Rd-NE-Floyd-VA-24091/335642692_zpid/",
     "statusEvidence": "homeStatus=FOR_SALE; trueStatus=not supplied"
+  },
+  {
+    "id": "mls:WVHD2003884",
+    "title": "225 Maple Drive",
+    "location": "Mathias, West Virginia",
+    "price": 437000,
+    "acreage": 5.01,
+    "bedrooms": 3,
+    "bathrooms": 3.5,
+    "squareFeet": 2520,
+    "listingUrl": "https://www.funkhousergroup.com/property/225-maple-drive-mathias-wv-26812/112544087/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-11-29T01:17:10.734Z",
+    "logConstructionEvidence": "Spacious  3 bedroom 3.5 bath log cabin in a beautiful setting.",
+    "photo": {
+      "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8056/1141/9536/805611419536_1440_1080_WM_s905F9rdzIO1kffx.jpg",
+      "alt": "Exterior of the log cabin at 225 Maple Drive in Mathias, West Virginia",
+      "credit": "Bright MLS / Lost River Trading Post Realty",
+      "sourceUrl": "https://www.funkhousergroup.com/property/225-maple-drive-mathias-wv-26812/112544087/",
+      "width": 1440,
+      "height": 1080,
+      "allowCropping": false,
+      "variants": []
+    }
   }
 ]

@@ -1,7 +1,7 @@
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {listingGallery} from './lib/public-listings.mjs';
+import {instagramListingGallery} from './lib/instagram-listing-source.mjs';
 import {renderInstagramCover} from './lib/social-cover.mjs';
 import {buildInstagramCaption} from './lib/social-drafts.mjs';
 const plans=JSON.parse(await readFile('data/instagram-plan.json','utf8')).posts;
@@ -18,7 +18,7 @@ for(const plan of plans.filter(p=>!requested.length||requested.includes(p.id))) 
  const row=reviewed.find(p=>p.id===plan.listingId);
  if(!row)throw new Error(`Missing reviewed listing: ${plan.id}`);
  const html=execFileSync('curl',['--fail','--silent','--show-error','--location','--proto','=https','--proto-redir','=https','--max-time','30',row.listingUrl],{encoding:'utf8',maxBuffer:15*1024*1024});
- const source=listingGallery(html,row.listingUrl);
+ const source=instagramListingGallery(html,row.listingUrl);
  const listing={...row,price:source.listing.price,acreage:source.listing.acreage,bedrooms:source.listing.bedrooms,bathrooms:source.listing.bathrooms,squareFeet:source.listing.squareFeet};
  const roles=['cover','exterior','land','interior'];
  const selected=roles.map(role=>source.photos[plan.photoIndexes[role]]);

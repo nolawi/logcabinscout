@@ -1820,6 +1820,59 @@
           "imageUrl": "https://photos.zillowstatic.com/fp/405ceb2f139436c1318c7b11e4c42328-uncropped_scaled_within_1536_1152.jpg"
         }
       ]
+    },
+    {
+      "id": "mathias-wv",
+      "headline": "Five Acres and a Mountain-View Porch",
+      "checkedAt": "2026-11-29T01:19:59.937Z",
+      "listing": {
+        "id": "mls:WVHD2003884",
+        "title": "225 Maple Drive",
+        "location": "Mathias, West Virginia",
+        "price": 437000,
+        "acreage": 5.01,
+        "bedrooms": 3,
+        "bathrooms": 3.5,
+        "squareFeet": 2520,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.funkhousergroup.com/property/225-maple-drive-mathias-wv-26812/112544087/",
+        "photo": {
+          "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8056/1141/9536/805611419536_1440_1080_WM_s905F9rdzIO1kffx.jpg",
+          "sourceUrl": "https://www.funkhousergroup.com/property/225-maple-drive-mathias-wv-26812/112544087/",
+          "alt": "Exterior of the log cabin at 225 Maple Drive in Mathias, West Virginia",
+          "credit": "Bright MLS / Lost River Trading Post Realty",
+          "width": 1440,
+          "height": 1080,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-29T01:17:10.734Z"
+      },
+      "caption": "Five Acres and a Mountain-View Porch\n\n225 Maple Drive · Mathias, West Virginia\n$437,000 · 5.01 acres\n3 beds · 3.5 baths · 2,520 sq ft\n\nhttps://www.funkhousergroup.com/property/225-maple-drive-mathias-wv-26812/112544087/\n\nA wood-burning fireplace, a main-level primary bedroom, and a front porch with mountain views.\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #WestVirginiaRealEstate\n\nPhotos: Bright MLS / Lost River Trading Post Realty.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8056/1141/9536/805611419536_1440_1080_WM_s905F9rdzIO1kffx.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/33470f3acd210af0aacd.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8056/1141/9460/805611419460_1440_1080_WM_PTSyfK7iLfLFBM3a.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8056/1141/9460/805611419460_1440_1080_WM_PTSyfK7iLfLFBM3a.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8056/1142/3278/805611423278_1440_1080_WM_FqhWmIG9MbEuo-du.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8056/1142/3278/805611423278_1440_1080_WM_FqhWmIG9MbEuo-du.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8056/1142/0002/805611420002_1440_1080_WM_F1uydxP5cYMeUGf7.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8056/1142/0002/805611420002_1440_1080_WM_F1uydxP5cYMeUGf7.jpg"
+        }
+      ]
     }
   ]
 }

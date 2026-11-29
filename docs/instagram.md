@@ -224,3 +224,12 @@ within the current attempt's time window, with a valid Instagram permalink and
 the expected carousel child count. No publish request is resent. Missing,
 stale, duplicate, mismatched or unreadable results preserve the error and
 `needs-review` protection for manual reconciliation.
+
+### Bright MLS gallery source
+
+The queue also accepts supported Funkhouser Group Bright MLS detail pages.
+Preparation and pre-publish checks match the listing URL and MLS ID, require
+active status and evidence of log construction, and verify the four selected
+images against the current broker gallery. New broker candidates can be found
+through the site's public cabin and log-home collections. Review the individual
+listing and the photos before adding a package to the queue.
