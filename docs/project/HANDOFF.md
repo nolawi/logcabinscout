@@ -145,7 +145,8 @@ them. New compiled website post links become live after a manual site deployment
 
 ## Long-term backlog and next order
 
-- [20-item canonical backlog](backlog.md) — stable LCS IDs; 09 and 13 implemented.
+- [Canonical backlog](backlog.md) — stable LCS IDs; 09 and 13 implemented.
+- [Madison County guide side project](madisoncova.md) — LCS-21; planned host madisoncova.logcabinscout.com.
 - [Domain/brand/automation breakdown](brand-domain-automation.md) — detailed subtasks.
 - [Domain register](domain-register.csv) — owner-reported purchase; costs/renewal pending.
 - [DNS/domain launch checklist](godaddy-domain-launch.md) — current immediate task.

@@ -65,7 +65,7 @@ stable across this file, GitHub issues, and Notion. No arbitrary delivery dates.
 | LCS-14 | P1 | In progress | Automate preparation and maintain a seven-post ready buffer | Build on existing tools: repeatable discovery/check/selection/caption/cover preparation, resumable queue, exception report and seven distinct ready posts. Preserve current four-slide/caption format. Manual/source uncertainty review where needed; no posting merely from preparation. | 08 (existing file tools first; dashboard optional) |
 | LCS-15 | P1 | Backlog | Track operational health and recover publication failures | Generate a low-cost report of source failures, token/permission health, queue depth, receipts, status/photo checks and deployment drift. Preserve idempotency, backups, bounded retries and a kill switch before enabling scheduled jobs. | 08, 14 (dashboard optional) |
 
-### Consider / Later — automate and grow (16–20)
+### Consider / Later — automate and grow (16–21)
 
 | ID | Priority | Status | Task | Done when | Depends on |
 |---|---|---|---|---|---|
@@ -74,6 +74,7 @@ stable across this file, GitHub issues, and Notion. No arbitrary delivery dates.
 | LCS-18 | P2 | Backlog | Expand useful SEO content | Add state/location pages only where inventory supports them, strengthen listing metadata/internal links, and verify search indexing on the permanent domain. Avoid thin mass-generated pages. | 03, 12, 13 |
 | LCS-19 | P2 | Backlog | Test log-home editorial themes and light audience growth | Use the reference review without copying Cheap Old Houses: test affordable/wooded/waterfront/mountain themes, keep source links, measure outcomes and consider a quiet opt-in digest or submitted cabins later. No subscription-heavy homepage, invented success stories or unauthorized outreach. | 06, 17 |
 | LCS-20 | P2 | Ready | Run a weekly project and backlog review | Review inventory, published content, failures, spend, and results; select the next item; update statuses and evidence; maintain this repository backlog. Consider alerts, email digests, or advanced filters only after core usage supports them. | — |
+| LCS-21 | P2 | Ready | Run the Madison County, VA guide as a side project (madisoncova) | Follow [madisoncova.md](madisoncova.md): owner adds CNAME `madisoncova → nolawi.github.io` at GoDaddy; guide moves to https://madisoncova.logcabinscout.com/; submit its sitemap under the existing Search Console domain property; add a footer/Guides link and "Local guide: Madison County, VA" links on listings in Madison and neighbouring counties. Guide backlog lives in nolawi/madisoncova issues (#4 SEO, #5 data). No DNS edit or deployment without the owner. | 03 |
 
 ## Photo framing and selection
 
@@ -130,6 +131,13 @@ remains available as an optional export. No Notion pages or tasks were created.
   existing website/Instagram baseline. No domain purchase, website deployment,
   dashboard implementation, or new automatic publishing was performed.
 
+
+### Madison County guide added as a side project — November 29, 2026
+
+The Madison County, Virginia guide (https://github.com/nolawi/madisoncova, live at
+https://nolawi.github.io/madisoncova/) is now part of Log Cabin Scout and is tracked as LCS-21.
+Planned host: https://madisoncova.logcabinscout.com/. See [madisoncova.md](madisoncova.md). No DNS,
+deployment or listing changes were made.
 
 ## Access check and quick wins — November 28, 2026
 
