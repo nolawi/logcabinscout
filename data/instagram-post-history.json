@@ -393,8 +393,12 @@
     {
       "queueId": "mathias-wv",
       "listingId": "mls:WVHD2003884",
-      "state": "publishing",
-      "startedAt": "2026-11-29T01:21:16.613Z"
+      "state": "published",
+      "startedAt": "2026-11-29T01:21:16.613Z",
+      "publishedAt": "2026-11-29T01:22:02.733Z",
+      "mediaId": "18107001335648347",
+      "permalink": "https://www.instagram.com/p/DgTo2QPmilF/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
