@@ -133,3 +133,24 @@ footer a { color: var(--paper); text-decoration: underline; text-underline-offse
 .listing-status { margin-top: 7px; color: var(--ink-soft); font-size: 12px; font-weight: 600; }
 .status-sold, .status-off_market { color: var(--rust); }
 .price-note { display: block; color: var(--ink-soft); font-size: 11px; margin-bottom: 3px; }
+
+// Generated cabin pages (/cabins/<town>-<state>-<address>/)
+.cabin-page { max-width: 980px; margin: auto; padding: 20px clamp(20px, 4vw, 56px) 48px; }
+.breadcrumbs { margin-bottom: 18px; color: var(--ink-soft); font-size: 13px; }
+.breadcrumbs a { color: var(--pine); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.cabin-kicker { margin: 0 0 4px; color: var(--rust); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.cabin-headline { margin: 0 0 18px; color: var(--ink-soft); font: 400 20px/1.4 var(--serif); }
+.cabin-hero { margin: 0 0 18px; overflow: hidden; border: 1px solid var(--line); border-radius: 5px; background: #e7eadd; }
+.cabin-hero img { display: block; width: 100%; height: auto; }
+.cabin-price { margin: 0 0 6px; color: var(--pine); font: 700 32px/1.1 var(--serif); }
+.cabin-summary .listing-status { margin: 0 0 6px; }
+.cabin-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 8px; }
+.cabin-source { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: 3px; background: var(--pine); color: var(--paper); font-weight: 600; }
+.cabin-source:hover { background: var(--rust); }
+.cabin-nearby { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); }
+.cabin-nearby h2 { font-size: 26px; }
+.cabin-nearby ul { margin: 0; padding: 0; list-style: none; }
+.cabin-nearby li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.cabin-nearby a { color: var(--pine); text-decoration: underline; text-underline-offset: 3px; }
+.cabin-nearby a:hover { color: var(--rust); }
+.cabin-nearby span { color: var(--ink-soft); white-space: nowrap; }

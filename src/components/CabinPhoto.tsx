@@ -3,10 +3,10 @@ import type { PropertyPhoto } from '../lib/photo.mjs';
 
 const assetUrl = (url: string) => url.startsWith('/') ? `${import.meta.env.BASE_URL}${url.slice(1)}` : url;
 
-type CabinPhotoProps = { photo?: PropertyPhoto; title: string; listingUrl?: string; variant: number; isSample?: boolean };
+type CabinPhotoProps = { photo?: PropertyPhoto; title: string; pageUrl?: string; variant: number; isSample?: boolean };
 
 /** Key this component by image URL so a changed photo gets a fresh loading state. */
-export default function CabinPhoto({ photo, title, listingUrl, variant, isSample }: CabinPhotoProps) {
+export default function CabinPhoto({ photo, title, pageUrl, variant, isSample }: CabinPhotoProps) {
   const [status, setStatus] = useState<'loading' | 'loaded' | 'failed'>('loading');
   const imageRef = useRef<HTMLImageElement>(null);
   useEffect(() => {
@@ -27,7 +27,7 @@ export default function CabinPhoto({ photo, title, listingUrl, variant, isSample
     </div>;
 
   return <figure className={`property-photo placeholder-${variant}`}>
-    {listingUrl ? <a className="photo-link" href={listingUrl} target="_blank" rel="noopener noreferrer" aria-label={`View listing for ${title}`}>{frame}</a> : frame}
+    {pageUrl ? <a className="photo-link" href={pageUrl} aria-label={`View details for ${title}`}>{frame}</a> : frame}
     {photo && status !== 'failed' && <figcaption className="photo-credit">Photo: <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer">{photo.credit}<span className="sr-only"> (opens in a new tab)</span></a></figcaption>}
   </figure>;
 }

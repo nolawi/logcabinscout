@@ -10,7 +10,7 @@ assert.ok(html.includes(`rel="canonical" href="${SITE_URL}"`));
 const snapshot=JSON.parse(html.match(/<script id="listing-snapshot" type="application\/json">(.*?)<\/script>/s)[1]);
 const schema=JSON.parse(html.match(/<script id="site-schema" type="application\/ld\+json">(.*?)<\/script>/s)[1]);
 assert.equal((html.match(/<article class="card">/g)||[]).length,snapshot.records.length);
-assert.equal(schema['@graph'][1].mainEntity.numberOfItems,snapshot.records.length);
+assert.equal(schema['@graph'].find(node=>node['@type']==='CollectionPage').mainEntity.numberOfItems,snapshot.records.length);
 assert.ok(html.includes('<h1 class="sr-only">Log cabins for sale and past listings</h1>'));
 assert.ok(!/noindex/i.test(html));
 const robots=await readFile(new URL('robots.txt',dist),'utf8');
@@ -18,9 +18,22 @@ assert.ok(robots.includes(`Sitemap: ${SITE_URL}sitemap.xml`));
 assert.ok(!robots.includes('Disallow: /'));
 const sitemap=await readFile(new URL('sitemap.xml',dist),'utf8');
 assert.ok(sitemap.includes(`<loc>${SITE_URL}</loc>`));
-assert.equal((sitemap.match(/<loc>/g)||[]).length,1);
+assert.equal((sitemap.match(/<loc>/g)||[]).length,snapshot.records.length+1);
+// Generated cabin pages: one per listing, each with its own canonical URL, title, H1 and listing schema.
+const cabinUrls=[...sitemap.matchAll(/<loc>(https:\/\/logcabinscout\.com\/cabins\/([a-z0-9-]+)\/)<\/loc>/g)];
+assert.equal(cabinUrls.length,snapshot.records.length);
+for(const [,url,slug] of cabinUrls){
+  const page=await readFile(new URL(`cabins/${slug}/index.html`,dist),'utf8');
+  assert.equal((page.match(/rel="canonical"/g)||[]).length,1);
+  assert.ok(page.includes(`rel="canonical" href="${url}"`),slug);
+  assert.ok(page.includes(`property="og:url" content="${url}"`),slug);
+  assert.equal((page.match(/<h1>/g)||[]).length,1,slug);
+  assert.ok(page.includes('"@type":"RealEstateListing"'),slug);
+  assert.ok(!page.includes('<script type="module"'),slug);
+  assert.ok(html.includes(`href="/cabins/${slug}/"`),`homepage links to ${slug}`);
+}
 const image=await readFile(new URL('social-card.png',dist));
 assert.equal(image.subarray(1,4).toString(),'PNG');
 assert.equal(image.readUInt32BE(16),1200);assert.equal(image.readUInt32BE(20),630);
 for(const field of ['og:title','og:description','og:url','og:image','twitter:card','twitter:image']) assert.ok(html.includes(`="${field}"`));
-console.log(`SEO build checks passed: metadata, ${snapshot.records.length} static listings, schema, sitemap, robots, and social preview.`);
+console.log(`SEO build checks passed: metadata, ${snapshot.records.length} static listings, schema, sitemap, robots, social preview, and ${cabinUrls.length} cabin pages.`);
