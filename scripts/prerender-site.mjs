@@ -1,26 +1,73 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createServer } from 'vite';
 import { createElement } from 'react';
-import { renderToString } from 'react-dom/server';
-import { serializeJson, structuredData, SITE_URL, SITE_TITLE } from '../src/lib/seo.mjs';
+import { renderToStaticMarkup, renderToString } from 'react-dom/server';
+import { serializeJson, structuredData, cabinMeta, cabinStructuredData, SITE_URL, SITE_TITLE } from '../src/lib/seo.mjs';
+import { assertUniqueSlugs, cabinPath, splitLocation } from '../src/lib/cabin-pages.mjs';
+
+const readJson = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
+const attr = value => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+/** Replace the content of an existing tag in the built template; fail loudly if the template changes shape. */
+function setTag(html, pattern, value) {
+  if (!pattern.test(html)) throw new Error(`Template is missing ${pattern}`);
+  return html.replace(pattern, (_, open, close) => `${open}${attr(value)}${close}`);
+}
+const meta = (key, html, value) => setTag(html, new RegExp(`(<meta (?:name|property)="${key}" content=")[^"]*(")`), value);
 
 const server = await createServer({ server: { middlewareMode: true }, appType: 'custom' });
 try {
   const { default: App } = await server.ssrLoadModule('/src/App.tsx');
+  const { default: CabinPage } = await server.ssrLoadModule('/src/components/CabinPage.tsx');
   const { parseListings } = await server.ssrLoadModule('/src/lib/listings.ts');
-  const feed = JSON.parse(await readFile(new URL('../public/listings.json', import.meta.url), 'utf8'));
+  const { publishedInstagramLinks, withInstagramLinks } = await server.ssrLoadModule('/src/lib/instagram.ts');
+  const feed = await readJson('../public/listings.json');
   const renderedAt = Date.now();
   const listings = parseListings(feed, renderedAt);
+  assertUniqueSlugs(listings);
   const included = new Set(listings.map(item => item.id));
   const initialFeed = { records: feed.filter(item => included.has(item.id)), renderedAt };
   const markup = renderToString(createElement(App, { initialFeed }));
   const path = new URL('../dist/index.html', import.meta.url);
-  let html = await readFile(path, 'utf8');
-  if (!html.includes('<div id="root"></div>')) throw new Error('Missing prerender root');
-  html = html.replace('<div id="root"></div>', () => `<div id="root">${markup}</div><script id="listing-snapshot" type="application/json">${serializeJson(initialFeed)}</script>`);
+  const template = await readFile(path, 'utf8');
+  if (!template.includes('<div id="root"></div>')) throw new Error('Missing prerender root');
+  let html = template.replace('<div id="root"></div>', () => `<div id="root">${markup}</div><script id="listing-snapshot" type="application/json">${serializeJson(initialFeed)}</script>`);
   html = html.replace('</head>', () => `<script id="site-schema" type="application/ld+json">${serializeJson(structuredData(listings))}</script></head>`);
   await writeFile(path, html);
+
+  // One static page per listing from a single template. No client script: the page is plain HTML and CSS.
+  const cabins = withInstagramLinks(listings, publishedInstagramLinks(await readJson('../data/instagram-post-history.json')));
+  const headlines = new Map((await readJson('../data/instagram-plan.json')).posts.map(post => [post.listingId, post.headline]));
+  const year = new Date(renderedAt).getFullYear();
+  const pageTemplate = template.replace(/<script type="module"[^>]*><\/script>\s*/g, '').replace(/<link rel="modulepreload"[^>]*>\s*/g, '');
+  for (const cabin of cabins) {
+    const state = splitLocation(cabin.location).state;
+    const nearby = cabins.filter(other => other.id !== cabin.id && splitLocation(other.location).state === state).slice(0, 8);
+    const body = renderToStaticMarkup(createElement(CabinPage, { cabin, headline: headlines.get(cabin.id), nearby, year }));
+    const { url, title, description } = cabinMeta(cabin);
+    let page = pageTemplate.replace('<div id="root"></div>', () => `<div id="root">${body}</div>`);
+    page = setTag(page, /(<title>)[^<]*(<\/title>)/, title);
+    page = setTag(page, /(<link rel="canonical" href=")[^"]*(")/, url);
+    page = meta('description', page, description);
+    page = meta('og:type', page, 'article');
+    page = meta('og:url', page, url);
+    for (const key of ['og:title', 'twitter:title']) page = meta(key, page, title);
+    for (const key of ['og:description', 'twitter:description']) page = meta(key, page, description);
+    if (cabin.photo?.url.startsWith('https://')) {
+      for (const key of ['og:image', 'twitter:image']) page = meta(key, page, cabin.photo.url);
+      page = meta('og:image:width', page, cabin.photo.width);
+      page = meta('og:image:height', page, cabin.photo.height);
+      page = meta('og:image:alt', page, cabin.photo.alt);
+    }
+    page = page.replace('</head>', () => `<script type="application/ld+json">${serializeJson(cabinStructuredData(cabin))}</script></head>`);
+    const dir = new URL(`../dist/${cabinPath(cabin)}`, import.meta.url);
+    await mkdir(dir, { recursive: true });
+    await writeFile(new URL('index.html', dir), page);
+  }
+
+  const day = value => value ? `<lastmod>${value.slice(0, 10)}</lastmod>` : '';
+  const newest = listings.map(item => item.lastCheckedAt).filter(Boolean).sort().at(-1);
+  const urls = [`<url><loc>${SITE_URL}</loc>${day(newest)}</url>`, ...listings.map(item => `<url><loc>${SITE_URL}${cabinPath(item)}</loc>${day(item.lastCheckedAt)}</url>`)];
   await writeFile(new URL('../dist/robots.txt', import.meta.url), `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}sitemap.xml\n`);
-  await writeFile(new URL('../dist/sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE_URL}</loc></url></urlset>\n`);
-  console.log(`Prerendered ${listings.length} retained listings: ${SITE_TITLE}`);
+  await writeFile(new URL('../dist/sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
+  console.log(`Prerendered ${listings.length} retained listings and ${cabins.length} cabin pages: ${SITE_TITLE}`);
 } finally { await server.close(); }

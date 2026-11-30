@@ -30,8 +30,15 @@ that never runs JavaScript can see the last deployed snapshot until a new releas
 The build emits:
 
 - `robots.txt`, allowing public pages and pointing to the sitemap.
-- `sitemap.xml`, listing the canonical homepage only. Filter combinations and
-  external listing pages are not invented as local URLs.
+- One generated page per listing at `/cabins/<town>-<state>-<address>/`
+  (for example `/cabins/forsyth-ga-287-dumas-rd/`), built from a single
+  template (`src/components/CabinPage.tsx`) by `scripts/prerender-site.mjs`.
+  Nothing is maintained per listing: pages appear on the next build. Each has
+  its own title, description, canonical, Open Graph image, `RealEstateListing`
+  JSON-LD, the original-listing link, the Instagram post link when one exists,
+  and links to other cabins in the same state. These pages ship no client script.
+  The build fails if two listings would share a URL. Homepage cards link to them.
+- `sitemap.xml`, listing the homepage and every cabin page with `lastmod`.
 - `WebSite` and `CollectionPage`/`ItemList` JSON-LD describing the source-linked
   collection. This does not claim Google rich-result eligibility or create
   unsupported product offers or ratings.
