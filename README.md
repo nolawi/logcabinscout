@@ -9,7 +9,8 @@ current DNS work, workflow rules, and the latest implemented/released distinctio
 
 ## Project planning
 
-See the [project plan and 20-item backlog](docs/project/backlog.md) for domain,
+Open work is tracked in [GitHub issues](https://github.com/nolawi/logcabinscout/issues).
+The [project plan](docs/project/backlog.md) keeps background and history for domain,
 website/Instagram integration, brand, dashboard, automation, and marketing work.
 A [Notion import CSV](docs/project/backlog-notion-import.csv) uses matching task IDs.
 The [domain, brand and automation breakdown](docs/project/brand-domain-automation.md)

@@ -147,7 +147,8 @@ them. New compiled website post links become live after a manual site deployment
 
 ## Long-term backlog and next order
 
-- [Canonical backlog](backlog.md) — stable LCS IDs; 09 and 13 implemented.
+- [GitHub issues](https://github.com/nolawi/logcabinscout/issues) — the single backlog since 2026-12-01; titles keep LCS IDs.
+- [Project plan and history](backlog.md) — LCS ID to issue map; 02, 09 and 13 implemented.
 - [Madison County guide side project](madisoncova.md) — LCS-21; planned host madisoncova.logcabinscout.com.
 - [Domain/brand/automation breakdown](brand-domain-automation.md) — detailed subtasks.
 - [Domain register](domain-register.csv) — owner-reported purchase; costs/renewal pending.

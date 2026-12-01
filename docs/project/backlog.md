@@ -9,7 +9,7 @@ a useful website, and an Instagram account connected through one listing catalog
 shared visuals, and a manageable publishing workflow. Grow reach while keeping
 operating costs low and listing facts traceable to their original sources.
 
-This document is the canonical project backlog. The user authorized this plan;
+This document was the canonical project backlog until December 1, 2026; open work now lives in GitHub issues. The user authorized this plan;
 items below describe future work, not completed implementations or authorization
 to buy domains, incur recurring charges, or turn on unattended publishing.
 
@@ -32,49 +32,38 @@ to buy domains, incur recurring charges, or turn on unattended publishing.
   exists; unattended publishing is not enabled. Meta cannot follow accounts or
   change the profile photo through the current connection.
 
-## Tracking rules
+## Where work is tracked
 
-Statuses: Ready, Backlog, In progress, Blocked, Done. Done items link to evidence;
-new subtasks start unimplemented.
-Priority P0 = launch foundation, P1 = operating workflow, P2 = growth/optional.
-Work on one main item at a time. Record evidence before setting Done. Keep IDs
-stable across this file, GitHub issues, and Notion. No arbitrary delivery dates.
+**GitHub issues are the single backlog:** https://github.com/nolawi/logcabinscout/issues
 
-### Early — connect the brand (1–7)
+The LCS tables that used to live here moved to issues on December 1, 2026. Done
+items (LCS-02, 09, 13) were not carried over. Issue titles keep the LCS IDs.
+Labels: `P0`/`P1`/`P2` priority; `seo`, `instagram`, `website`, `ops`, `data`,
+`brand`, `housekeeping` area; `owner-action` (needs the owner's account),
+`decision` (needs an owner choice) and `on-hold`.
 
-| ID | Priority | Status | Task | Done when | Depends on |
-|---|---|---|---|---|---|
-| LCS-01 | P0 | In progress | Choose and register an inexpensive branded domain for one year | Complete subtasks 01a–01e in brand-domain-automation.md: live availability and first-year/renewal comparison, owner-selected one-year checkout, and domain register with renewal reminders. Targets are planning budgets, not price or availability claims. Purchase only with explicit domain/cost authorization. | — |
-| LCS-02 | P0 | Done | Connect the permanent website domain | Configure DNS, GitHub Pages, HTTPS and apex/www. See the production launch evidence below. | 01 |
-| LCS-03 | P0 | In progress | Complete the domain migration for SEO and integrations | Update canonical URLs, sitemap, social previews, repository settings, and any Meta OAuth/privacy URLs actually in use; verify public links and search-console setup. | 02 |
-| LCS-04 | P0 | Backlog | Connect the Instagram profile to the website | Set the permanent website in the profile link and a clear bio; upload the selected profile icon manually. Verify the link opens the correct site. | 02, 06 |
-| LCS-05 | P0 | Ready | Make website and Instagram navigation feel connected | Audit the existing header link; add useful Instagram links to footer/about or listing context, and define a simple Instagram landing route. Avoid a heavy embedded feed. Verify each route. | — |
-| LCS-06 | P0 | In progress | Deliver one coherent brand kit across website and Instagram | Complete 06a–06h: positioning, editable logo master, icon/wordmark/favicon/preview exports, existing color/type rules, compact website pass, post templates, profile copy and cross-channel acceptance. Follow brand-domain-automation.md; preserve the selected direction and visual distinction. | — |
-| LCS-07 | P1 | Ready | Simplify the website around finding cabins | Review desktop header, cards, photo hierarchy, filters, and original-listing actions; make listings immediately accessible. No new hero, long introductory copy, or dedicated mobile redesign in this phase. | — |
+| ID | Issue |
+|---|---|
+| LCS-01 | #18 |
+| LCS-03 | #19 |
+| LCS-04 | #20 |
+| LCS-05 | #21 |
+| LCS-06 | #22 |
+| LCS-07 | #23 |
+| LCS-08 | #24 |
+| LCS-10 | #25 |
+| LCS-11 | #26 |
+| LCS-12 | #27 |
+| LCS-14 | #28 |
+| LCS-15 | #29 |
+| LCS-16 | #30 |
+| LCS-17 | #31 |
+| LCS-18 | #32 |
+| LCS-19 | #33 |
+| LCS-20 | #34 |
+| LCS-21 | #35 |
 
-### Next — manage one operation (8–15)
-
-| ID | Priority | Status | Task | Done when | Depends on |
-|---|---|---|---|---|---|
-| LCS-08 | P1 | Ready | Define one shared listing and content model | Document stable property IDs, source facts, review dates, photo provenance, captions, slide selections, queue states, and published Instagram IDs/links. Decide which fields remain file-backed initially. | — |
-| LCS-09 | P1 | Done | Link published Instagram posts to website listings | Join publication history to property IDs; show verified post links on relevant cards/detail views. Keep this to simple secondary links; no Instagram-only filter or promotional badges. No guessed links or browser-only API secrets. | 05, 08 |
-| LCS-10 | P1 | Backlog | Build a private operations dashboard | Secure the operator view; show candidates, stale listings, ready posts, published posts, failures, and last successful jobs. Start read-only; add actions only as needed. | 08 |
-| LCS-11 | P1 | Backlog | Connect Supabase when the dashboard needs it | Review the existing schema, migrate a small sample, apply access rules, keep tokens server-side, and preserve stable IDs/history. Document rollback/export. Stay file-backed until persistence needs justify migration. | 08, 10 |
-| LCS-12 | P1 | Ready | Expand reliable nationwide discovery | Improve free-first state rotation, source coverage, log-home evidence, and deduplication. Review a small new batch across several states; measure candidate quality and requests. Do not introduce paid API usage by default. | — |
-| LCS-13 | P1 | Done | Keep older cabins and automate on-demand status checks | Retain aging records; build a reusable check-and-apply command with evidence and change history. Label confirmed sold/pending/off-market states; preserve uncertain checks. Replace age-only expiry with honest status labels and correct for-sale counts/SEO when implemented. See listing-lifecycle.md. | 08 |
-| LCS-14 | P1 | In progress | Automate preparation and maintain a seven-post ready buffer | Build on existing tools: repeatable discovery/check/selection/caption/cover preparation, resumable queue, exception report and seven distinct ready posts. Preserve current four-slide/caption format. Manual/source uncertainty review where needed; no posting merely from preparation. | 08 (existing file tools first; dashboard optional) |
-| LCS-15 | P1 | Backlog | Track operational health and recover publication failures | Generate a low-cost report of source failures, token/permission health, queue depth, receipts, status/photo checks and deployment drift. Preserve idempotency, backups, bounded retries and a kill switch before enabling scheduled jobs. | 08, 14 (dashboard optional) |
-
-### Consider / Later — automate and grow (16–21)
-
-| ID | Priority | Status | Task | Done when | Depends on |
-|---|---|---|---|---|---|
-| LCS-16 | P1 | Backlog | Schedule prepared Instagram posts after readiness checks | Follow automation stages A–I: solve supported source-check runner access, choose cadence/timezone/start/queue explicitly, then enable bounded scheduling with freshness checks, receipts, duplicate prevention, pause rules and a kill switch. No unattended schedule enabled by this plan. | 14, 15 |
-| LCS-17 | P2 | Backlog | Measure useful growth | Choose low-cost analytics; track Instagram-to-site visits, original-listing clicks, saves, and state interest. Use tagged profile links; establish a baseline before claiming improvements. | 02, 04 |
-| LCS-18 | P2 | Backlog | Expand useful SEO content | Add state/location pages only where inventory supports them, strengthen listing metadata/internal links, and verify search indexing on the permanent domain. Avoid thin mass-generated pages. | 03, 12, 13 |
-| LCS-19 | P2 | Backlog | Test log-home editorial themes and light audience growth | Use the reference review without copying Cheap Old Houses: test affordable/wooded/waterfront/mountain themes, keep source links, measure outcomes and consider a quiet opt-in digest or submitted cabins later. No subscription-heavy homepage, invented success stories or unauthorized outreach. | 06, 17 |
-| LCS-20 | P2 | Ready | Run a weekly project and backlog review | Review inventory, published content, failures, spend, and results; select the next item; update statuses and evidence; maintain this repository backlog. Consider alerts, email digests, or advanced filters only after core usage supports them. | — |
-| LCS-21 | P2 | Ready | Run the Madison County, VA guide as a side project (madisoncova) | Follow [madisoncova.md](madisoncova.md): owner adds CNAME `madisoncova → nolawi.github.io` at GoDaddy; guide moves to https://madisoncova.logcabinscout.com/; submit its sitemap under the existing Search Console domain property; add a footer/Guides link and "Local guide: Madison County, VA" links on listings in Madison and neighbouring counties. Guide backlog lives in nolawi/madisoncova issues (#4 SEO, #5 data). No DNS edit or deployment without the owner. | 03 |
+The rest of this file is kept as history and background.
 
 ## Photo framing and selection
 
