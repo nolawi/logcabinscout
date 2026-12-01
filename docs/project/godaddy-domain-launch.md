@@ -1,10 +1,6 @@
 # Connect logcabinscout.com from GoDaddy to GitHub Pages
 
-November 28, 2026: owner reports purchasing the selected new domain at GoDaddy.
-Target is logcabinscout.com, based on the selected checkout target; the receipt,
-registration term, exact cost, renewal date/rate and auto-renew setting have not
-been inspected. Record these from GoDaddy when available; do not infer them from
-the earlier one-year research or Porkbun prices.
+November 28, 2026: logcabinscout.com is registered at GoDaddy.
 
 The production site runs at https://logcabinscout.com/ on GitHub Pages. The
 [launch deployment](https://github.com/nolawi/logcabinscout/actions/runs/46149875312)
@@ -50,11 +46,9 @@ listing feed, photo loading, Instagram/source links, search and saved cabins.
 Certificate provisioning and DNS propagation may take time; report the actual
 status rather than promising an exact completion time.
 
-## 3. Owner + Codex: connect the profile and finish tracking
+## 3. Owner: connect the profile
 
 Manually set the Instagram profile website to https://logcabinscout.com/ after
-HTTPS is working. Keep captions linked to original property listings. Record the
-real purchase/renewal dates, costs and auto-renew preference; create reminders
-when the dates/service are known.
+HTTPS is working. Keep captions linked to original property listings.
 
-Status: DNS, Pages assignment, deployment and HTTPS verified. Profile URL and renewal tracking remain open.
+Status: DNS, Pages assignment, deployment and HTTPS verified. Profile URL remains open.
