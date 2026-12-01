@@ -15,8 +15,7 @@ preparation, status checks, queueing, publishing verification and monitoring as
 much as practical. Handle uncertain cases explicitly instead of guessing.
 
 The site is live at **https://logcabinscout.com/** on GitHub Pages. The domain
-was purchased at GoDaddy. Receipt amount, renewal date/rate and auto-renew
-decision remain unverified.
+is registered at GoDaddy.
 
 ## Current work
 
@@ -151,7 +150,6 @@ them. New compiled website post links become live after a manual site deployment
 - [Project plan and history](backlog.md) — LCS ID to issue map; 02, 09 and 13 implemented.
 - [Madison County guide side project](madisoncova.md) — LCS-21; planned host madisoncova.logcabinscout.com.
 - [Domain/brand/automation breakdown](brand-domain-automation.md) — detailed subtasks.
-- [Domain register](domain-register.csv) — owner-reported purchase; costs/renewal pending.
 - [DNS/domain launch checklist](godaddy-domain-launch.md) — current immediate task.
 - [Status checker guide](../listing-status.md) and [lifecycle rules](listing-lifecycle.md).
 - [Instagram workflow](../instagram.md), [website link mapping](../website-instagram.md).

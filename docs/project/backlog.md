@@ -44,7 +44,6 @@ Labels: `P0`/`P1`/`P2` priority; `seo`, `instagram`, `website`, `ops`, `data`,
 
 | ID | Issue |
 |---|---|
-| LCS-01 | #18 |
 | LCS-03 | #19 |
 | LCS-04 | #20 |
 | LCS-05 | #21 |
@@ -82,9 +81,9 @@ Compare the actual source image and Instagram previews before changing site CSS.
 
 ## Work after the domain launch
 
-1. **Finish the cutover (LCS-01–04).** Check Meta URLs
+1. **Finish the cutover (LCS-03–04).** Check Meta URLs
    actually in use, submit the sitemap if Search Console access is available,
-   update the Instagram profile link, and capture renewal details.
+   and update the Instagram profile link.
 2. **Finish the shared brand kit (LCS-06–07).** Build the editable master from
    the selected direction, export the icon, wordmark, favicon and social preview,
    then verify them in the compact site header and Instagram profile.
@@ -160,8 +159,7 @@ Recommended small deliveries, in order:
    current, stale, queued, published, and failed items. Defer hosted dashboard,
    authentication changes, and Supabase until needed.
 
-The domain shortlist (LCS-01) can be researched alongside these; buying and DNS
-changes need the owner's selected domain and registrar access. No paid services,
+DNS changes need the owner's registrar access. No paid services,
 automatic publishing, website deployment, or implementation of these five items
 was performed in this access/planning pass.
 
@@ -248,9 +246,8 @@ in the activity log describe historical behavior and are superseded.
 
 ### Domain, branding, and automation breakdown — November 28, 2026
 
-Expanded LCS-01/02/06/14/15/16/19 into concrete sub-deliveries in
-[brand-domain-automation.md](brand-domain-automation.md). Added a domain register:
-one-year checkout and renewal costs must be recorded separately. The reference
+Expanded LCS-02/06/14/15/16/19 into concrete sub-deliveries in
+[brand-domain-automation.md](brand-domain-automation.md). The reference
 review of Cheap Old Houses suggests editorial clarity, recurring themes and
 cross-channel continuity, not a copy of its brand, cheap-house positioning or
 subscription-first homepage.
@@ -262,36 +259,9 @@ runner and the owner's chosen cadence. No domain purchase, DNS/profile change,
 paid service, website deployment or scheduled post was performed by this update.
 
 
-### Domain shortlist researched — November 28, 2026
+### Domain registered; DNS migration next — November 28, 2026
 
-[Name and published-rate comparison](domain-shortlist-2026-11-28.md) recommends
-logcabinscout.com at Porkbun: published standard .com registration/renewal $11.81.
-Namecheap advertises an eligible new-customer $6.48 first-year promo but lists
-$19.98 renewal, with applicable ICANN fee extra. Registry lookups returned no
-record; checkout availability is not guaranteed. See the report for conditions.
-01a–01c research is recorded; LCS-01 is not Done. Domain/registrar selection,
-checkout authorization, purchase, dates and renewal reminders remain outstanding.
-The domain register records the recommendation without claiming ownership.
-
-
-### Registrar selected — November 28, 2026
-
-Owner selected **GoDaddy** for the logcabinscout.com target and reported being
-signed into Chrome. The domain register now reflects that preference, replacing
-the earlier Porkbun recommendation. Actual one-year availability, checkout total,
-renewal price, payment and registration are not verified. Browser control is not
-available to this chat, so no cart or purchase was performed. Owner checkout is
-the next dependency; hosting, paid SSL and email add-ons are not needed for the
-existing GitHub Pages site. Record the receipt/dates after purchase, then proceed
-to DNS/HTTPS migration.
-
-
-### Domain purchased; DNS migration next — November 28, 2026
-
-Owner reports purchasing the selected logcabinscout.com domain at GoDaddy.
-The domain register reflects the purchase, with cost, actual renewal date/term,
-and auto-renew still unverified. LCS-01 remains In progress until those tracking
-fields are completed; LCS-02 is Ready. Public DNS does not yet point to GitHub
+logcabinscout.com is registered at GoDaddy. LCS-02 is Ready. Public DNS does not yet point to GitHub
 Pages at that checkpoint.
 
 [GoDaddy launch checklist](godaddy-domain-launch.md) contains the four apex A
@@ -306,7 +276,7 @@ made in this update.
 [HANDOFF.md](HANDOFF.md) captures long-term goals, channel preferences, code and
 release state, verified tool limits, and the immediate GoDaddy DNS migration.
 A new chat should read it, inspect current DNS/tool access, and resume the domain
-connection rather than repeating finished work or domain purchase.
+connection rather than repeating finished work.
 
 
 ### Permanent site launched — November 28, 2026
@@ -326,8 +296,8 @@ and social preview. Website assets are ready for the next manual release.
 ### Search verification and content pilot — November 28, 2026
 
 Google Search Console verified the domain via DNS and reported Success for the
-submitted sitemap. GoDaddy displays a November 28, 2027 renewal at $22.99 per year.
-The receipt, auto-renew preference, and Meta account-side URLs remain unverified.
+submitted sitemap.
+Meta account-side URLs remain unverified.
 The new Instagram avatar is live. The profile website link is deferred by the
 owner because Instagram requires its mobile app.
 
