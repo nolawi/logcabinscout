@@ -16,14 +16,12 @@ root. The visible minimal design is unchanged; its accessible page heading remai
 
 A safely escaped JSON snapshot lets React hydrate that same markup. On mounting,
 the client rechecks freshness using the visitor's clock, fetches the current feed,
-and retains the usual search/filter/sort behavior. Schema updates when listings
-expire or the feed fails, rather than advertising hidden expired records to
-JavaScript-capable crawlers. Snapshot JSON and JSON-LD escape HTML-sensitive text.
+and retains the usual search/filter/sort behavior. Schema updates when listing
+status labels change or the feed fails. Snapshot JSON and JSON-LD escape HTML-sensitive text.
 
 Static HTML is a release-time snapshot: it does not update by itself. Regenerate
-and redeploy when the collection changes, including when entries expire. The
-browser's existing 30-day expiry still applies between deployments; a crawler
-that never runs JavaScript can see the last deployed snapshot until a new release.
+and redeploy when the collection changes. A crawler that never runs JavaScript
+sees the last deployed snapshot until a new release.
 
 ## Crawl files and structured data
 
@@ -56,12 +54,6 @@ Domain verification requires access to the domain's DNS settings; a URL-prefix
 property can instead use a supplied verification HTML file or meta tag. Do not
 invent a verification token or add one until Google supplies it.
 
-Search Console and search-engine indexing have not been configured by this code
-change. Indexing and rankings are controlled by search engines. Future source
-pushes remain separate from the site's manual deployment workflow.
-
-## Search Console record
-
-On November 28, 2026, Google verified the domain property through the GoDaddy
-DNS TXT record and reported Success for the submitted sitemap. The verification
-record remains in DNS. Sitemap acceptance does not establish indexing.
+The domain property is verified in Google Search Console through a DNS TXT
+record, and the sitemap is submitted there. Sitemap acceptance does not
+establish indexing; indexing and rankings are controlled by search engines.

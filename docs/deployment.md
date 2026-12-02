@@ -5,7 +5,24 @@ Application source and GitHub Pages repository: `nolawi/logcabinscout`
 
 GitHub Pages uses **GitHub Actions** as its source. Configure
 `logcabinscout.com` as the custom domain and enforce HTTPS once GitHub provisions
-the certificate. See the [GoDaddy launch checklist](project/godaddy-domain-launch.md).
+the certificate.
+
+## DNS
+
+The domain is registered at GoDaddy. DNS points at GitHub Pages:
+
+| Type | Name | Value |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | nolawi.github.io |
+| CNAME | madisoncova | nolawi.github.io (the [Madison County guide](https://github.com/nolawi/madisoncova)) |
+
+A TXT record verifies the domain in Google Search Console. Leave email/MX and
+other unrelated records alone. Reference:
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
 
 ## Deploy
 

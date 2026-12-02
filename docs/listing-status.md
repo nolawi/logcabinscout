@@ -1,6 +1,6 @@
 # On-demand listing status and retained homes
 
-Ask Codex to “check listing statuses” to run the existing command. No scheduler,
+Run the command below to check listing statuses. No scheduler,
 paid API, database, or credentials are needed. The command never deploys the site
 or posts to Instagram. It uses original public listing pages, not search snippets:
 Zillow property pages, and Bright MLS listings on the Funkhouser broker site
@@ -69,12 +69,10 @@ Deployment remains manual. New status fields require deploying this client versi
 alongside its generated feed; do not publish a status-enabled feed to an older
 client independently.
 
-## Validation and initial trial
+## Testing
 
 Unit and CLI fixtures cover explicit statuses, unknown/conflicting sources,
 identity mismatch, idempotency, preservation of dates/prices, transaction rollback,
 batch/due limits, retained historical records, labels, and draft exclusion.
-A three-property live trial on November 28, 2026 confirmed Harpers Ferry pending,
-Greenbush active, and Floyd active. Its evidence is committed in the audit ledger.
-Only those three records were status-checked; the remaining collection was not
-bulk reverified. Website deployment has not been run.
+Existing Instagram posts are historical snapshots: a later status change never
+deletes, republishes or edits them.
