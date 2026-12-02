@@ -1,5 +1,5 @@
 import ArrowIcon from './ArrowIcon';
-import ProjectsMenu from './ProjectsMenu';
+import SiteHeader, { FooterInstagram } from './SiteHeader';
 import type { Cabin } from '../types/cabin';
 import { cabinPath, splitLocation } from '../lib/cabin-pages.mjs';
 import { localGuideFor } from '../lib/local-guides.mjs';
@@ -22,11 +22,7 @@ export default function CabinPage({ cabin, headline, nearby, year }: CabinPagePr
   const guide = localGuideFor(cabin.location);
   const photo = cabin.photo;
   return <>
-    <header className="header">
-      <a className="brand" href={base} aria-label="Log Cabin Scout home"><img src={base + 'logo-mark.svg'} alt="" width="40" height="40" /><span className="brand-wordmark">LOG CABIN <strong>SCOUT</strong></span></a>
-      <nav className="main-nav" aria-label="Main"><ProjectsMenu /></nav>
-      <a className="instagram-link" href="https://www.instagram.com/logcabinscout/" target="_blank" rel="noopener noreferrer" aria-label="Log Cabin Scout on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg><span>Instagram</span></a>
-    </header>
+    <SiteHeader />
     <main className="cabin-page">
       <nav className="breadcrumbs" aria-label="Breadcrumb"><a href={base}>All log cabins</a> <span aria-hidden="true">/</span> <span>{state || cabin.location}</span></nav>
       <article>
@@ -53,6 +49,6 @@ export default function CabinPage({ cabin, headline, nearby, year }: CabinPagePr
         <ul>{nearby.map(other => <li key={other.id}><a href={base + cabinPath(other)}>{other.title}, {other.location}</a> <span>{dollars.format(other.price)}</span></li>)}</ul>
       </section>}
     </main>
-    <footer><span>© {year} Log Cabin Scout</span><a href={base}>Browse all log cabins for sale</a></footer>
+    <footer><span>© {year} Log Cabin Scout</span><FooterInstagram /><a href={base}>Browse all log cabins for sale</a></footer>
   </>;
 }

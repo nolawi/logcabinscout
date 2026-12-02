@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { publishedInstagramLinks, withInstagramLinks } from './instagram.ts';
+import { publishedInstagramLinks, recentInstagramPosts, withInstagramLinks } from './instagram.ts';
 const published = { listingId:'zillow:1', state:'published', permalink:'https://www.instagram.com/p/Verified_123-/' };
 
 test('only published entries with verified, safe Instagram post permalinks are exposed', () => {
@@ -24,4 +24,12 @@ test('later confirmed history replaces earlier links without unconfirmed entries
  const latest={...published,permalink:'https://instagram.com/reel/Latest/'};
  const links=publishedInstagramLinks({posts:[published,latest,{...published,state:'needs-review'}]});
  assert.equal(links.get('zillow:1'),latest.permalink);
+});
+
+test('recent posts list each listing once, at its latest confirmed post, newest first', () => {
+ const post=(listingId,code,publishedAt,state='published')=>({listingId,state,publishedAt,permalink:`https://www.instagram.com/p/${code}/`});
+ const recent=recentInstagramPosts({posts:[post('a','A1','2026-11-01T00:00:00Z'),post('b','B1','2026-11-03T00:00:00Z'),post('a','A2','2026-11-05T00:00:00Z'),
+  post('c','C1',undefined),post('b','B2','2026-11-09T00:00:00Z','needs-review'),post('d','D1','2026-11-02T00:00:00Z')]});
+ assert.deepEqual(recent.map(item=>item.permalink.split('/')[4]),['A2','B1','D1','C1']);
+ assert.deepEqual(recentInstagramPosts(null),[]);
 });
