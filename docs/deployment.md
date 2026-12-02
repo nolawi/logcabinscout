@@ -37,3 +37,11 @@ External image hosts can fail independently; branded fallbacks remain available.
 
 To roll back, revert the relevant source commit on `main`, then manually run the
 deployment workflow to publish the reverted app. GitHub manages the HTTPS certificate.
+
+## Operations report
+
+Run `npm run ops:report` from a checkout to print a Markdown report. It reads
+the checked-out commit, the live listing feed, and public GitHub Actions run
+summaries. Run it on current `main` to compare the intended production data
+against the live feed. It does not need tokens or change listings, queues,
+Instagram, or deployments.
