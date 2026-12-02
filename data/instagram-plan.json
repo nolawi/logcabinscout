@@ -529,6 +529,18 @@
         "interior": 12
       },
       "notes": "The listing says the home is being cleared out."
+    },
+    {
+      "id": "fetchett-road-va",
+      "listingId": "mls:VAWR2015572",
+      "coverLocation": "Bentonville, VA",
+      "headline": "A Log Home on Two Acres in Bentonville",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 1,
+        "land": 3,
+        "interior": 16
+      }
     }
   ]
 }

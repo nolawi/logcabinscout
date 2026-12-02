@@ -2244,6 +2244,59 @@
           "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8054/4725/4362/805447254362_1440_1080_WM_73k3QPfNWykHJjHh.jpg"
         }
       ]
+    },
+    {
+      "id": "fetchett-road-va",
+      "headline": "A Log Home on Two Acres in Bentonville",
+      "checkedAt": "2026-12-02T01:42:52.428Z",
+      "listing": {
+        "id": "mls:VAWR2015572",
+        "title": "938 Fetchett Road",
+        "location": "Bentonville, Virginia",
+        "price": 559000,
+        "acreage": 2.03,
+        "bedrooms": 3,
+        "bathrooms": 3,
+        "squareFeet": 2308,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.funkhousergroup.com/property/938-fetchett-road-bentonville-va-22610/109371681/",
+        "photo": {
+          "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/8287/6318/805382876318_1440_1080_WM_QCVKiZYr-TStCOkK.jpg",
+          "sourceUrl": "https://www.funkhousergroup.com/property/938-fetchett-road-bentonville-va-22610/109371681/",
+          "alt": "Rear exterior of the log home at 938 Fetchett Road in Bentonville, Virginia",
+          "credit": "Bright MLS / Samson Properties",
+          "width": 1440,
+          "height": 1080,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-12-02T01:42:17.924Z"
+      },
+      "caption": "A Log Home on Two Acres in Bentonville\n\n938 Fetchett Road · Bentonville, Virginia\n$559,000 · 2.03 acres\n3 beds · 3 baths · 2,308 sq ft\n\nhttps://www.funkhousergroup.com/property/938-fetchett-road-bentonville-va-22610/109371681/\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #VirginiaRealEstate\n\nPhotos: Bright MLS / Samson Properties.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/8287/6318/805382876318_1440_1080_WM_QCVKiZYr-TStCOkK.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/2273affcb1a06509130b.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8053/8287/6308/805382876308_1440_1080_WM_NEgVspW5-xwP_MN_.jpg",
+          "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8053/8287/6308/805382876308_1440_1080_WM_NEgVspW5-xwP_MN_.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/8287/4992/805382874992_1440_1080_WM_-BaGjdtdgcU2DfBf.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/8287/4992/805382874992_1440_1080_WM_-BaGjdtdgcU2DfBf.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/8287/5766/805382875766_1440_1080_WM_nkyx5IgUuGa5S41W.jpg",
+          "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/8287/5766/805382875766_1440_1080_WM_nkyx5IgUuGa5S41W.jpg"
+        }
+      ]
     }
   ]
 }
