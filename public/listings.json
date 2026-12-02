@@ -1435,5 +1435,30 @@
     "verified": true,
     "saleStatus": "active",
     "lastCheckedAt": "2026-11-29T01:21:35.948Z"
+  },
+  {
+    "id": "mls:VAWR2015572",
+    "title": "938 Fetchett Road",
+    "location": "Bentonville, Virginia",
+    "price": 559000,
+    "acreage": 2.03,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "squareFeet": 2308,
+    "propertyType": "Log cabin",
+    "listingUrl": "https://www.funkhousergroup.com/property/938-fetchett-road-bentonville-va-22610/109371681/",
+    "photo": {
+      "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/8287/6318/805382876318_1440_1080_WM_QCVKiZYr-TStCOkK.jpg",
+      "sourceUrl": "https://www.funkhousergroup.com/property/938-fetchett-road-bentonville-va-22610/109371681/",
+      "alt": "Rear exterior of the log home at 938 Fetchett Road in Bentonville, Virginia",
+      "credit": "Bright MLS / Samson Properties",
+      "width": 1440,
+      "height": 1080,
+      "allowCropping": false,
+      "variants": []
+    },
+    "verified": true,
+    "saleStatus": "active",
+    "lastCheckedAt": "2026-12-02T01:42:17.924Z"
   }
 ]
