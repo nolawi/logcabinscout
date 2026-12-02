@@ -32,8 +32,7 @@ variety. Original Virginia record details and review timestamps were preserved.
 
 ## North Carolina, Pennsylvania, and Montana expansion
 
-Nine additional source-backed log homes expand the collection to 26 properties
-across six states. Source descriptions and exterior photos were inspected.
+Nine additional source-backed log homes were added from six states. Source descriptions and exterior photos were inspected.
 Prices and dates remain in the reviewed records; no paid API calls were made.
 Home details were also added to the previously sourced Tennessee and Colorado
 records using their original source-page data. Unknown facts on older records
@@ -53,8 +52,7 @@ remain omitted; original review timestamps were preserved.
 
 ## West Virginia, Georgia, Kentucky, and Idaho expansion
 
-Eleven new source-backed listings bring the collection to 37 properties across
-ten states. The selected exterior photos and primary-residence descriptions were
+Eleven more source-backed listings were added. The selected exterior photos and primary-residence descriptions were
 inspected. A keyword match referring only to bathroom styling was excluded.
 No paid API calls were made, and existing records were preserved unchanged.
 
@@ -72,11 +70,10 @@ No paid API calls were made, and existing records were preserved unchanged.
 | [69 Skyview Ln](https://www.zillow.com/homedetails/69-Skyview-Ln-Boise-ID-83716/89895546_zpid/) | Boise, Idaho | $449,900 | 3 | 2 | 1552 |
 | [948 E 900 N](https://www.zillow.com/homedetails/948-E-900-N-Shelley-ID-83274/113286835_zpid/) | Shelley, Idaho | $580,000 | 3 | 2 | 2729 |
 
-## November 12 nationwide expansion
+## Nationwide expansion
 
 Ten individually checked listings add Arkansas, Maine, Michigan, Minnesota,
-Missouri, New Hampshire, New York, Oregon, Washington, and Wisconsin. The
-collection now contains 47 properties across 20 states. Existing records and
+Missouri, New Hampshire, New York, Oregon, Washington, and Wisconsin. Existing records and
 their review dates were preserved. No paid API calls were made.
 
 Each source identified the primary home as a log cabin/home and reported it

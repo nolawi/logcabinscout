@@ -16,13 +16,7 @@ Row-level security allows public reads **only** for active, verified listings.
 No browser/user write policy is configured. Scheduled ingestion should use a
 trusted server-side service credential, never a frontend environment variable.
 
-## Next steps
+## Status
 
-1. Create a Supabase project when ready.
-2. Apply migrations through the Supabase CLI or SQL editor.
-3. Choose a property data provider, and verify its terms allow storing and displaying
-   listing details/photos and linking to the originating source.
-4. Build a server-side ingestion job with upsert/deduplication.
-5. Connect the React UI with the Supabase public URL and publishable key.
-
-There is **no live database connected** at this stage. The UI currently reads manually reviewed real listings from a static JSON feed.
+No live database is connected; the site reads the reviewed JSON feed. Connecting
+Supabase is tracked in issue #26 and only happens if a dashboard needs it.

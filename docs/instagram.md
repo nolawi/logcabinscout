@@ -102,11 +102,10 @@ caption, photo origins, and slide order for the first four-slide post.
 The weekly workflow still generates photo-only previews; final four-slide
 selection and cover preparation use this documented editorial process.
 
-Instagram profile icon/bio edits and deletion of old test posts remain manual
-with the current connection. The attempted cleanup returned Meta error code 10;
-no deletion was confirmed. Do not assume old posts have been removed.
+Instagram profile icon/bio edits and post deletion are manual; the current Meta
+connection cannot do them.
 
-### Current cover and caption styling
+### Cover and caption styling
 
 Cover text is white and centered horizontally in the lower part of the image:
 location above price, with a subtle shadow. At 1280px image width, location uses
@@ -115,9 +114,9 @@ Browser checks verify position, fit, and image loading.
 The original photograph, aspect ratio, and source watermark remain intact.
 
 `buildInstagramCaption` is shared by weekly drafts and manually prepared posts.
-It puts a short editorial headline first, then the bare listing URL on its own
-line, followed by verified address/location, price and
-acreage, followed by known beds/baths/square footage. Five relevant hashtags
+It puts a short editorial headline first, then verified address/location, price
+and acreage, and known beds/baths/square footage, then the bare listing URL on
+its own line (see [caption order](#caption-order)). Five relevant hashtags
 include a state-specific real estate tag. Photo credit is the last line.
 Unknown home facts are omitted. There is no temporary-domain promotion or
 availability boilerplate. The publisher reads back a successful post's permalink
@@ -128,7 +127,7 @@ and child count when available; verification failure never retries publishing.
 Use an original, fact-based headline of roughly five words for each selected
 property. Pass it as `buildInstagramCaption(row, { headline })`; a location-based
 headline is used for weekly previews when no editorial title is supplied.
-Headline text is one short line and precedes the unlabelled listing URL.
+Headline text is one short line.
 Do not imply amenities or property features without source evidence. The
 Florence post uses “Off Grid With Bitterroot Views”, matching its live listing.
 Earlier published posts and dated manifests retain their original formatting.
@@ -205,16 +204,14 @@ Only Git history pushes are retried (up to three attempts, with a rebase on the
 latest main before each push). Meta publish requests are never retried. If
 history still fails to sync, recover the receipt from the Actions artifact or
 verified run log and update the existing claim to `published`; do not dispatch
-that property again. The first three queue posts were all confirmed with four
-images; Rock Cave's receipt was reconciled after GitHub rejected its first
-history push with a transient `commit_refs` failure.
+that property again.
 
-### Caption order (November 19, 2026)
+### Caption order
 
-New captions use headline, blank line, property address/location and home facts,
-blank line, then the bare original listing URL. Material notes follow the URL;
-five hashtags and the final photo credit remain. This supersedes the earlier
-URL-first examples. Existing published captions are retained.
+Captions use headline, blank line, property address/location and home facts,
+blank line, then the bare original listing URL. Material notes follow the URL,
+then five hashtags, and the photo credit last. Existing published captions are
+kept as they are.
 
 ### Ambiguous publish response recovery
 

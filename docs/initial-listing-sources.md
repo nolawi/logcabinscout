@@ -1,4 +1,4 @@
-# Initial sourced cabin listings — November 7, 2026
+# Initial sourced cabin listings
 
 These are manually sourced from public brokerage listing pages, not RentCast.
 Asking prices and sale status may change; original listing links are the
@@ -13,9 +13,5 @@ authoritative destination for visitors.
 Source links and display fields are stored in
 `data/reviewed-listings.json`. Remote source photographs are now embedded with
 linked credits; see [photo sources](property-photos.md).
-
-The site has no ongoing status verification yet. Review timestamps are preserved
-in the feed. The browser hides records at thirty days, including on static
-deployments, without advancing their review timestamps.
 
 Do not imply these listings are nationwide coverage or originated from RentCast.
