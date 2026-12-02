@@ -15,6 +15,14 @@ Cards keep the original source links and add a secondary “View on Instagram”
 link. There is no Instagram-only filter or promotional badge. Existing search,
 state, price, sort and saved controls continue to operate on the whole collection.
 
+Every page header and footer links to the @logcabinscout profile. The footer also
+links to `/instagram/`, a static page generated at build time
+(`src/components/InstagramPage.tsx`, `recentInstagramPosts` in `src/lib/instagram.ts`).
+It lists each retained cabin with a confirmed post once, newest post first, with a
+link to its cabin page and to the post. It is plain links: no embedded feed, images,
+badges or filter. It suits the Instagram profile link
+(`https://logcabinscout.com/instagram/`) and is in the sitemap.
+
 The history is read at build time, shared by prerendering and client rendering.
 New post links appear on the website after the next manual website build/deploy;
 posting to Instagram alone does not redeploy the website. No Meta requests,

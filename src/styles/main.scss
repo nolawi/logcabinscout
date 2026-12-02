@@ -154,3 +154,13 @@ footer a { color: var(--paper); text-decoration: underline; text-underline-offse
 .cabin-nearby a { color: var(--pine); text-decoration: underline; text-underline-offset: 3px; }
 .cabin-nearby a:hover { color: var(--rust); }
 .cabin-nearby span { color: var(--ink-soft); white-space: nowrap; }
+
+// Generated /instagram/ page: cabins posted on Instagram, newest first
+.instagram-page h1 { margin-bottom: 8px; }
+.instagram-page .cabin-headline a { color: var(--pine); text-decoration: underline; text-underline-offset: 3px; }
+.instagram-posts { margin: 0; padding: 0; list-style: none; }
+.instagram-posts li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.instagram-post-title { flex: 1 1 320px; color: var(--pine); font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.instagram-post-title:hover { color: var(--rust); }
+.instagram-post-meta { color: var(--ink-soft); font-size: 13px; }
+.instagram-posts .card-instagram-link { margin-top: 0; }
