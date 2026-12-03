@@ -473,8 +473,12 @@
     {
       "queueId": "fetchett-road-va",
       "listingId": "mls:VAWR2015572",
-      "state": "publishing",
-      "startedAt": "2026-12-03T14:27:43.155Z"
+      "state": "published",
+      "startedAt": "2026-12-03T14:27:43.155Z",
+      "publishedAt": "2026-12-03T14:28:31.785Z",
+      "mediaId": "18651544726063311",
+      "permalink": "https://www.instagram.com/p/DgfWDA4jbTb/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
