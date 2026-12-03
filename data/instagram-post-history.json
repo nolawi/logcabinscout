@@ -469,6 +469,12 @@
       "mediaId": "18152211370562801",
       "permalink": "https://www.instagram.com/p/DgVbjskDZLe/",
       "imageCount": 4
+    },
+    {
+      "queueId": "fetchett-road-va",
+      "listingId": "mls:VAWR2015572",
+      "state": "publishing",
+      "startedAt": "2026-12-03T14:27:43.155Z"
     }
   ],
   "failedAttempts": [
