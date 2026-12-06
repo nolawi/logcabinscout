@@ -52,6 +52,10 @@ After a deployment, inspect its Actions result and open the live site on desktop
 Check the JS/CSS assets, `/listings.json`, property photos, search, sort, and reset.
 External image hosts can fail independently; branded fallbacks remain available.
 
+For the Instagram integration, verify that the homepage footer links to both
+`/instagram/` and the `@logcabinscout` profile. Open `/instagram/` directly and
+follow a sample cabin link and its corresponding Instagram post link.
+
 To roll back, revert the relevant source commit on `main`, then manually run the
 deployment workflow to publish the reverted app. GitHub manages the HTTPS certificate.
 
