@@ -11,7 +11,7 @@ export default function CabinGrid({ cabins, savedIds, onToggleSaved, emptyMessag
   return (
     <div className="grid">
       {cabins.map((cabin, index) => (
-        <CabinCard key={cabin.id} cabin={cabin} isSaved={savedIds.has(cabin.id)} onToggleSaved={onToggleSaved} variant={(index % 3) + 1} />
+        <CabinCard key={cabin.id} cabin={cabin} isSaved={savedIds.has(cabin.id)} onToggleSaved={onToggleSaved} variant={(index % 3) + 1} photoPriority={index === 0 ? "high" : index < 3 ? "eager" : undefined} />
       ))}
     </div>
   );
