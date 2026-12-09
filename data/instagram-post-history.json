@@ -479,6 +479,12 @@
       "mediaId": "18651544726063311",
       "permalink": "https://www.instagram.com/p/DgfWDA4jbTb/",
       "imageCount": 4
+    },
+    {
+      "queueId": "elverson-pa",
+      "listingId": "zillow:8932507",
+      "state": "publishing",
+      "startedAt": "2026-12-09T03:37:00.997Z"
     }
   ],
   "failedAttempts": [
