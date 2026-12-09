@@ -483,8 +483,12 @@
     {
       "queueId": "elverson-pa",
       "listingId": "zillow:8932507",
-      "state": "publishing",
-      "startedAt": "2026-12-09T03:37:00.997Z"
+      "state": "published",
+      "startedAt": "2026-12-09T03:37:00.997Z",
+      "publishedAt": "2026-12-09T03:37:33.191Z",
+      "mediaId": "18378267541245175",
+      "permalink": "https://www.instagram.com/p/DgtoUQaDONr/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
