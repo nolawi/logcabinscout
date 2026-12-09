@@ -541,6 +541,18 @@
         "land": 3,
         "interior": 16
       }
+    },
+    {
+      "id": "elverson-pa",
+      "listingId": "zillow:8932507",
+      "coverLocation": "Elverson, PA",
+      "headline": "A 1949 Log Cabin Near French Creek",
+      "photoIndexes": {
+        "cover": 25,
+        "exterior": 24,
+        "land": 33,
+        "interior": 12
+      }
     }
   ]
 }

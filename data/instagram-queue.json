@@ -2297,6 +2297,59 @@
           "imageUrl": "https://bright-media02.prd.brightmls.com/bright/images/0000/8053/8287/5766/805382875766_1440_1080_WM_nkyx5IgUuGa5S41W.jpg"
         }
       ]
+    },
+    {
+      "id": "elverson-pa",
+      "headline": "A 1949 Log Cabin Near French Creek",
+      "checkedAt": "2026-12-09T03:35:32.398Z",
+      "listing": {
+        "id": "zillow:8932507",
+        "title": "1154 Park Rd",
+        "location": "Elverson, Pennsylvania",
+        "price": 200000,
+        "acreage": 2.61,
+        "bedrooms": 1,
+        "bathrooms": 1,
+        "squareFeet": 720,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.zillow.com/homedetails/1154-Park-Rd-Elverson-PA-19520/8932507_zpid/",
+        "photo": {
+          "url": "https://photos.zillowstatic.com/fp/ad4353b73c8fb34680640b4259919845-o_a.jpg",
+          "sourceUrl": "https://www.zillow.com/homedetails/1154-Park-Rd-Elverson-PA-19520/8932507_zpid/",
+          "alt": "Exterior of 1154 Park Rd in Elverson, Pennsylvania",
+          "credit": "Bright MLS / Zillow",
+          "width": 1024,
+          "height": 474,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-08T02:17:34.547Z"
+      },
+      "caption": "A 1949 Log Cabin Near French Creek\n\n1154 Park Rd · Elverson, Pennsylvania\n$200,000 · 2.61 acres\n1 bed · 1 bath · 720 sq ft\n\nhttps://www.zillow.com/homedetails/1154-Park-Rd-Elverson-PA-19520/8932507_zpid/\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #PennsylvaniaRealEstate\n\nPhotos: Bright MLS / Zillow.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/c38e5bfcbd6d91ff11cfbe4a283dcc11-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/3a61619ad203732d87ff.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/2de67e833cb6fce1718de4ef8cc49b90-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/2de67e833cb6fce1718de4ef8cc49b90-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/12d69aec294b7f6eaa4c45e35ab6f1f0-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/12d69aec294b7f6eaa4c45e35ab6f1f0-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/88c1fee06fd0ccca29cf2c28191d19f4-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/88c1fee06fd0ccca29cf2c28191d19f4-uncropped_scaled_within_1536_1152.jpg"
+        }
+      ]
     }
   ]
 }
