@@ -553,6 +553,18 @@
         "land": 33,
         "interior": 12
       }
+    },
+    {
+      "id": "lost-river-wv",
+      "listingId": "zillow:337621252",
+      "coverLocation": "Moorefield, WV",
+      "headline": "A Log Cabin Near Lost River State Park",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 3,
+        "land": 2,
+        "interior": 4
+      }
     }
   ]
 }
