@@ -493,8 +493,12 @@
     {
       "queueId": "lost-river-wv",
       "listingId": "zillow:337621252",
-      "state": "publishing",
-      "startedAt": "2026-12-10T03:26:03.135Z"
+      "state": "published",
+      "startedAt": "2026-12-10T03:26:03.135Z",
+      "publishedAt": "2026-12-10T03:27:00.093Z",
+      "mediaId": "18137926042762707",
+      "permalink": "https://www.instagram.com/p/DgwL48hjySA/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
