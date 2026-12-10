@@ -2350,6 +2350,59 @@
           "imageUrl": "https://photos.zillowstatic.com/fp/88c1fee06fd0ccca29cf2c28191d19f4-uncropped_scaled_within_1536_1152.jpg"
         }
       ]
+    },
+    {
+      "id": "lost-river-wv",
+      "headline": "A Log Cabin Near Lost River State Park",
+      "checkedAt": "2026-12-10T03:15:16.008Z",
+      "listing": {
+        "id": "zillow:337621252",
+        "title": "431 Lost River State Park Rd",
+        "location": "Moorefield, West Virginia",
+        "price": 259900,
+        "acreage": 4.89,
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "squareFeet": 2016,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.zillow.com/homedetails/431-Lost-River-State-Park-Rd-Moorefield-WV-26836/337621252_zpid/",
+        "photo": {
+          "url": "https://photos.zillowstatic.com/fp/c01011fb6169a2d9070d7c27a5f85b55-o_a.jpg",
+          "sourceUrl": "https://www.zillow.com/homedetails/431-Lost-River-State-Park-Rd-Moorefield-WV-26836/337621252_zpid/",
+          "alt": "Exterior of 431 Lost River State Park Rd in Moorefield, West Virginia",
+          "credit": "Bright MLS / Zillow",
+          "width": 1020,
+          "height": 768,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-09T03:18:13.652Z"
+      },
+      "caption": "A Log Cabin Near Lost River State Park\n\n431 Lost River State Park Rd · Moorefield, West Virginia\n$259,900 · 4.89 acres\n3 beds · 2 baths · 2,016 sq ft\n\nhttps://www.zillow.com/homedetails/431-Lost-River-State-Park-Rd-Moorefield-WV-26836/337621252_zpid/\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #WestVirginiaRealEstate\n\nPhotos: Bright MLS / Zillow.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/c01011fb6169a2d9070d7c27a5f85b55-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/ea7059fe3f137e37ffd5.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/4f8c915349300f72671f980974ba0ab9-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/4f8c915349300f72671f980974ba0ab9-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/0d09f7a17c529ef97108ef2e4a9d47c0-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/0d09f7a17c529ef97108ef2e4a9d47c0-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/fd98e39199e4551cbf6c83917bf4a105-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/fd98e39199e4551cbf6c83917bf4a105-uncropped_scaled_within_1536_1152.jpg"
+        }
+      ]
     }
   ]
 }
