@@ -222,11 +222,14 @@ the expected carousel child count. No publish request is resent. Missing,
 stale, duplicate, mismatched or unreadable results preserve the error and
 `needs-review` protection for manual reconciliation.
 
-### Bright MLS gallery source
+### Broker gallery sources
 
-The queue also accepts supported Funkhouser Group Bright MLS detail pages.
+The queue accepts supported Funkhouser Group Bright MLS and CAAR–GAAR–HRAR
+detail pages.
 Preparation and pre-publish checks match the listing URL and MLS ID, require
 active status and evidence of log construction, and verify the four selected
 images against the current broker gallery. New broker candidates can be found
 through the site's public cabin and log-home collections. Review the individual
-listing and the photos before adding a package to the queue.
+listing and the photos before adding a package to the queue. Preparation
+converts selected WebP photos to JPEG and preserves the original gallery URLs
+for pre-publish verification.

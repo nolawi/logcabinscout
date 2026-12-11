@@ -19,19 +19,38 @@ for(const plan of plans.filter(p=>!requested.length||requested.includes(p.id))) 
  if(!row)throw new Error(`Missing reviewed listing: ${plan.id}`);
  const html=execFileSync('curl',['--fail','--silent','--show-error','--location','--proto','=https','--proto-redir','=https','--max-time','30',row.listingUrl],{encoding:'utf8',maxBuffer:15*1024*1024});
  const source=instagramListingGallery(html,row.listingUrl);
+ if (source.listing.id !== row.id) throw new Error(`Source identity changed: ${plan.id}`);
  const listing={...row,price:source.listing.price,acreage:source.listing.acreage,bedrooms:source.listing.bedrooms,bathrooms:source.listing.bathrooms,squareFeet:source.listing.squareFeet};
  const roles=['cover','exterior','land','interior'];
  const selected=roles.map(role=>source.photos[plan.photoIndexes[role]]);
  if(selected.some(x=>!x)||new Set(selected).size!==4)throw new Error(`Four distinct gallery selections required: ${plan.id}`);
- const photo=execFileSync('curl',['--fail','--silent','--show-error','--proto','=https','--max-time','25','--max-filesize','15000000',selected[0]],{maxBuffer:15*1024*1024});
- if(photo[0]!==255||photo[1]!==216)throw new Error('Cover source must be JPEG.');
  const output=`artifacts/instagram-queue/${plan.id}`;await mkdir(output,{recursive:true});
- await writeFile(`${output}/cover.html`,renderInstagramCover({location:plan.coverLocation,price:listing.price,photoData:`data:image/jpeg;base64,${photo.toString('base64')}`}));
- execFileSync('python',['scripts/render-instagram-cover.py',`${output}/cover.html`,`${output}/cover.jpg`],{stdio:'inherit'});
- const cover=await readFile(`${output}/cover.jpg`);const filename=`${createHash('sha256').update(cover).digest('hex').slice(0,20)}.jpg`;
- await writeFile(`public/social/instagram/covers/${filename}`,cover);
+ const imageUrls = [];
+ for (const [index, sourceUrl] of selected.entries()) {
+  const webp = new URL(sourceUrl).pathname.toLowerCase().endsWith('.webp');
+  if (index !== 0 && !webp) {
+   imageUrls.push(sourceUrl);
+   continue;
+  }
+  const photo=execFileSync('curl',['--fail','--silent','--show-error','--proto','=https','--max-time','25','--max-filesize','15000000',sourceUrl],{maxBuffer:15*1024*1024});
+  const jpeg = photo[0] === 255 && photo[1] === 216;
+  const validWebp = photo.toString('ascii',0,4) === 'RIFF' && photo.toString('ascii',8,12) === 'WEBP';
+  if (webp ? !validWebp : !jpeg) throw new Error(`Unexpected photo format: ${plan.id} / ${roles[index]}`);
+  const photoData = `data:image/${webp ? 'webp' : 'jpeg'};base64,${photo.toString('base64')}`;
+  const file = `${output}/${roles[index]}`;
+  const html = index === 0
+   ? renderInstagramCover({location:plan.coverLocation,price:listing.price,photoData})
+   : `<!doctype html><html><body style="margin:0"><figure style="margin:0;width:1280px"><img style="display:block;width:100%;height:auto" src="${photoData}" alt=""></figure></body></html>`;
+  await writeFile(file+'.html',html);
+  const mode = index === 0 ? [] : ['--plain'];
+  execFileSync('python',['scripts/render-instagram-cover.py',file+'.html',file+'.jpg',...mode],{stdio:'inherit',timeout:90000});
+  const image=await readFile(file+'.jpg');
+  const filename=`${createHash('sha256').update(image).digest('hex').slice(0,20)}.jpg`;
+  await writeFile(`public/social/instagram/covers/${filename}`,image);
+  imageUrls.push(`https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/${filename}`);
+ }
  const caption=buildInstagramCaption({...listing,socialNotes:plan.notes},{headline:plan.headline});
- const post={id:plan.id,headline:plan.headline,checkedAt:new Date().toISOString(),listing,caption,slides:roles.map((role,i)=>({role,sourceUrl:selected[i],imageUrl:i===0?`https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/${filename}`:selected[i]}))};
+ const post={id:plan.id,headline:plan.headline,checkedAt:new Date().toISOString(),listing,caption,slides:roles.map((role,i)=>({role,sourceUrl:selected[i],imageUrl:imageUrls[i]}))};
  await writeFile(`${output}/caption.txt`,caption+'\n');await writeFile(`${output}/post.json`,JSON.stringify(post,null,2)+'\n');
  previous.posts=previous.posts.filter(p=>p.id!==post.id);previous.posts.push(post);
  console.log(`Ready: ${post.id} — ${listing.location} — $${listing.price}`);
