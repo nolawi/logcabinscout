@@ -15,8 +15,9 @@ await mkdir('public/social/instagram/covers',{recursive:true});
 for(const plan of plans.filter(p=>!requested.length||requested.includes(p.id))) {
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(plan.id))throw new Error('Invalid queue ID.');
  if(history.posts.some(p=>p.listingId===plan.listingId)){console.log(`Skipped posted property: ${plan.id}`);continue;}
- const row=reviewed.find(p=>p.id===plan.listingId);
- if(!row)throw new Error(`Missing reviewed listing: ${plan.id}`);
+ const row = reviewed.find(p => p.id === plan.listingId)
+  ?? previous.posts.find(p => p.id === plan.id && p.listing.id === plan.listingId)?.listing;
+ if (!row) throw new Error(`Missing reviewed listing: ${plan.id}`);
  const html=execFileSync('curl',['--fail','--silent','--show-error','--location','--proto','=https','--proto-redir','=https','--max-time','30',row.listingUrl],{encoding:'utf8',maxBuffer:15*1024*1024});
  const source=instagramListingGallery(html,row.listingUrl);
  if (source.listing.id !== row.id) throw new Error(`Source identity changed: ${plan.id}`);

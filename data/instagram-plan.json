@@ -565,6 +565,97 @@
         "land": 2,
         "interior": 4
       }
+    },
+    {
+      "id": "laurel-springs-va",
+      "listingId": "mls:684046",
+      "coverLocation": "Wintergreen Resort, VA",
+      "headline": "Log Cabin Near Blue Ridge",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 2,
+        "land": 10,
+        "interior": 13
+      },
+      "notes": "The broker describes a lot bordering National Park Service land."
+    },
+    {
+      "id": "millie-lane-va",
+      "listingId": "mls:679750",
+      "coverLocation": "Charlottesville, VA",
+      "headline": "Log Cabin Among Mature Trees",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 25,
+        "land": 22,
+        "interior": 2
+      },
+      "notes": "The finished lower level has a separate living area and kitchen."
+    },
+    {
+      "id": "wakeman-drive-wv",
+      "listingId": "mls:WVHS2008084",
+      "coverLocation": "Augusta, WV",
+      "headline": "West Virginia Log Home Views",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 1,
+        "land": 27,
+        "interior": 3
+      },
+      "notes": "The broker says the property spans four lots and the second bedroom is on the walkout lower level."
+    },
+    {
+      "id": "plains-mill-va",
+      "listingId": "mls:VARO2003272",
+      "coverLocation": "Timberville, VA",
+      "headline": "Handcrafted Shenandoah Valley Log Home",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 40,
+        "land": 32,
+        "interior": 13
+      },
+      "notes": "The broker describes additional river frontage and acreage as a separate purchase option."
+    },
+    {
+      "id": "staubwoods-drive-wv",
+      "listingId": "mls:WVHS2008162",
+      "coverLocation": "Romney, WV",
+      "headline": "Wooded Log Home Near Romney",
+      "photoIndexes": {
+        "cover": 2,
+        "exterior": 5,
+        "land": 9,
+        "interior": 26
+      },
+      "notes": "The broker describes 37 wooded acres and says the home is offered furnished."
+    },
+    {
+      "id": "arrowpoint-drive-va",
+      "listingId": "mls:VARO2003250",
+      "coverLocation": "Elkton, VA",
+      "headline": "Elkton Log Home Mountain Views",
+      "photoIndexes": {
+        "cover": 21,
+        "exterior": 23,
+        "land": 25,
+        "interior": 5
+      },
+      "notes": "The broker describes a vaulted great room and multiple outdoor gathering spaces."
+    },
+    {
+      "id": "upper-springs-va",
+      "listingId": "mls:VASH2013546",
+      "coverLocation": "Woodstock, VA",
+      "headline": "Custom Logs On Six Acres",
+      "photoIndexes": {
+        "cover": 4,
+        "exterior": 3,
+        "land": 27,
+        "interior": 0
+      },
+      "notes": "The basement is unfinished, and the broker notes a few small projects remain."
     }
   ]
 }
