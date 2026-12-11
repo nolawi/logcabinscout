@@ -44,3 +44,13 @@ candidates also retain its bedrooms, bathrooms, and square-footage fields.
 
 Public website layouts can change; parser failures should be diagnosed before
 re-running. This process makes no completeness or continuous-availability claim.
+
+## Regional broker discovery
+
+Run `npm run discover:broker -- 12` to scan up to 12 listing pages from the
+Funkhouser Group cabin collection. The report includes active candidates with
+evidence of log construction, a usable photo gallery, and reasons for rejected
+pages. Run `npm run review -- queue artifacts/broker-candidates.json` to see
+candidates against the current catalog and post history. Review listings and
+photos before approving them. Discovery uses public pages and leaves the
+catalog and Instagram queue untouched.

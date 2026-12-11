@@ -15,7 +15,8 @@
     "instagram:prepare": "node scripts/prepare-instagram-queue.mjs",
     "instagram:post": "node scripts/instagram-post.mjs",
     "listings:status": "node scripts/check-listing-status.mjs",
-    "ops:report": "node scripts/operations-report.mjs"
+    "ops:report": "node scripts/operations-report.mjs",
+    "discover:broker": "node scripts/discover-broker-listings.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",

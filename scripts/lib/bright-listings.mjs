@@ -11,32 +11,43 @@ export function brightListingRecord(html, href) {
 }
 
 export function brightListingGallery(html, url) {
+  return brokerListingGallery(html, url, false);
+}
+
+export function brokerListingGallery(html, url, allowRegional = true) {
   const source = new URL(url);
   if (source.protocol !== 'https:' ||
       source.hostname !== 'www.funkhousergroup.com' ||
-      source.username || source.password) throw new Error('Unsupported Bright MLS listing URL');
+      source.username || source.password) throw new Error('Unsupported broker listing URL');
 
   const listing = brightListingRecord(html, source.href);
   const field = key => brightField(html, key);
   const summary = key => html.match(new RegExp(`<li class="${key} long">\\s*<span>([\\d,.]+)</span>`, 'i'))?.[1];
   const numeric = value => value == null ? null : Number(value.replaceAll(',', ''));
-  const mls = field('bright-mls');
+  const bright = field('bright-mls');
+  const regional = allowRegional && !bright;
+  const mls = regional ? field('caar---gaar---hrar') : bright;
+  const mlsPattern = regional ? /^\d{6,}$/ : /^[A-Z]{2,5}\d{6,}$/i;
   const evidence = cabinEvidence(listing?.description);
   const address = listing?.address;
   const price = listing?.offers?.price;
-  if (!/^[A-Z]{2,5}\d{6,}$/i.test(mls ?? '') || field('status') !== 'ACT' ||
+  if (!mlsPattern.test(mls ?? '') || field('status') !== 'ACT' ||
       !address?.streetAddress || !address.addressLocality || !address.addressRegion ||
       !Number.isFinite(price) || price <= 0 || !evidence.length ||
-      !/\blog\b/i.test(field('construction-materials') ?? '')) throw new Error('Bright MLS listing is not a confirmed active log home');
+      !/\blog\b/i.test(field('construction-materials') ?? '')) throw new Error('Broker listing is not a confirmed active log home');
 
-  const photos = [...new Set((listing.image ?? []).map(image => image?.url).filter(url =>
-    typeof url === 'string' && /^https:\/\/bright-media\d+\.prd\.brightmls\.com\/bright\/images\/[\w/.-]+\.jpg$/i.test(url)
-  ))];
-  if (photos.length < 4) throw new Error('Bright MLS listing has fewer than four source photos');
+  const photoPattern = regional
+    ? /^https:\/\/d1u39ah4l74ffy\.cloudfront\.net\/img\/[\w/-]+\.webp(?:\?t=\d+)?$/i
+    : /^https:\/\/bright-media\d+\.prd\.brightmls\.com\/bright\/images\/[\w/.-]+\.jpg$/i;
+  const images = Array.isArray(listing.image) ? listing.image : [];
+  const photos = [...new Map(images.map(image => image?.url)
+    .filter(url => typeof url === 'string' && photoPattern.test(url))
+    .map(url => [new URL(url).pathname, url])).values()];
+  if (photos.length < 4) throw new Error('Broker listing has fewer than four source photos');
   const fullBaths = numeric(summary('fullbath'));
   const halfBaths = numeric(summary('halfbaths'));
   return { listing: {
-    id: `mls:${mls.toUpperCase()}`, source: 'Bright MLS',
+    id: `mls:${mls.toUpperCase()}`, source: regional ? 'CAAR–GAAR–HRAR MLS' : 'Bright MLS',
     address: address.streetAddress, city: address.addressLocality, state: address.addressRegion,
     price, acreage: numeric(summary('acreage')), bedrooms: numeric(summary('bedrooms')),
     bathrooms: fullBaths == null ? null : fullBaths + (halfBaths ?? 0) / 2,
