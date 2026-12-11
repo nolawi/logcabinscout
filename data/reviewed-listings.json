@@ -1450,5 +1450,80 @@
       "allowCropping": false,
       "variants": []
     }
+  },
+  {
+    "id": "mls:684739",
+    "title": "4419 Palmer Road",
+    "location": "McGaheysville, Virginia",
+    "price": 775000,
+    "acreage": 0.37,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "squareFeet": 3037,
+    "listingUrl": "https://www.funkhousergroup.com/property/4419-palmer-road-mcgaheysville-va-22840/113111488/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-12-11T17:51:16Z",
+    "logConstructionEvidence": "The broker describes a custom log home and lists log and stick-built construction.",
+    "photo": {
+      "url": "https://d1u39ah4l74ffy.cloudfront.net/img/IzISPCgsMxgxITAgOTMsYnd_cWRmag/1024/2/4419-palmer-road-mcgaheysville-va-22840.webp?t=1796914254",
+      "alt": "Exterior of the log home at 4419 Palmer Road in McGaheysville, Virginia",
+      "credit": "CAAR–GAAR–HRAR MLS / Massanutten Realty",
+      "sourceUrl": "https://www.funkhousergroup.com/property/4419-palmer-road-mcgaheysville-va-22840/113111488/",
+      "width": 1024,
+      "height": 737,
+      "allowCropping": false,
+      "variants": []
+    }
+  },
+  {
+    "id": "mls:VAWR2015546",
+    "title": "139 Jims Lane",
+    "location": "Front Royal, Virginia",
+    "price": 375000,
+    "acreage": 2.01,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFeet": 2768,
+    "listingUrl": "https://www.funkhousergroup.com/property/139-jims-lane-front-royal-va-22630/109262548/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-12-11T17:51:16Z",
+    "logConstructionEvidence": "The broker lists log construction and describes exposed log walls.",
+    "photo": {
+      "url": "https://bright-media01.prd.brightmls.com/bright/images/0000/8053/7438/1064/805374381064_1440_1080_WM_LcYikA44MChunomX.jpg",
+      "alt": "Exterior of the log home at 139 Jims Lane in Front Royal, Virginia",
+      "credit": "Bright MLS / RE/MAX Gateway",
+      "sourceUrl": "https://www.funkhousergroup.com/property/139-jims-lane-front-royal-va-22630/109262548/",
+      "width": 1440,
+      "height": 960,
+      "allowCropping": false,
+      "variants": []
+    }
+  },
+  {
+    "id": "mls:683673",
+    "title": "5855 Lot 1 Jollett Road",
+    "location": "Elkton, Virginia",
+    "price": 775000,
+    "acreage": 77.42,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "squareFeet": 448,
+    "listingUrl": "https://www.funkhousergroup.com/property/5855-lot-1-jollett-road-elkton-va-22827/111659474/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-12-11T17:51:16Z",
+    "logConstructionEvidence": "The broker lists log and stick-built construction and describes a renovated mountain cabin.",
+    "photo": {
+      "url": "https://d1u39ah4l74ffy.cloudfront.net/img/IzISPCgsMxgxITAgOTMsYnd_dmViYA/1024/2/5855-lot-1-jollett-road-elkton-va-22827.webp?t=1796911369",
+      "alt": "Exterior of the log home at 5855 Lot 1 Jollett Road in Elkton, Virginia",
+      "credit": "CAAR–GAAR–HRAR MLS / Massanutten Realty",
+      "sourceUrl": "https://www.funkhousergroup.com/property/5855-lot-1-jollett-road-elkton-va-22827/111659474/",
+      "width": 1024,
+      "height": 768,
+      "allowCropping": false,
+      "variants": []
+    }
   }
 ]
