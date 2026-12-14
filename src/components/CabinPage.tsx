@@ -31,11 +31,12 @@ export default function CabinPage({ cabin, headline, nearby, year }: CabinPagePr
         {headline && <p className="cabin-headline">{headline}</p>}
         {photo && <figure className="cabin-hero">
           <img src={assetUrl(photo.url)} width={photo.width} height={photo.height} alt={photo.alt} fetchPriority="high" />
+          {cabin.saleStatus === 'sold' && <span className="sold-badge" aria-hidden="true">Sold</span>}
           <figcaption className="photo-credit">Photo: <a href={photo.sourceUrl} rel="noopener noreferrer">{photo.credit}</a></figcaption>
         </figure>}
         <div className="cabin-summary">
           <p className="cabin-price">{cabin.priceIsHistorical && <span className="price-note">Last listed price</span>}<strong>{dollars.format(cabin.price)}</strong></p>
-          {cabin.statusLabel && <p className="listing-status">{cabin.statusLabel}</p>}
+          {cabin.statusLabel && <p className={`listing-status status-${cabin.saleStatus}`}>{cabin.statusLabel}</p>}
           {facts.length > 0 && <p className="home-details">{facts.join(' · ')}</p>}
           <div className="cabin-actions">
             {cabin.listingUrl && <a className="cabin-source" href={cabin.listingUrl} rel="noopener noreferrer">View the original listing <ArrowIcon /></a>}
