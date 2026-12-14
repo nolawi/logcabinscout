@@ -35,3 +35,12 @@ export function recentInstagramPosts(history: unknown): InstagramPost[] {
 export function withInstagramLinks<T extends { id: string }>(listings: readonly T[], links: ReadonlyMap<string, string>): (T & { instagramUrl?: string })[] {
   return listings.map(listing => ({ ...listing, instagramUrl: links.get(listing.id) }));
 }
+
+/** Cabins posted to Instagram first (most recent post first), then the rest, most recently added to the catalog first. */
+export function newestPostedFirst<T extends { id: string }>(listings: readonly T[], history: unknown): T[] {
+  const rank = new Map(recentInstagramPosts(history).map((post, index) => [post.listingId, index]));
+  return listings
+    .map((listing, order) => ({ listing, order, rank: rank.get(listing.id) ?? Infinity }))
+    .sort((a, b) => a.rank - b.rank || b.order - a.order)
+    .map(entry => entry.listing);
+}

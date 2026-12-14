@@ -4,27 +4,27 @@ import CabinGrid from './components/CabinGrid';
 import { useListings, type ListingSnapshot } from './hooks/useListings';
 
 import postHistory from '../data/instagram-post-history.json';
-import { publishedInstagramLinks, withInstagramLinks } from './lib/instagram';
+import { newestPostedFirst, publishedInstagramLinks, withInstagramLinks } from './lib/instagram';
 import { MADISON_GUIDE } from './lib/local-guides.mjs';
 import { PROJECTS } from './lib/projects.mjs';
 import SiteHeader, { FooterInstagram } from './components/SiteHeader';
 
 const instagramLinks = publishedInstagramLinks(postHistory);
 
-type SortOrder = 'featured' | 'price-asc' | 'price-desc' | 'acreage-desc';
+type SortOrder = 'newest' | 'price-asc' | 'price-desc' | 'acreage-desc';
 
 export default function App({ initialFeed }: { initialFeed?: ListingSnapshot } = {}) {
   const [query, setQuery] = useState('');
   const [state, setState] = useState('all');
   const [maxPrice, setMaxPrice] = useState('all');
-  const [sortBy, setSortBy] = useState<SortOrder>('featured');
+  const [sortBy, setSortBy] = useState<SortOrder>('newest');
   const { listings, isLoading, error } = useListings(initialFeed);
 
   const { saved, toggle: toggleSaved, canPersist } = useSavedCabins();
   const savedIds = useMemo(() => new Set(saved), [saved]);
   const [savedOnly, setSavedOnly] = useState(false);
   const savedAvailable = listings.filter(cabin => savedIds.has(cabin.id)).length;
-  const source = useMemo(() => withInstagramLinks(listings, instagramLinks), [listings]);
+  const source = useMemo(() => withInstagramLinks(newestPostedFirst(listings, postHistory), instagramLinks), [listings]);
   const states = useMemo(() => [...new Set(source.map(cabin => cabin.location.split(',').at(-1)?.trim()).filter((value): value is string => Boolean(value)))].sort(), [source]);
   const visible = useMemo(() => {
     const search = query.trim().toLowerCase();
@@ -40,8 +40,8 @@ export default function App({ initialFeed }: { initialFeed?: ListingSnapshot } =
     return filtered;
   }, [source, query, state, maxPrice, sortBy, states, savedOnly, savedIds]);
 
-  const resetFilters = () => { setQuery(''); setState('all'); setMaxPrice('all'); setSortBy('featured'); setSavedOnly(false); };
-  const hasFilters = query !== '' || state !== 'all' || maxPrice !== 'all' || sortBy !== 'featured' || savedOnly;
+  const resetFilters = () => { setQuery(''); setState('all'); setMaxPrice('all'); setSortBy('newest'); setSavedOnly(false); };
+  const hasFilters = query !== '' || state !== 'all' || maxPrice !== 'all' || sortBy !== 'newest' || savedOnly;
 
   return <>
     <SiteHeader />
@@ -72,7 +72,7 @@ export default function App({ initialFeed }: { initialFeed?: ListingSnapshot } =
           </label>
           <label><span className="sr-only">Sort by</span>
             <select value={sortBy} onChange={event => setSortBy(event.target.value as SortOrder)}>
-              <option value="featured">Sort: featured</option>
+              <option value="featured">Sort: newest posts</option>
               <option value="price-asc">Price: low to high</option>
               <option value="price-desc">Price: high to low</option>
               <option value="acreage-desc">Acreage: most first</option>
