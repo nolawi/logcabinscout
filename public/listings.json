@@ -1535,5 +1535,30 @@
     "verified": true,
     "saleStatus": "active",
     "lastCheckedAt": "2026-12-11T17:51:16.000Z"
+  },
+  {
+    "id": "mls:684046",
+    "title": "1693 Laurel Springs Drive",
+    "location": "Wintergreen Resort, Virginia",
+    "price": 399000,
+    "acreage": 0.54,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFeet": 1421,
+    "propertyType": "Log cabin",
+    "listingUrl": "https://www.funkhousergroup.com/property/1693-laurel-springs-drive-wintergreen-resort-va-22967/111973740/",
+    "photo": {
+      "url": "https://d1u39ah4l74ffy.cloudfront.net/img/IzISPCgsMxgxITAgOTMsYnd_cWNhZQ/1024/1/1693-laurel-springs-drive-wintergreen-resort-va-22967.webp?t=1794600686",
+      "sourceUrl": "https://www.funkhousergroup.com/property/1693-laurel-springs-drive-wintergreen-resort-va-22967/111973740/",
+      "alt": "Exterior of the log cabin at 1693 Laurel Springs Drive in Wintergreen Resort, Virginia",
+      "credit": "CAAR–GAAR–HRAR MLS / Mountain Area Nest Realty",
+      "width": 1024,
+      "height": 682,
+      "allowCropping": false,
+      "variants": []
+    },
+    "verified": true,
+    "saleStatus": "active",
+    "lastCheckedAt": "2026-12-11T18:39:33.000Z"
   }
 ]
