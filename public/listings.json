@@ -1560,5 +1560,30 @@
     "verified": true,
     "saleStatus": "active",
     "lastCheckedAt": "2026-12-11T18:39:33.000Z"
+  },
+  {
+    "id": "mls:679750",
+    "title": "3173 Millie Lane",
+    "location": "Charlottesville, Virginia",
+    "price": 427500,
+    "acreage": 2,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFeet": 1730,
+    "propertyType": "Log cabin",
+    "listingUrl": "https://www.funkhousergroup.com/property/3173-millie-lane-charlottesville-va-22911/107462376/",
+    "photo": {
+      "url": "https://d1u39ah4l74ffy.cloudfront.net/img/IzISPCgsMxgxITAgOTMsYndwfGRgYw/1024/1/3173-millie-lane-charlottesville-va-22911.webp?t=1785182180",
+      "sourceUrl": "https://www.funkhousergroup.com/property/3173-millie-lane-charlottesville-va-22911/107462376/",
+      "alt": "Exterior of the log cabin at 3173 Millie Lane in Charlottesville, Virginia",
+      "credit": "CAAR–GAAR–HRAR MLS / RE/MAX Realty Specialists-Charlottesville",
+      "width": 1024,
+      "height": 818,
+      "allowCropping": false,
+      "variants": []
+    },
+    "verified": true,
+    "saleStatus": "active",
+    "lastCheckedAt": "2026-12-11T18:39:37.000Z"
   }
 ]
