@@ -534,8 +534,12 @@
     {
       "queueId": "millie-lane-va",
       "listingId": "mls:679750",
-      "state": "publishing",
-      "startedAt": "2026-12-16T03:05:59.716Z"
+      "state": "published",
+      "startedAt": "2026-12-16T03:05:59.716Z",
+      "publishedAt": "2026-12-16T03:06:31.935Z",
+      "mediaId": "18424413502081314",
+      "permalink": "https://www.instagram.com/p/Dg_mU2UpWsI/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
