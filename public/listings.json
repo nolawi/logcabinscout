@@ -1585,5 +1585,30 @@
     "verified": true,
     "saleStatus": "active",
     "lastCheckedAt": "2026-12-11T18:39:37.000Z"
+  },
+  {
+    "id": "mls:WVHS2008084",
+    "title": "107 Wakeman Drive",
+    "location": "Augusta, West Virginia",
+    "price": 425000,
+    "acreage": 10.55,
+    "bedrooms": 2,
+    "bathrooms": 2.5,
+    "squareFeet": null,
+    "propertyType": "Log cabin",
+    "listingUrl": "https://www.funkhousergroup.com/property/107-wakeman-drive-augusta-wv-26704/107948118/",
+    "photo": {
+      "url": "https://bright-media01.prd.brightmls.com/bright/images/0000/8052/4648/6330/805246486330_1440_1080_WM_Nw5RsicCLkfWVIX0.jpg",
+      "sourceUrl": "https://www.funkhousergroup.com/property/107-wakeman-drive-augusta-wv-26704/107948118/",
+      "alt": "Exterior of the log home at 107 Wakeman Drive in Augusta, West Virginia",
+      "credit": "Bright MLS / Coldwell Banker Home Town Realty",
+      "width": 1440,
+      "height": 1080,
+      "allowCropping": false,
+      "variants": []
+    },
+    "verified": true,
+    "saleStatus": "active",
+    "lastCheckedAt": "2026-12-11T18:39:39.000Z"
   }
 ]
