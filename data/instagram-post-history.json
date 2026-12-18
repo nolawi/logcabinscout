@@ -544,8 +544,12 @@
     {
       "queueId": "wakeman-drive-wv",
       "listingId": "mls:WVHS2008084",
-      "state": "publishing",
-      "startedAt": "2026-12-18T04:26:23.969Z"
+      "state": "published",
+      "startedAt": "2026-12-18T04:26:23.969Z",
+      "publishedAt": "2026-12-18T04:26:52.552Z",
+      "mediaId": "18143195893726800",
+      "permalink": "https://www.instagram.com/p/DhE5HQiIR1n/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
