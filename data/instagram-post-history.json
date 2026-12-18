@@ -540,6 +540,12 @@
       "mediaId": "18424413502081314",
       "permalink": "https://www.instagram.com/p/Dg_mU2UpWsI/",
       "imageCount": 4
+    },
+    {
+      "queueId": "wakeman-drive-wv",
+      "listingId": "mls:WVHS2008084",
+      "state": "publishing",
+      "startedAt": "2026-12-18T04:26:23.969Z"
     }
   ],
   "failedAttempts": [
