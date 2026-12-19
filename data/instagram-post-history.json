@@ -564,8 +564,12 @@
     {
       "queueId": "staubwoods-drive-wv",
       "listingId": "mls:WVHS2008162",
-      "state": "publishing",
-      "startedAt": "2026-12-19T12:45:34.308Z"
+      "state": "published",
+      "startedAt": "2026-12-19T12:45:34.308Z",
+      "publishedAt": "2026-12-19T12:46:08.188Z",
+      "mediaId": "18667622698020186",
+      "permalink": "https://www.instagram.com/p/DhIXCvfFrWL/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
