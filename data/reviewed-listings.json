@@ -1600,5 +1600,55 @@
       "allowCropping": false,
       "variants": []
     }
+  },
+  {
+    "id": "mls:VARO2003272",
+    "title": "14238 Plains Mill Road",
+    "location": "Timberville, Virginia",
+    "price": 875000,
+    "acreage": 0.97,
+    "bedrooms": 3,
+    "bathrooms": 4.5,
+    "squareFeet": 4750,
+    "listingUrl": "https://www.funkhousergroup.com/property/14238-plains-mill-road-timberville-va-22853/108573223/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-12-11T18:39:41Z",
+    "logConstructionEvidence": "Reviewed as a log home when its Instagram package was prepared on 2026-12-11; the broker describes additional river frontage and acreage as a separate purchase option.",
+    "photo": {
+      "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8032/8708/3828/803287083828_1440_1080_WM_F86yq7X5a0aZ3tKj.jpg",
+      "alt": "Exterior of the log home at 14238 Plains Mill Road in Timberville, Virginia",
+      "credit": "Bright MLS / Preslee Real Estate",
+      "sourceUrl": "https://www.funkhousergroup.com/property/14238-plains-mill-road-timberville-va-22853/108573223/",
+      "width": 1440,
+      "height": 1080,
+      "allowCropping": false,
+      "variants": []
+    }
+  },
+  {
+    "id": "mls:WVHS2008162",
+    "title": "770 Staubwoods Drive",
+    "location": "Romney, West Virginia",
+    "price": 850000,
+    "acreage": 37.36,
+    "bedrooms": 5,
+    "bathrooms": 2,
+    "squareFeet": 2640,
+    "listingUrl": "https://www.funkhousergroup.com/property/770-staubwoods-drive-romney-wv-26757/108425776/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-12-11T18:39:43Z",
+    "logConstructionEvidence": "Reviewed as a log home when its Instagram package was prepared on 2026-12-11; the broker describes 37 wooded acres and says the home is offered furnished.",
+    "photo": {
+      "url": "https://bright-media01.prd.brightmls.com/bright/images/0000/8052/8618/1808/805286181808_1440_1080_WM_nBw5lIPD92smBco5.jpg",
+      "alt": "Exterior of the log home at 770 Staubwoods Drive in Romney, West Virginia",
+      "credit": "Bright MLS / West Virginia Land & Home Realty",
+      "sourceUrl": "https://www.funkhousergroup.com/property/770-staubwoods-drive-romney-wv-26757/108425776/",
+      "width": 1440,
+      "height": 1080,
+      "allowCropping": false,
+      "variants": []
+    }
   }
 ]
