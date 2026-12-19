@@ -554,8 +554,12 @@
     {
       "queueId": "plains-mill-va",
       "listingId": "mls:VARO2003272",
-      "state": "publishing",
-      "startedAt": "2026-12-19T12:45:02.129Z"
+      "state": "published",
+      "startedAt": "2026-12-19T12:45:02.129Z",
+      "publishedAt": "2026-12-19T12:45:32.891Z",
+      "mediaId": "17970957290982421",
+      "permalink": "https://www.instagram.com/p/DhIW-mKnFcq/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
