@@ -574,8 +574,12 @@
     {
       "queueId": "pocosan-mountain-va",
       "listingId": "mls:VAGR2000928",
-      "state": "publishing",
-      "startedAt": "2026-12-20T00:32:04.500Z"
+      "state": "published",
+      "startedAt": "2026-12-20T00:32:04.500Z",
+      "publishedAt": "2026-12-20T00:33:42.961Z",
+      "mediaId": "18362220703172369",
+      "permalink": "https://www.instagram.com/p/DhJoAjXkdH6/",
+      "imageCount": 10
     }
   ],
   "failedAttempts": [
