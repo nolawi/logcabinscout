@@ -584,8 +584,12 @@
     {
       "queueId": "arrowpoint-drive-va",
       "listingId": "mls:VARO2003250",
-      "state": "publishing",
-      "startedAt": "2026-12-20T19:25:43.226Z"
+      "state": "published",
+      "startedAt": "2026-12-20T19:25:43.226Z",
+      "publishedAt": "2026-12-20T19:26:45.303Z",
+      "mediaId": "17955718149055955",
+      "permalink": "https://www.instagram.com/p/DhLpq-zH4qy/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
