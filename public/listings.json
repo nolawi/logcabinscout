@@ -1686,5 +1686,30 @@
     "saleStatus": "active",
     "featured": true,
     "lastCheckedAt": "2026-12-20T00:20:00.000Z"
+  },
+  {
+    "id": "mls:VARO2003250",
+    "title": "4851 Arrowpoint Drive",
+    "location": "Elkton, Virginia",
+    "price": 1399900,
+    "acreage": 5.28,
+    "bedrooms": 6,
+    "bathrooms": 3,
+    "squareFeet": 5702,
+    "propertyType": "Log cabin",
+    "listingUrl": "https://www.funkhousergroup.com/property/4851-arrowpoint-drive-elkton-va-22827/107694519/",
+    "photo": {
+      "url": "https://bright-media02.prd.brightmls.com/bright/images/0000/8052/1155/5842/805211555842_1440_1080_WM_uj_CidlsteiS_F0a.jpg",
+      "sourceUrl": "https://www.funkhousergroup.com/property/4851-arrowpoint-drive-elkton-va-22827/107694519/",
+      "alt": "Exterior of the log home at 4851 Arrowpoint Drive in Elkton, Virginia",
+      "credit": "Bright MLS / Massanutten Realty",
+      "width": 1440,
+      "height": 1080,
+      "allowCropping": false,
+      "variants": []
+    },
+    "verified": true,
+    "saleStatus": "active",
+    "lastCheckedAt": "2026-12-11T18:39:44.000Z"
   }
 ]
