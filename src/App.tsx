@@ -37,7 +37,7 @@ export default function App({ initialFeed }: { initialFeed?: ListingSnapshot } =
     if (sortBy === 'price-asc') return filtered.sort((a, b) => a.price - b.price);
     if (sortBy === 'price-desc') return filtered.sort((a, b) => b.price - a.price);
     if (sortBy === 'acreage-desc') return filtered.sort((a, b) => (b.acreage ?? -1) - (a.acreage ?? -1));
-    return filtered;
+    return filtered.sort((a, b) => Number(b.featured === true) - Number(a.featured === true));
   }, [source, query, state, maxPrice, sortBy, states, savedOnly, savedIds]);
 
   const resetFilters = () => { setQuery(''); setState('all'); setMaxPrice('all'); setSortBy('newest'); setSavedOnly(false); };

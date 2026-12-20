@@ -13,6 +13,12 @@ test('selection rejects missing, repeated and already claimed properties before 
 test('four slides must follow the approved exterior-heavy format',()=>{
  const p=post();p.slides[2].role='interior';assert.throws(()=>selectQueuePosts({posts:[p]},{posts:[]},['one']),/slide order/);
 });
+test('featured posts carry a cover first and 5–10 slides',()=>{
+ const f=n=>({...post(),format:'featured',slides:Array.from({length:n},(_,i)=>({role:i?'tour':'cover',sourceUrl:photo(`f${i}`),imageUrl:`https://example.com/f${i}.jpg`}))});
+ assert.equal(selectQueuePosts({posts:[f(10)]},{posts:[]},['one']).length,1);
+ for(const n of [4,11])assert.throws(()=>selectQueuePosts({posts:[f(n)]},{posts:[]},['one']),/featured/);
+ const p=f(6);p.slides[0].role='tour';assert.throws(()=>selectQueuePosts({posts:[p]},{posts:[]},['one']),/featured/);
+});
 test('changed source facts or missing selected photos block stale packages',()=>{
  const p=post();assert.equal(verifyQueueSource(p,source(p)),true);
  for(const key of ['price','acreage','bedrooms','bathrooms','squareFeet'])assert.throws(()=>verifyQueueSource(p,{...source(p),listing:{...p.listing,[key]:999}}),/changed/);

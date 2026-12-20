@@ -26,7 +26,7 @@ export default function CabinPage({ cabin, headline, nearby, year }: CabinPagePr
     <main className="cabin-page">
       <nav className="breadcrumbs" aria-label="Breadcrumb"><a href={base}>All log cabins</a> <span aria-hidden="true">/</span> <span>{state || cabin.location}</span></nav>
       <article>
-        <p className="cabin-kicker">{cabin.propertyType} in {town}{code ? `, ${code}` : ''}</p>
+        <p className="cabin-kicker">{cabin.featured && <span className="featured-badge">★ Featured</span>}{cabin.propertyType} in {town}{code ? `, ${code}` : ''}</p>
         <h1>{cabin.title}, {cabin.location}</h1>
         {headline && <p className="cabin-headline">{headline}</p>}
         {photo && <figure className="cabin-hero">

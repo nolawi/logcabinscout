@@ -656,6 +656,85 @@
         "interior": 0
       },
       "notes": "The basement is unfinished, and the broker notes a few small projects remain."
+    },
+    {
+      "id": "pocosan-mountain-va",
+      "listingId": "mls:VAGR2000928",
+      "format": "featured",
+      "headline": "An 1866 Log Cabin on 62 Acres",
+      "where": "Stanardsville, Virginia",
+      "story": "Built in the 1860s and renovated over the past two years, this small hand-hewn cabin pairs old logs with new finishes: rocking chairs on the porch, a wood stove under a cathedral ceiling, an eat-in kitchen, a green-tiled bath with a clawfoot tub, a main-level bedroom and a sleeping loft. Around it are 62 acres of Blue Ridge woods with a natural spring, trails and long mountain views.",
+      "credit": "Piedmont Fine Properties / Bright MLS",
+      "listing": {
+        "source": "Bright MLS",
+        "address": "1098 Pocosan Mountain Rd",
+        "city": "Stanardsville",
+        "state": "VA",
+        "price": 799990,
+        "acreage": 62.62,
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "squareFeet": 764,
+        "listingUrl": "https://www.landsearch.com/properties/1098-pocosan-mountain-rd-stanardsville-va-22973/5649570",
+        "title": "1098 Pocosan Mountain Rd",
+        "location": "Stanardsville, VA",
+        "photo": {
+          "url": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182745822.jpg",
+          "credit": "Piedmont Fine Properties / Bright MLS",
+          "sourceUrl": "https://www.landsearch.com/properties/1098-pocosan-mountain-rd-stanardsville-va-22973/5649570"
+        }
+      },
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182745822.jpg"
+        },
+        {
+          "role": "porch",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182732007.jpg",
+          "label": "The rocking-chair front porch"
+        },
+        {
+          "role": "living",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182772856.jpg",
+          "label": "Wood stove under a cathedral ceiling"
+        },
+        {
+          "role": "kitchen",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182732025.jpg",
+          "label": "An eat-in kitchen, newly redone"
+        },
+        {
+          "role": "bath",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182732031.jpg",
+          "label": "A deep-green bath with a clawfoot tub"
+        },
+        {
+          "role": "bedroom",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182772858.jpg",
+          "label": "The main-level bedroom"
+        },
+        {
+          "role": "detail",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182745825.jpg",
+          "label": "Original plank doors and iron hardware"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182731997.jpg",
+          "label": "Hand-hewn logs, built in 1866"
+        },
+        {
+          "role": "views",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182732000.jpg",
+          "label": "Long Blue Ridge views"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182731999.jpg",
+          "label": "62 wooded acres with a natural spring"
+        }
+      ]
     }
   ]
 }

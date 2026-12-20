@@ -1660,5 +1660,31 @@
     "verified": true,
     "saleStatus": "active",
     "lastCheckedAt": "2026-12-11T18:39:43.000Z"
+  },
+  {
+    "id": "mls:VAGR2000928",
+    "title": "1098 Pocosan Mountain Rd",
+    "location": "Stanardsville, Virginia",
+    "price": 799990,
+    "acreage": 62.62,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 764,
+    "propertyType": "Log cabin",
+    "listingUrl": "https://www.landsearch.com/properties/1098-pocosan-mountain-rd-stanardsville-va-22973/5649570",
+    "photo": {
+      "url": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182745822.jpg",
+      "sourceUrl": "https://www.landsearch.com/properties/1098-pocosan-mountain-rd-stanardsville-va-22973/5649570",
+      "alt": "The 1866 log cabin at 1098 Pocosan Mountain Rd in Stanardsville, Virginia, at sunset",
+      "credit": "Bright MLS / Piedmont Fine Properties",
+      "width": 1680,
+      "height": 1119,
+      "allowCropping": false,
+      "variants": []
+    },
+    "verified": true,
+    "saleStatus": "active",
+    "featured": true,
+    "lastCheckedAt": "2026-12-20T00:20:00.000Z"
   }
 ]

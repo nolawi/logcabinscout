@@ -1650,5 +1650,31 @@
       "allowCropping": false,
       "variants": []
     }
+  },
+  {
+    "id": "mls:VAGR2000928",
+    "title": "1098 Pocosan Mountain Rd",
+    "location": "Stanardsville, Virginia",
+    "price": 799990,
+    "acreage": 62.62,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 764,
+    "listingUrl": "https://www.landsearch.com/properties/1098-pocosan-mountain-rd-stanardsville-va-22973/5649570",
+    "status": "active",
+    "verified": true,
+    "featured": true,
+    "lastCheckedAt": "2026-12-20T00:20:00Z",
+    "logConstructionEvidence": "Reviewed on 2026-12-20 for a featured Instagram post: the listing describes a log cabin built in 1866 and renovated over the past two years, on 62.62 acres in Greene County.",
+    "photo": {
+      "url": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182745822.jpg",
+      "alt": "The 1866 log cabin at 1098 Pocosan Mountain Rd in Stanardsville, Virginia, at sunset",
+      "credit": "Bright MLS / Piedmont Fine Properties",
+      "sourceUrl": "https://www.landsearch.com/properties/1098-pocosan-mountain-rd-stanardsville-va-22973/5649570",
+      "width": 1680,
+      "height": 1119,
+      "allowCropping": false,
+      "variants": []
+    }
   }
 ]

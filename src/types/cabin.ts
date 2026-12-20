@@ -21,6 +21,8 @@ export type Cabin = {
   listingUrl?: string;
   /** Derived from confirmed publication history, never from listing-provider input. */
   instagramUrl?: string;
+  /** Hand-picked spotlight cabin: badged and listed first by default. */
+  featured?: boolean;
   /** Preview records must never be represented as real for-sale listings. */
   isSample?: boolean;
 };

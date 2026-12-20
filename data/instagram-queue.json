@@ -2739,6 +2739,94 @@
           "imageUrl": "https://bright-media01.prd.brightmls.com/bright/images/0000/8046/0916/4182/804609164182_1440_1080_WM_tZqAaoh8yzREKGZ6.jpg"
         }
       ]
+    },
+    {
+      "id": "pocosan-mountain-va",
+      "format": "featured",
+      "headline": "An 1866 Log Cabin on 62 Acres",
+      "checkedAt": "2026-12-20T00:27:03.095Z",
+      "listing": {
+        "source": "Bright MLS",
+        "address": "1098 Pocosan Mountain Rd",
+        "city": "Stanardsville",
+        "state": "VA",
+        "price": 799990,
+        "acreage": 62.62,
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "squareFeet": 764,
+        "listingUrl": "https://www.landsearch.com/properties/1098-pocosan-mountain-rd-stanardsville-va-22973/5649570",
+        "title": "1098 Pocosan Mountain Rd",
+        "location": "Stanardsville, VA",
+        "photo": {
+          "url": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182745822.jpg",
+          "credit": "Piedmont Fine Properties / Bright MLS",
+          "sourceUrl": "https://www.landsearch.com/properties/1098-pocosan-mountain-rd-stanardsville-va-22973/5649570"
+        },
+        "id": "mls:VAGR2000928"
+      },
+      "caption": "★ FEATURED CABIN\nAn 1866 Log Cabin on 62 Acres\n\n1098 Pocosan Mountain Rd · Stanardsville, VA\n$799,990 · 2 beds · 1 bath · 764 sq ft · 62.62 acres\n\nBuilt in the 1860s and renovated over the past two years, this small hand-hewn cabin pairs old logs with new finishes: rocking chairs on the porch, a wood stove under a cathedral ceiling, an eat-in kitchen, a green-tiled bath with a clawfoot tub, a main-level bedroom and a sleeping loft. Around it are 62 acres of Blue Ridge woods with a natural spring, trails and long mountain views.\n\nSwipe for the full tour →\n\nhttps://www.landsearch.com/properties/1098-pocosan-mountain-rd-stanardsville-va-22973/5649570\n\n#LogCabinScout #FeaturedCabin #LogCabinsForSale #LogCabin #VARealEstate\n\nPhotos: Piedmont Fine Properties / Bright MLS.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182745822.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/01-52141e57f497.jpg"
+        },
+        {
+          "role": "porch",
+          "label": "The rocking-chair front porch",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182732007.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/02-5ec544d148fc.jpg"
+        },
+        {
+          "role": "living",
+          "label": "Wood stove under a cathedral ceiling",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182772856.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/03-b2bbdbda0dd9.jpg"
+        },
+        {
+          "role": "kitchen",
+          "label": "An eat-in kitchen, newly redone",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182732025.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/04-58ce5d6a6504.jpg"
+        },
+        {
+          "role": "bath",
+          "label": "A deep-green bath with a clawfoot tub",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182732031.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/05-3eba5c3bc78d.jpg"
+        },
+        {
+          "role": "bedroom",
+          "label": "The main-level bedroom",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182772858.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/06-7d3d611a40e1.jpg"
+        },
+        {
+          "role": "detail",
+          "label": "Original plank doors and iron hardware",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182745825.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/07-0f87663112e4.jpg"
+        },
+        {
+          "role": "exterior",
+          "label": "Hand-hewn logs, built in 1866",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182731997.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/08-f038daa73e69.jpg"
+        },
+        {
+          "role": "views",
+          "label": "Long Blue Ridge views",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182732000.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/09-c00d44f1b330.jpg"
+        },
+        {
+          "role": "land",
+          "label": "62 wooded acres with a natural spring",
+          "sourceUrl": "https://cdn.landsearch.com/listings/4XwmJ/large/stanardsville-va-182731999.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/10-b4244114ffc6.jpg"
+        }
+      ]
     }
   ]
 }
