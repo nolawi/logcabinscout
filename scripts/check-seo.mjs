@@ -9,7 +9,7 @@ assert.equal((html.match(/rel="canonical"/g)||[]).length,1);
 assert.ok(html.includes(`rel="canonical" href="${SITE_URL}"`));
 const snapshot=JSON.parse(html.match(/<script id="listing-snapshot" type="application\/json">(.*?)<\/script>/s)[1]);
 const schema=JSON.parse(html.match(/<script id="site-schema" type="application\/ld\+json">(.*?)<\/script>/s)[1]);
-assert.equal((html.match(/<article class="card">/g)||[]).length,snapshot.records.length);
+assert.equal((html.match(/<article class="card( card-featured)?">/g)||[]).length,snapshot.records.length);
 assert.equal(schema['@graph'].find(node=>node['@type']==='CollectionPage').mainEntity.numberOfItems,snapshot.records.length);
 assert.ok(html.includes('<h1 class="sr-only">Log cabins for sale and past listings</h1>'));
 assert.ok(!/noindex/i.test(html));

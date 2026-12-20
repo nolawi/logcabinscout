@@ -60,6 +60,7 @@ export function parseListings(input: unknown, now = Date.now()): Cabin[] {
       listingUrl,
       photo: parsePhoto(item.photo),
       isSample: false,
+      ...(item.featured === true ? { featured: true } : {}),
       lastCheckedAt: new Date(checked).toISOString(),
     });
   }

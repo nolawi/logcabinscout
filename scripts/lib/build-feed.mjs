@@ -46,6 +46,7 @@ export function buildFeed(input) {
       statusCheckOutcome: item.statusCheckOutcome,
       statusCheckAttemptAt: item.statusCheckAttemptAt,
       statusSourceUrl: item.statusSourceUrl,
+      ...(item.featured === true ? { featured: true } : {}),
       lastCheckedAt: checked.toISOString(),
     });
   }

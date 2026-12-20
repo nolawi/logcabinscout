@@ -6,7 +6,9 @@ export function selectQueuePosts(queue, history, ids) {
     const post = queue.posts.find(item => item.id === id);
     if (!post) throw new Error(`Unknown queue ID: ${id}`);
     if (history.posts.some(item => item.listingId === post.listing.id)) throw new Error(`Already posted or awaiting reconciliation: ${id}`);
-    if (post.slides?.length !== 4 || post.slides.map(x=>x.role).join(',') !== 'cover,exterior,land,interior') throw new Error(`Invalid slide order: ${id}`);
+    if (post.format === 'featured') {
+      if (!Array.isArray(post.slides) || post.slides.length < 5 || post.slides.length > 10 || post.slides[0].role !== 'cover') throw new Error(`Invalid featured slides: ${id}`);
+    } else if (post.slides?.length !== 4 || post.slides.map(x=>x.role).join(',') !== 'cover,exterior,land,interior') throw new Error(`Invalid slide order: ${id}`);
     return post;
   });
   if (new Set(selected.map(x=>x.listing.id)).size !== selected.length) throw new Error('Batch contains the same property more than once.');
