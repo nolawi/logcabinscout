@@ -1701,5 +1701,30 @@
       "allowCropping": false,
       "variants": []
     }
+  },
+  {
+    "id": "mls:VASH2013546",
+    "title": "131 Upper Springs Lane",
+    "location": "Woodstock, Virginia",
+    "price": 624900,
+    "acreage": 6,
+    "bedrooms": 3,
+    "bathrooms": 3.5,
+    "squareFeet": 2028,
+    "listingUrl": "https://www.funkhousergroup.com/property/131-upper-springs-lane-woodstock-va-22664/100322674/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-12-11T18:39:49Z",
+    "logConstructionEvidence": "Reviewed as a custom log home when its Instagram package was prepared on 2026-12-11; the broker notes an unfinished basement and a few small projects remaining.",
+    "photo": {
+      "url": "https://bright-media01.prd.brightmls.com/bright/images/0000/8046/0916/3806/804609163806_1440_1080_WM_lTVF155U168iGr-S.jpg",
+      "alt": "Exterior of the log home at 131 Upper Springs Lane in Woodstock, Virginia",
+      "credit": "Bright MLS / Johnston and Rhodes Real Estate",
+      "sourceUrl": "https://www.funkhousergroup.com/property/131-upper-springs-lane-woodstock-va-22664/100322674/",
+      "width": 1440,
+      "height": 1080,
+      "allowCropping": false,
+      "variants": []
+    }
   }
 ]
