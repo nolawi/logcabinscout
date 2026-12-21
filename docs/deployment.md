@@ -9,7 +9,11 @@ the certificate.
 
 ## DNS
 
-The domain is registered at GoDaddy. DNS points at GitHub Pages:
+The domain is registered at GoDaddy, but its DNS is hosted at Cloudflare
+(nameservers `coraline.ns.cloudflare.com` and `piotr.ns.cloudflare.com`, since
+2026-12-21). Edit records in the Cloudflare dashboard, not GoDaddy. The GitHub
+Pages records must stay **DNS only** (grey cloud) so Pages can issue and serve
+its HTTPS certificate. DNS points at GitHub Pages:
 
 | Type | Name | Value |
 |---|---|---|
@@ -19,6 +23,7 @@ The domain is registered at GoDaddy. DNS points at GitHub Pages:
 | A | @ | 185.199.111.153 |
 | CNAME | www | nolawi.github.io |
 | CNAME | madisoncova | nolawi.github.io (the [Madison County guide](https://github.com/nolawi/madisoncova)) |
+| CNAME | ellacabin | nolawi.github.io |
 
 A TXT record verifies the domain in Google Search Console. Leave email/MX and
 other unrelated records alone. Reference:
