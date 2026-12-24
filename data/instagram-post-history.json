@@ -614,8 +614,12 @@
     {
       "queueId": "pottery-drive-va",
       "listingId": "mls:112401",
-      "state": "publishing",
-      "startedAt": "2026-12-24T19:48:21.050Z"
+      "state": "published",
+      "startedAt": "2026-12-24T19:48:21.050Z",
+      "publishedAt": "2026-12-24T19:49:09.440Z",
+      "mediaId": "17881270641635806",
+      "permalink": "https://www.instagram.com/p/DhV_a7cjYBg/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
