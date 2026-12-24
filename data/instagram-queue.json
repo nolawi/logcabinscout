@@ -2827,6 +2827,112 @@
           "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/featured/pocosan-mountain-va/10-b4244114ffc6.jpg"
         }
       ]
+    },
+    {
+      "id": "beach-front-drive-tn",
+      "headline": "A Log Cabin With A Loft",
+      "checkedAt": "2026-12-24T19:46:03.708Z",
+      "listing": {
+        "id": "zillow:42504621",
+        "title": "2029 Beach Front Dr",
+        "location": "Sevierville, Tennessee",
+        "price": 449000,
+        "acreage": 0.37,
+        "bedrooms": 1,
+        "bathrooms": 2,
+        "squareFeet": 1352,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.zillow.com/homedetails/2029-Beach-Front-Dr-Sevierville-TN-37876/42504621_zpid/",
+        "photo": {
+          "url": "https://photos.zillowstatic.com/fp/2f7bbc6a1f21493dbaf01249e8433133-o_a.jpg",
+          "sourceUrl": "https://www.zillow.com/homedetails/2029-Beach-Front-Dr-Sevierville-TN-37876/42504621_zpid/",
+          "alt": "Exterior of 2029 Beach Front Dr in Sevierville, Tennessee",
+          "credit": "RealTracs MLS / Zillow",
+          "width": 1024,
+          "height": 683,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-08T01:34:02.000Z"
+      },
+      "caption": "A Log Cabin With A Loft\n\n2029 Beach Front Dr · Sevierville, Tennessee\n$449,000 · 0.37 acres\n1 bed · 2 baths · 1,352 sq ft\n\nhttps://www.zillow.com/homedetails/2029-Beach-Front-Dr-Sevierville-TN-37876/42504621_zpid/\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #TennesseeRealEstate\n\nPhotos: RealTracs MLS / Zillow.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/2f7bbc6a1f21493dbaf01249e8433133-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/5f8f87d55451a50dadae.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/46a9cea491c516574b85bd1a0d9d188e-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/46a9cea491c516574b85bd1a0d9d188e-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/735a7690719bca6b4ea5024b0759f73a-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/735a7690719bca6b4ea5024b0759f73a-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/4c1d6aeaa86803450ac9a0d6d5ced093-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/4c1d6aeaa86803450ac9a0d6d5ced093-uncropped_scaled_within_1536_1152.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pottery-drive-va",
+      "headline": "Blue Ridge Cabin With A Porch",
+      "checkedAt": "2026-12-24T19:46:04.357Z",
+      "listing": {
+        "id": "mls:112401",
+        "title": "206 Pottery Drive",
+        "location": "Fancy Gap, Virginia",
+        "price": 289900,
+        "acreage": 2.37,
+        "bedrooms": 3,
+        "bathrooms": 3,
+        "squareFeet": 1512,
+        "propertyType": "Log cabin",
+        "listingUrl": "https://www.coldwellbanker.com/va/fancy-gap/206-pottery-dr/lid-P00800000HJG1REYUkJqZhMoukKPCkFjWWJ7KUMD",
+        "photo": {
+          "url": "https://photos.zillowstatic.com/fp/893a1a62882461e84195b1751977e367-cc_ft_1536.jpg",
+          "sourceUrl": "https://www.zillow.com/homedetails/206-Pottery-Dr-Fancy-Gap-VA-24328/2108675536_zpid/",
+          "alt": "Exterior of the log cabin at 206 Pottery Drive",
+          "credit": "SWVAR / Virginia Mountain Realty / Zillow",
+          "width": 1024,
+          "height": 767,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-11-07T12:00:00.000Z"
+      },
+      "caption": "Blue Ridge Cabin With A Porch\n\n206 Pottery Drive · Fancy Gap, Virginia\n$289,900 · 2.37 acres\n3 beds · 3 baths · 1,512 sq ft\n\nhttps://www.coldwellbanker.com/va/fancy-gap/206-pottery-dr/lid-P00800000HJG1REYUkJqZhMoukKPCkFjWWJ7KUMD\n\n#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin #VirginiaRealEstate\n\nPhotos: SWVAR / Virginia Mountain Realty / Zillow.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/893a1a62882461e84195b1751977e367-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/486d4bf68bd63cea6094.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/e27e2000d27784f38caa9cf2cbdfc923-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/e27e2000d27784f38caa9cf2cbdfc923-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/a9f2fbcff81ab9e7ad2028d76bf2de6b-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/a9f2fbcff81ab9e7ad2028d76bf2de6b-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/30a6638601dbdb99de2e4155f702d8bb-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/30a6638601dbdb99de2e4155f702d8bb-uncropped_scaled_within_1536_1152.jpg"
+        }
+      ]
     }
   ]
 }

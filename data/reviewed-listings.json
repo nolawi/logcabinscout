@@ -502,7 +502,7 @@
     "title": "206 Pottery Drive",
     "location": "Fancy Gap, Virginia",
     "price": 289900,
-    "acreage": null,
+    "acreage": 2.37,
     "listingUrl": "https://www.coldwellbanker.com/va/fancy-gap/206-pottery-dr/lid-P00800000HJG1REYUkJqZhMoukKPCkFjWWJ7KUMD",
     "status": "active",
     "verified": true,
@@ -510,13 +510,16 @@
     "photo": {
       "url": "https://photos.zillowstatic.com/fp/893a1a62882461e84195b1751977e367-cc_ft_1536.jpg",
       "alt": "Exterior of the log cabin at 206 Pottery Drive",
-      "credit": "Listing photo via Zillow",
+      "credit": "SWVAR / Virginia Mountain Realty / Zillow",
       "sourceUrl": "https://www.zillow.com/homedetails/206-Pottery-Dr-Fancy-Gap-VA-24328/2108675536_zpid/",
       "width": 1024,
       "height": 767,
       "allowCropping": false,
       "variants": []
-    }
+    },
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "squareFeet": 1512
   },
   {
     "id": "zillow:63630108",
