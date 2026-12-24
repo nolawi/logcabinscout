@@ -604,8 +604,12 @@
     {
       "queueId": "beach-front-drive-tn",
       "listingId": "zillow:42504621",
-      "state": "publishing",
-      "startedAt": "2026-12-24T19:47:34.396Z"
+      "state": "published",
+      "startedAt": "2026-12-24T19:47:34.396Z",
+      "publishedAt": "2026-12-24T19:48:19.683Z",
+      "mediaId": "18123911890778759",
+      "permalink": "https://www.instagram.com/p/DhV_VkGDd_x/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
