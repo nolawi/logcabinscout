@@ -600,6 +600,12 @@
       "mediaId": "18081492170588294",
       "permalink": "https://www.instagram.com/p/DhOMDiija7q/",
       "imageCount": 4
+    },
+    {
+      "queueId": "beach-front-drive-tn",
+      "listingId": "zillow:42504621",
+      "state": "publishing",
+      "startedAt": "2026-12-24T19:47:34.396Z"
     }
   ],
   "failedAttempts": [
