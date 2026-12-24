@@ -735,6 +735,30 @@
           "label": "62 wooded acres with a natural spring"
         }
       ]
+    },
+    {
+      "id": "beach-front-drive-tn",
+      "listingId": "zillow:42504621",
+      "headline": "A Log Cabin With A Loft",
+      "coverLocation": "Sevierville, TN",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 1,
+        "land": 27,
+        "interior": 4
+      }
+    },
+    {
+      "id": "pottery-drive-va",
+      "listingId": "mls:112401",
+      "headline": "Blue Ridge Cabin With A Porch",
+      "coverLocation": "Fancy Gap, VA",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 1,
+        "land": 2,
+        "interior": 3
+      }
     }
   ]
 }
