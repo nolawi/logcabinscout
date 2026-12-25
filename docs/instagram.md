@@ -91,7 +91,7 @@ Do not select virtually staged interiors when an unstaged view is available.
 Generate a cover from an already downloaded, verified source photograph:
 
 ```bash
-node scripts/prepare-instagram-cover.mjs source.jpg 'Livermore, CO' 378000 cover.html
+npm run instagram:cover -- source.jpg 'Livermore, CO' 378000 cover.html
 CHROMIUM_EXECUTABLE=/usr/bin/chromium python scripts/render-instagram-cover.py cover.html cover.jpg
 ```
 
@@ -116,8 +116,10 @@ The original photograph, aspect ratio, and source watermark remain intact.
 `buildInstagramCaption` is shared by weekly drafts and manually prepared posts.
 It puts a short editorial headline first, then verified address/location, price
 and acreage, and known beds/baths/square footage, then the bare listing URL on
-its own line (see [caption order](#caption-order)). Five relevant hashtags
-include a state-specific real estate tag. Photo credit is the last line.
+its own line (see [caption order](#caption-order)). Hashtags are `#LogCabin`,
+`#LogHome`, `#CabinForSale` and a state real estate tag. A plan entry can add one
+`extraTag`, such as `#BlueRidgeMountains` or `#OffGridCabin`, when the listing
+supports it. Featured posts use `#FeaturedCabin` as the fifth tag. Photo credit is the last line.
 Unknown home facts are omitted. There is no temporary-domain promotion or
 availability boilerplate. The publisher reads back a successful post's permalink
 and child count when available; verification failure never retries publishing.
@@ -210,7 +212,7 @@ that property again.
 
 Captions use headline, blank line, property address/location and home facts,
 blank line, then the bare original listing URL. Material notes follow the URL,
-then five hashtags, and the photo credit last. Existing published captions are
+then up to five hashtags, and the photo credit last. Existing published captions are
 kept as they are.
 
 ### Ambiguous publish response recovery

@@ -3,6 +3,7 @@
  * It makes at most ONE API request, does not persist listings, and never logs credentials.
  * RentCast sale listings do not provide enough information to identify genuine log cabins.
  */
+// CI only: rentcast-probe.yml, manual. Uses one RentCast request; writes no files. No Instagram.
 const state = process.env.RENTCAST_STATE ?? 'VA';
 const key = process.env.RENTCAST_API_KEY;
 const allowedStates = new Set('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' '));

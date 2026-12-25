@@ -10,7 +10,7 @@ runs every **Monday at 12:17 UTC** and can also be triggered manually.
 - A Monday-only schedule gives **4–5 runs per calendar month**, or
   approximately **16–20 attempted requests/month** if all lookups are made. Failures consume the run budget, with no automatic retries.
 - This is deliberately below the advertised free Developer allowance
-  (50 requests/month) but is NOT a strict account-wide quota guarantee.
+  (50 requests/month, rechecked 2026-12-25) but is NOT a strict account-wide quota guarantee.
   Manual executions, other apps/scripts, re-runs, and billable usage
   elsewhere can still exceed it. RentCast does not enforce hard spend caps.
 - No key configured? The job skips the API call and reports a notice.

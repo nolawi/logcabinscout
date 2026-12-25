@@ -1,3 +1,5 @@
+// Assert SEO output of a finished build: metadata, schema, sitemap, cabin pages. Runs inside npm run build.
+// Reads dist/; writes nothing. No network, no Instagram.
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {SITE_URL, SITE_TITLE, SITE_DESCRIPTION} from '../src/lib/seo.mjs';

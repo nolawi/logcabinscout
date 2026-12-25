@@ -1,4 +1,5 @@
 // Read-only snapshot of committed queue and listing data, public Actions runs, and the live feed.
+// Run: npm run ops:report. Prints the report; writes no files and never touches Instagram.
 import { execFileSync } from 'node:child_process';
 import { isDeepStrictEqual } from 'node:util';
 

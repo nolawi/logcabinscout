@@ -30,11 +30,11 @@ test('photo drafts never substitute illustrations for missing photos',()=>{
  assert.throws(()=>renderSocialCard({},'<svg></svg>'),/photograph/);
 });
 
-test('captions put property details before the bare URL, five tags before credit, and include known home facts',()=>{
+test('captions put property details before the bare URL, tags before credit, and include known home facts',()=>{
  const caption=buildInstagramCaption({...row('1','Jacksboro, Tennessee'),bedrooms:3,bathrooms:2,squareFeet:2842});
  assert.ok(caption.indexOf('https://example.com/listing') > caption.indexOf('2,842 sq ft'));
  assert.ok(caption.endsWith('Photos: MLS / Listing provider.'));
- assert.equal(caption.match(/#[A-Za-z]+/g).length,5);
+ assert.equal(caption.match(/#[A-Za-z]+/g).join(' '),'#LogCabin #LogHome #CabinForSale #TennesseeRealEstate');
  assert.ok(caption.includes('#TennesseeRealEstate'));
  assert.ok(caption.includes('3 beds · 2 baths · 2,842 sq ft'));
  assert.ok(!caption.includes('availability'));assert.ok(!caption.includes('Full listing:'));
@@ -60,10 +60,16 @@ test('one bedroom and bathroom use singular labels',()=>{
 
 test('material property notes stay above hashtags while credit remains last',()=>{
  const caption=buildInstagramCaption({...row('1','Fairplay, Colorado'),bathrooms:0,socialNotes:'Off-grid; seasonal road access.'},{headline:'Thirty Acres Beyond The Crowds'});
- assert.ok(caption.includes('0 baths'));assert.ok(caption.includes('Off-grid; seasonal road access.'));assert.ok(caption.indexOf('Off-grid;')<caption.indexOf('#LogCabinScout'));assert.ok(caption.endsWith('Photos: MLS / Listing provider.'));
+ assert.ok(caption.includes('0 baths'));assert.ok(caption.includes('Off-grid; seasonal road access.'));assert.ok(caption.indexOf('Off-grid;')<caption.indexOf('#LogCabin'));assert.ok(caption.endsWith('Photos: MLS / Listing provider.'));
 });
 
 test('weekly drafts exclude sold, pending and unconfirmed retained homes',()=>{
  const rows=[{...row('1','Place, Virginia'),saleStatus:'sold'},{...row('2','Place, Virginia'),saleStatus:'pending'},{...row('3','Place, Virginia'),saleStatus:'active',availabilityConfirmed:false},{...row('4','Place, Virginia'),saleStatus:'active',availabilityConfirmed:true}];
  assert.deepEqual(prepareSocialDrafts(rows,date).map(x=>x.listingId),['4']);
+});
+
+test('a plan can add one supported hashtag, up to five in total',()=>{
+ const caption=buildInstagramCaption(row('1','Luray, Virginia'),{extraTag:'#BlueRidgeMountains'});
+ assert.ok(caption.includes('#LogCabin #LogHome #CabinForSale #VirginiaRealEstate #BlueRidgeMountains'));
+ assert.throws(()=>buildInstagramCaption(row('1','Luray, Virginia'),{extraTag:'#One #Two'}),/hashtag/);
 });

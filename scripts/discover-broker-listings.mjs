@@ -1,4 +1,6 @@
 // Scan the public Funkhouser collection and save review candidates without changing the catalog.
+// Run: npm run discover:broker -- [1-12 detail pages]
+// Reads the catalog and queue data; writes review candidates to artifacts/. Network: broker pages. No Instagram.
 import { execFile } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { promisify } from 'node:util';

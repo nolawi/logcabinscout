@@ -1,12 +1,16 @@
 const escapeHtml = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
 const dollars = value => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(value);
-export function buildInstagramCaption(row, { headline = row.socialTitle || `A Cabin Escape In ${row.location.split(',')[0].trim()}` } = {}) {
+/** Up to five tags. `extraTag` is an optional region or feature tag the listing itself supports, e.g. #BlueRidgeMountains. */
+export function instagramHashtags(location, extraTag) {
+  if (extraTag !== undefined && !/^#[A-Za-z][A-Za-z0-9]*$/.test(extraTag)) throw new Error('Extra hashtag must look like #BlueRidgeMountains.');
+  const state = location.split(',').at(-1).trim().replace(/[^A-Za-z]/g,'');
+  return [...new Set(['#LogCabin','#LogHome','#CabinForSale',state && `#${state}RealEstate`,extraTag].filter(Boolean))].join(' ');
+}
+export function buildInstagramCaption(row, { headline = row.socialTitle || `A Cabin Escape In ${row.location.split(',')[0].trim()}`, extraTag } = {}) {
   if (typeof headline !== 'string' || !headline.trim() || /[\r\n]/.test(headline) || headline.length > 100) throw new Error('Caption headline must be one short line.');
   const facts = [dollars(row.price),row.acreage==null?null:`${row.acreage.toLocaleString('en-US')} acres`].filter(Boolean).join(' · ');
   const rooms = [row.bedrooms==null?null:`${row.bedrooms} ${row.bedrooms===1?'bed':'beds'}`,row.bathrooms==null?null:`${row.bathrooms} ${row.bathrooms===1?'bath':'baths'}`,row.squareFeet==null?null:`${row.squareFeet.toLocaleString('en-US')} sq ft`].filter(Boolean).join(' · ');
-  const state = row.location.split(',').at(-1).trim().replace(/[^A-Za-z]/g,'');
-  const localTag = state ? `#${state}RealEstate` : '#CabinForSale';
-  const hashtags = `#LogCabinScout #LogCabinsForSale #CabinLife #LogCabin ${localTag}`;
+  const hashtags = instagramHashtags(row.location, extraTag);
   const credit = (row.photo?.credit || 'Listing provider').replace(/[.\s]+$/,'');
   return [headline.trim(),`${row.title} · ${row.location}\n${facts}${rooms?`\n${rooms}`:''}`,row.listingUrl,row.socialNotes || null,hashtags,`Photos: ${credit}.`].filter(Boolean).join('\n\n');
 }

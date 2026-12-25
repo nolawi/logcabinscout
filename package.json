@@ -4,6 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "check": "npm test && npm run build",
+    "feed:build": "node scripts/build-listing-feed.mjs",
+    "instagram:cover": "node scripts/prepare-instagram-cover.mjs",
+    "instagram:featured": "node scripts/prepare-featured-carousel.mjs",
     "instagram:drafts": "node --experimental-strip-types scripts/instagram-drafts.mjs",
     "discover:public": "node scripts/discover-public-listings.mjs",
     "deploy": "gh workflow run deploy.yml --ref main --repo nolawi/logcabinscout",

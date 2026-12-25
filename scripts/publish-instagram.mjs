@@ -1,3 +1,5 @@
+// PUBLISHES one manually specified post when PUBLISH=true, otherwise validates it. CI only: instagram-publish.yml.
+// Reads environment variables; writes no files. Network: Meta Graph API. Never retry an ambiguous publish.
 import { appendFileSync } from 'node:fs';
 import { publishInstagram } from './lib/instagram-publish.mjs';
 try {

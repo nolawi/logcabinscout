@@ -1,3 +1,5 @@
+// Check the Instagram token and print the 10 most recent posts. CI only: meta-connection.yml.
+// Needs INSTAGRAM_ACCESS_TOKEN; prints results. Network: Meta Graph API, read-only. Publishes nothing.
 import { appendFileSync } from 'node:fs';
 import { checkMetaConnection, INSTAGRAM_ACCOUNT_ID } from './lib/meta-connection.mjs';
 

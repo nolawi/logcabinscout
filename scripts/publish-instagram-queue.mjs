@@ -1,3 +1,6 @@
+// PUBLISHES queued posts to Instagram. CI only: instagram-queue.yml, started by npm run instagram:post.
+// Reads the queue and post history; commits data/instagram-post-history.json to main and writes receipts to artifacts/.
+// Network: Meta Graph API and git push. Never rerun after an ambiguous failure; reconcile the history first.
 import {readFileSync,writeFileSync,appendFileSync,mkdirSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {selectQueuePosts,validateSourceVerification,publishQueueBatch} from './lib/instagram-queue.mjs';

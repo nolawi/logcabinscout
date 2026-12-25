@@ -1,3 +1,5 @@
+// Prerender the homepage, cabin pages, /instagram/, robots.txt and sitemap.xml. Runs inside npm run build.
+// Reads dist/, public/listings.json and data/; writes dist/. No network, no Instagram.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createServer } from 'vite';
 import { createElement } from 'react';
