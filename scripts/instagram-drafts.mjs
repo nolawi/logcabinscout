@@ -1,3 +1,6 @@
+// Prepare two weekly draft posts for preview. Run: npm run instagram:drafts (also instagram-drafts.yml).
+// Reads the live site feed; writes HTML, captions and manifest.json to artifacts/instagram/.
+// Network: live feed and listing photos. Publishes nothing.
 import {execFileSync} from 'node:child_process';
 import {readFile,writeFile,mkdir,rm} from 'node:fs/promises';
 import {SITE_URL} from '../src/lib/seo.mjs';

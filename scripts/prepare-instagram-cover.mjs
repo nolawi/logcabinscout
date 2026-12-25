@@ -1,3 +1,5 @@
+// Render one cover as HTML from a local photo. Run: npm run instagram:cover -- PHOTO LOCATION PRICE OUTPUT_HTML
+// Reads PHOTO; writes OUTPUT_HTML (turn it into a JPEG with render-instagram-cover.py). No network, no Instagram.
 import { readFile, writeFile } from 'node:fs/promises';
 import { renderInstagramCover } from './lib/social-cover.mjs';
 const [photoPath, location, price, outputPath] = process.argv.slice(2);

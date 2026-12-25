@@ -1,3 +1,5 @@
+// Review candidates and edit the catalog. Run: npm run review -- --help (changes files only with --write).
+// Reads candidate files; writes data/reviewed-listings.json and public/listings.json. No network, no Instagram.
 import { readFile, writeFile, rename, rm, mkdir, open } from 'node:fs/promises';
 import { randomUUID } from 'node:crypto';
 import { resolve, dirname } from 'node:path';

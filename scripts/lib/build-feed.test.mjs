@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { buildFeed } from './build-feed.mjs';
 const good = {
   id: 'source:123', title: 'Verified log home', location: 'Example, VA',
@@ -34,4 +35,12 @@ test('optional home facts retain sourced numbers while invalid or unknown values
  assert.equal(known.bedrooms,3);assert.equal(known.bathrooms,2.5);assert.equal(known.squareFeet,1250);
  const [unknown]=buildFeed([{...good,bedrooms:-1,bathrooms:Infinity,squareFeet:0}]);
  assert.equal(unknown.bedrooms,null);assert.equal(unknown.bathrooms,null);assert.equal(unknown.squareFeet,null);
+});
+
+test('the committed feed matches the reviewed catalog and drops no listing', async () => {
+  const read = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
+  const reviewed = await read('../../data/reviewed-listings.json');
+  const feed = buildFeed(reviewed);
+  assert.equal(feed.length, reviewed.length, 'A reviewed listing breaks a required rule; see docs/data-files.md');
+  assert.deepEqual(await read('../../public/listings.json'), JSON.parse(JSON.stringify(feed)), 'Run npm run feed:build');
 });

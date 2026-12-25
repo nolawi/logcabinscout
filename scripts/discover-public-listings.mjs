@@ -1,3 +1,6 @@
+// Find log-cabin candidates on public listing pages for one state. Run: npm run discover:public -- STATE [1-10]
+// Reads data/reviewed-listings.json to skip known homes; writes artifacts/public-candidates-STATE.json.
+// Network: Zillow pages, free. No Instagram.
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';

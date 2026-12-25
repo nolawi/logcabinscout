@@ -64,7 +64,7 @@ Set `allowCropping: true` only when appropriate; otherwise the whole image is sh
 No third-party resize proxy or paid service is required.
 
 After adding photos, run `npm test`, regenerate with
-`node scripts/build-listing-feed.mjs`, and run `npm run build`. Inspect the actual
+`npm run feed:build`, and run `npm run build`. Inspect the actual
 photos and linked credits on desktop/mobile. Failed images keep their original
 listing links and fall back to the branded placeholder. Remove withdrawn photos
 and regenerate the feed when needed.

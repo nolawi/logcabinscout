@@ -1,3 +1,6 @@
+// Build four-slide post packages from the plan. Run: npm run instagram:prepare -- [PLAN_ID...]
+// Reads data/instagram-plan.json, public/listings.json and post history; writes data/instagram-queue.json, covers in
+// public/social/instagram/covers/ and artifacts/. Network: listing pages and photos. Publishes nothing.
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
@@ -50,7 +53,7 @@ for(const plan of plans.filter(p=>!requested.length||requested.includes(p.id))) 
   await writeFile(`public/social/instagram/covers/${filename}`,image);
   imageUrls.push(`https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/${filename}`);
  }
- const caption=buildInstagramCaption({...listing,socialNotes:plan.notes},{headline:plan.headline});
+ const caption=buildInstagramCaption({...listing,socialNotes:plan.notes},{headline:plan.headline,extraTag:plan.extraTag});
  const post={id:plan.id,headline:plan.headline,checkedAt:new Date().toISOString(),listing,caption,slides:roles.map((role,i)=>({role,sourceUrl:selected[i],imageUrl:imageUrls[i]}))};
  await writeFile(`${output}/caption.txt`,caption+'\n');await writeFile(`${output}/post.json`,JSON.stringify(post,null,2)+'\n');
  previous.posts=previous.posts.filter(p=>p.id!==post.id);previous.posts.push(post);

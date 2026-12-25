@@ -1,3 +1,6 @@
+// List, check or PUBLISH prepared queue posts. Run: npm run instagram:post -- --list | [--check] ID...
+// Reads data/instagram-queue.json and data/instagram-post-history.json; writes no files. Network: listing pages, then
+// dispatches instagram-queue.yml. Passing IDs without --check publishes to Instagram.
 import {readFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {instagramListingGallery} from './lib/instagram-listing-source.mjs';

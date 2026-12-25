@@ -21,6 +21,7 @@ npm ci
 npm run dev      # local dev server
 npm test         # unit tests
 npm run build    # production build, prerender and SEO check
+npm run check    # all of the above checks; run before pushing
 ```
 
 ## Deploy
@@ -35,7 +36,7 @@ See [deployment](docs/deployment.md).
 the original sale source, then regenerate and commit `public/listings.json`:
 
 ```bash
-node scripts/build-listing-feed.mjs
+npm run feed:build
 ```
 
 Never advance `lastCheckedAt` just to keep a listing visible. Older listings stay
@@ -48,10 +49,18 @@ on the site with status labels.
 | `npm run review -- --help` | Add candidates, photos and status changes ([review workflow](docs/review-workflow.md)) |
 | `npm run discover:public -- NC 6` | Free keyword discovery on public listing pages ([public discovery](docs/public-discovery.md)) |
 | `npm run listings:status` | On-demand sale-status check, preview by default ([listing status](docs/listing-status.md)) |
+| `npm run discover:broker -- 8` | Free discovery on the Funkhouser broker site ([broker sources](docs/instagram.md#broker-gallery-sources)) |
+| `npm run feed:build` | Regenerate `public/listings.json` from the catalog |
+| `npm run instagram:drafts` | Prepare two draft posts for preview |
+| `npm run instagram:cover -- PHOTO LOCATION PRICE OUTPUT_HTML` | Render one cover from a local photo |
+| `npm run instagram:featured -- ID` | Build a featured carousel package |
 | `npm run instagram:prepare -- ID` | Refresh a prepared Instagram package ([Instagram](docs/instagram.md)) |
 | `npm run instagram:post -- --list` | List or publish prepared Instagram posts ([queue](docs/instagram.md#ready-to-post-queue-fast-path)) |
 | `npm run ops:report` | Read-only report comparing `main` with the live site ([deployment](docs/deployment.md#operations-report)) |
 | `npm run deploy` | Manual website deploy |
+
+The remaining scripts run only in GitHub Actions or inside `npm run build`; the
+comment at the top of each file in `scripts/` says which.
 
 ## Ground rules
 
@@ -62,7 +71,7 @@ on the site with status labels.
 
 ## Reference docs
 
-- Data: [listings feed](docs/listings-feed.md), [listing status](docs/listing-status.md),
+- Data: [data files](docs/data-files.md), [listings feed](docs/listings-feed.md), [listing status](docs/listing-status.md),
   [property photos](docs/property-photos.md), [saved cabins](docs/saved-cabins.md)
 - Discovery: [public discovery](docs/public-discovery.md),
   [discovery pipeline](docs/discovery-pipeline.md),

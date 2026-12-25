@@ -1,3 +1,6 @@
+// Check sale status on the original listing pages. Run: npm run listings:status -- --help
+// Reads data/reviewed-listings.json; writes artifacts/listing-status-report.json. Only with --apply, also updates
+// the catalog, public/listings.json and data/listing-status-history.json. Network: listing pages. No Instagram.
 import {readFile,writeFile,mkdir,open,rm,rename}from'node:fs/promises';
 import{execFile}from'node:child_process';import{promisify}from'node:util';
 import{statusFromPage,applyStatusResults,statusSourceSupported}from'./lib/listing-status.mjs';

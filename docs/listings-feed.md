@@ -37,6 +37,6 @@ Optional `photo` metadata needs a supported URL, source URL, descriptive alt tex
 credit, and valid intrinsic dimensions. Missing photos retain the card fallback;
 they do not remove the listing. See [photo handling](property-photos.md).
 
-Rebuild with `node scripts/build-listing-feed.mjs`. This deterministic operation
+Rebuild with `npm run feed:build`. This deterministic operation
 does not check live sources, reset dates, or deploy the website. Deploy status
 model/client changes and their feed together to keep their behavior consistent.

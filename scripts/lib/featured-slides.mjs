@@ -1,5 +1,7 @@
 // Featured carousel: a framed, editorial 4:5 format for cabins we want to spotlight.
 // Every slide is 1080x1350. Photos are shown whole (never cropped) inside a dark frame.
+import { instagramHashtags } from './social-drafts.mjs';
+
 const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const dollars = value => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(value);
 const photoPattern = /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/;
@@ -53,8 +55,7 @@ export function renderFeaturedSlides({ listing, headline, where, slides, kicker 
 
 export function buildFeaturedCaption({ listing, headline, story, credit }) {
   if (typeof story !== 'string' || !story.trim()) throw new Error('A featured caption needs a short story.');
-  const state = listing.location.split(',').at(-1).trim().replace(/[^A-Za-z]/g, '');
   const facts = [dollars(listing.price), featuredFacts(listing)].filter(Boolean).join(' · ');
-  const tags = ['#LogCabinScout', '#FeaturedCabin', '#LogCabinsForSale', '#LogCabin', state ? `#${state}RealEstate` : null].filter(Boolean).join(' ');
+  const tags = instagramHashtags(listing.location, '#FeaturedCabin');
   return [`★ FEATURED CABIN\n${headline.trim()}`, `${listing.title} · ${listing.location}\n${facts}`, story.trim(), 'Swipe for the full tour →', listing.listingUrl, tags, `Photos: ${String(credit).replace(/[.\s]+$/, '')}.`].join('\n\n');
 }

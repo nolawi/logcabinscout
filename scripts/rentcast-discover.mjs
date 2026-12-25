@@ -1,4 +1,6 @@
 /** Review-only sampling: at most four API attempts, never automatic publication. */
+// CI only: rentcast-discover.yml, weekly. Needs RENTCAST_API_KEY; uses the monthly API allowance.
+// Reads and writes artifacts/history.json; writes artifacts/candidates.json. Network: RentCast. No Instagram.
 import { mkdir, writeFile, readFile, rename } from 'node:fs/promises';
 import { createRentCastClient, discover } from './lib/discover.mjs';
 import { emptyHistory, parseHistory } from './lib/discovery-history.mjs';

@@ -1,6 +1,7 @@
 // Build a featured (framed 4:5, up to 10 slides) Instagram package from a plan entry with format "featured".
-// Usage: node scripts/prepare-featured-carousel.mjs PLAN_ID
+// Run: npm run instagram:featured -- PLAN_ID
 // Downloads each photo, renders slides to public/social/instagram/featured/PLAN_ID/, and writes the queue entry.
+// Network: listing photos. Publishes nothing.
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
