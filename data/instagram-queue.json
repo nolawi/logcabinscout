@@ -2935,59 +2935,6 @@
       ]
     },
     {
-      "id": "laurel-hollow-va",
-      "headline": "Log Home Near The Blue Ridge Parkway",
-      "checkedAt": "2026-12-27T06:18:42.490Z",
-      "listing": {
-        "id": "mls:683548",
-        "title": "268 Laurel Hollow Road",
-        "location": "Vesuvius, Virginia",
-        "price": 499000,
-        "acreage": 5,
-        "bedrooms": 3,
-        "bathrooms": 3.5,
-        "squareFeet": 2376,
-        "listingUrl": "https://www.funkhousergroup.com/property/268-laurel-hollow-road-vesuvius-va-24483/111536141/",
-        "propertyType": "Log cabin",
-        "photo": {
-          "url": "https://photos.zillowstatic.com/fp/662a729a17096eb3d25ae6aeebbedb1e-uncropped_scaled_within_1536_1152.jpg",
-          "alt": "Exterior of the log home at 268 Laurel Hollow Road in Vesuvius, Virginia",
-          "credit": "CAAR / Premier Properties / Zillow",
-          "sourceUrl": "https://www.zillow.com/homedetails/268-Laurel-Hollow-Rd-Vesuvius-VA-24483/227171042_zpid/",
-          "width": 1536,
-          "height": 1024,
-          "allowCropping": false,
-          "variants": []
-        },
-        "verified": true,
-        "saleStatus": "active",
-        "lastCheckedAt": "2026-12-27T06:18:42.490Z"
-      },
-      "caption": "Log Home Near The Blue Ridge Parkway\n\n268 Laurel Hollow Road · Vesuvius, Virginia\n$499,000 · 5 acres\n3 beds · 3.5 baths · 2,376 sq ft\n\nhttps://www.funkhousergroup.com/property/268-laurel-hollow-road-vesuvius-va-24483/111536141/\n\n#LogCabin #LogHome #CabinForSale #VirginiaRealEstate #BlueRidgeMountains\n\nPhotos: CAAR / Premier Properties / Zillow.",
-      "slides": [
-        {
-          "role": "cover",
-          "sourceUrl": "https://photos.zillowstatic.com/fp/662a729a17096eb3d25ae6aeebbedb1e-uncropped_scaled_within_1536_1152.jpg",
-          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/c7047ab15d06d45d8b66.jpg"
-        },
-        {
-          "role": "exterior",
-          "sourceUrl": "https://photos.zillowstatic.com/fp/c9f3f3e208d7667bc0e3433d11c99f13-uncropped_scaled_within_1536_1152.jpg",
-          "imageUrl": "https://photos.zillowstatic.com/fp/c9f3f3e208d7667bc0e3433d11c99f13-uncropped_scaled_within_1536_1152.jpg"
-        },
-        {
-          "role": "land",
-          "sourceUrl": "https://photos.zillowstatic.com/fp/fb4d7a82aa0eda153dabbbad89bc4e50-uncropped_scaled_within_1536_1152.jpg",
-          "imageUrl": "https://photos.zillowstatic.com/fp/fb4d7a82aa0eda153dabbbad89bc4e50-uncropped_scaled_within_1536_1152.jpg"
-        },
-        {
-          "role": "interior",
-          "sourceUrl": "https://photos.zillowstatic.com/fp/25a55dc4b2cfbaf0d103bccbca0062a9-uncropped_scaled_within_1536_1152.jpg",
-          "imageUrl": "https://photos.zillowstatic.com/fp/25a55dc4b2cfbaf0d103bccbca0062a9-uncropped_scaled_within_1536_1152.jpg"
-        }
-      ]
-    },
-    {
       "id": "trapper-ridge-wy",
       "headline": "Log Cabin In The Wind River Mountains",
       "checkedAt": "2026-12-27T06:18:42.490Z",
@@ -3037,6 +2984,59 @@
           "role": "interior",
           "sourceUrl": "https://photos.zillowstatic.com/fp/94e42960cb4c668a93693c4ee71ace18-uncropped_scaled_within_1536_1152.jpg",
           "imageUrl": "https://photos.zillowstatic.com/fp/94e42960cb4c668a93693c4ee71ace18-uncropped_scaled_within_1536_1152.jpg"
+        }
+      ]
+    },
+    {
+      "id": "black-bear-drive-nc",
+      "headline": "Blue Ridge Log Cabin On A Pond",
+      "checkedAt": "2026-12-27T06:23:38.208Z",
+      "listing": {
+        "id": "zillow:107044068",
+        "title": "259 Black Bear Drive",
+        "location": "Mars Hill, North Carolina",
+        "price": 595000,
+        "acreage": 1.24,
+        "bedrooms": 2,
+        "bathrooms": 2.5,
+        "squareFeet": 2300,
+        "listingUrl": "https://www.zillow.com/homedetails/259-Black-Bear-Dr-Mars-Hill-NC-28754/107044068_zpid/",
+        "propertyType": "Log cabin",
+        "photo": {
+          "url": "https://photos.zillowstatic.com/fp/5b76fe7379a2279aed998e7f6bb4b7f3-uncropped_scaled_within_1536_1152.jpg",
+          "alt": "Exterior of the log cabin at 259 Black Bear Drive in Mars Hill, North Carolina",
+          "credit": "Canopy MLS / Housewell.Com Realty of North Carolina / Zillow",
+          "sourceUrl": "https://www.zillow.com/homedetails/259-Black-Bear-Dr-Mars-Hill-NC-28754/107044068_zpid/",
+          "width": 1200,
+          "height": 900,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-12-27T06:23:38.208Z"
+      },
+      "caption": "Blue Ridge Log Cabin On A Pond\n\n259 Black Bear Drive · Mars Hill, North Carolina\n$595,000 · 1.24 acres\n2 beds · 2.5 baths · 2,300 sq ft\n\nhttps://www.zillow.com/homedetails/259-Black-Bear-Dr-Mars-Hill-NC-28754/107044068_zpid/\n\n#LogCabin #LogHome #CabinForSale #NorthCarolinaRealEstate #BlueRidgeMountains\n\nPhotos: Canopy MLS / Housewell.Com Realty of North Carolina / Zillow.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/5b76fe7379a2279aed998e7f6bb4b7f3-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/3292d726cb26ad1ad31b.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/6385a2245a44e67229712becd998741b-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/6385a2245a44e67229712becd998741b-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/f1840f56c214897c1fa0d994e40808bb-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/f1840f56c214897c1fa0d994e40808bb-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/950e4877ac18484db8c8d9d9747afb75-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/950e4877ac18484db8c8d9d9747afb75-uncropped_scaled_within_1536_1152.jpg"
         }
       ]
     }

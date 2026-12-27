@@ -761,19 +761,6 @@
       }
     },
     {
-      "id": "laurel-hollow-va",
-      "listingId": "mls:683548",
-      "headline": "Log Home Near The Blue Ridge Parkway",
-      "coverLocation": "Vesuvius, VA",
-      "photoIndexes": {
-        "cover": 1,
-        "exterior": 32,
-        "land": 33,
-        "interior": 4
-      },
-      "extraTag": "#BlueRidgeMountains"
-    },
-    {
       "id": "trapper-ridge-wy",
       "listingId": "zillow:111019504",
       "headline": "Log Cabin In The Wind River Mountains",
@@ -785,6 +772,19 @@
         "interior": 22
       },
       "extraTag": "#WindRiverMountains"
+    },
+    {
+      "id": "black-bear-drive-nc",
+      "listingId": "zillow:107044068",
+      "headline": "Blue Ridge Log Cabin On A Pond",
+      "coverLocation": "Mars Hill, NC",
+      "photoIndexes": {
+        "cover": 0,
+        "exterior": 2,
+        "land": 4,
+        "interior": 10
+      },
+      "extraTag": "#BlueRidgeMountains"
     }
   ]
 }

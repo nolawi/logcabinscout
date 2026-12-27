@@ -1779,5 +1779,30 @@
       "allowCropping": false,
       "variants": []
     }
+  },
+  {
+    "id": "zillow:107044068",
+    "title": "259 Black Bear Drive",
+    "location": "Mars Hill, North Carolina",
+    "price": 595000,
+    "acreage": 1.24,
+    "bedrooms": 2,
+    "bathrooms": 2.5,
+    "squareFeet": 2300,
+    "listingUrl": "https://www.zillow.com/homedetails/259-Black-Bear-Dr-Mars-Hill-NC-28754/107044068_zpid/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-12-27T06:23:38.208Z",
+    "logConstructionEvidence": "Source description identifies a log cabin with round-log walls; interior photos show them.",
+    "photo": {
+      "url": "https://photos.zillowstatic.com/fp/5b76fe7379a2279aed998e7f6bb4b7f3-uncropped_scaled_within_1536_1152.jpg",
+      "alt": "Exterior of the log cabin at 259 Black Bear Drive in Mars Hill, North Carolina",
+      "credit": "Canopy MLS / Housewell.Com Realty of North Carolina / Zillow",
+      "sourceUrl": "https://www.zillow.com/homedetails/259-Black-Bear-Dr-Mars-Hill-NC-28754/107044068_zpid/",
+      "width": 1200,
+      "height": 900,
+      "allowCropping": false,
+      "variants": []
+    }
   }
 ]
