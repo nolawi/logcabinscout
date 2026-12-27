@@ -759,6 +759,32 @@
         "land": 2,
         "interior": 3
       }
+    },
+    {
+      "id": "laurel-hollow-va",
+      "listingId": "mls:683548",
+      "headline": "Log Home Near The Blue Ridge Parkway",
+      "coverLocation": "Vesuvius, VA",
+      "photoIndexes": {
+        "cover": 1,
+        "exterior": 32,
+        "land": 33,
+        "interior": 4
+      },
+      "extraTag": "#BlueRidgeMountains"
+    },
+    {
+      "id": "trapper-ridge-wy",
+      "listingId": "zillow:111019504",
+      "headline": "Log Cabin In The Wind River Mountains",
+      "coverLocation": "Lander, WY",
+      "photoIndexes": {
+        "cover": 4,
+        "exterior": 1,
+        "land": 8,
+        "interior": 22
+      },
+      "extraTag": "#WindRiverMountains"
     }
   ]
 }
