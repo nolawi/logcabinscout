@@ -648,8 +648,12 @@
     {
       "queueId": "black-bear-drive-nc",
       "listingId": "zillow:107044068",
-      "state": "publishing",
-      "startedAt": "2026-12-27T06:25:12.292Z"
+      "state": "published",
+      "startedAt": "2026-12-27T06:25:12.292Z",
+      "publishedAt": "2026-12-27T06:25:41.570Z",
+      "mediaId": "18077373428496353",
+      "permalink": "https://www.instagram.com/p/DhcR3WhjQrA/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
