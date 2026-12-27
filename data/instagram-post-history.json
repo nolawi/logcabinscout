@@ -654,6 +654,12 @@
       "mediaId": "18077373428496353",
       "permalink": "https://www.instagram.com/p/DhcR3WhjQrA/",
       "imageCount": 4
+    },
+    {
+      "queueId": "porcupine-drive-wy",
+      "listingId": "zillow:122819119",
+      "state": "publishing",
+      "startedAt": "2026-12-27T17:52:50.884Z"
     }
   ],
   "failedAttempts": [
