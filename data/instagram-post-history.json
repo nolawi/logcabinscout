@@ -658,8 +658,12 @@
     {
       "queueId": "porcupine-drive-wy",
       "listingId": "zillow:122819119",
-      "state": "publishing",
-      "startedAt": "2026-12-27T17:52:50.884Z"
+      "state": "published",
+      "startedAt": "2026-12-27T17:52:50.884Z",
+      "publishedAt": "2026-12-27T17:53:29.745Z",
+      "mediaId": "17910666759356490",
+      "permalink": "https://www.instagram.com/p/DhdgkspITWI/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
