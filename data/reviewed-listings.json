@@ -1729,5 +1729,55 @@
       "allowCropping": false,
       "variants": []
     }
+  },
+  {
+    "id": "mls:683548",
+    "title": "268 Laurel Hollow Road",
+    "location": "Vesuvius, Virginia",
+    "price": 499000,
+    "acreage": 5,
+    "bedrooms": 3,
+    "bathrooms": 3.5,
+    "squareFeet": 2376,
+    "listingUrl": "https://www.funkhousergroup.com/property/268-laurel-hollow-road-vesuvius-va-24483/111536141/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-12-27T06:18:42.490Z",
+    "logConstructionEvidence": "Broker describes a custom-built log home near the crest of the Blue Ridge; construction materials list log.",
+    "photo": {
+      "url": "https://photos.zillowstatic.com/fp/662a729a17096eb3d25ae6aeebbedb1e-uncropped_scaled_within_1536_1152.jpg",
+      "alt": "Exterior of the log home at 268 Laurel Hollow Road in Vesuvius, Virginia",
+      "credit": "CAAR / Premier Properties / Zillow",
+      "sourceUrl": "https://www.zillow.com/homedetails/268-Laurel-Hollow-Rd-Vesuvius-VA-24483/227171042_zpid/",
+      "width": 1536,
+      "height": 1024,
+      "allowCropping": false,
+      "variants": []
+    }
+  },
+  {
+    "id": "zillow:111019504",
+    "title": "8 Trapper Ridge Trail",
+    "location": "Lander, Wyoming",
+    "price": 495000,
+    "acreage": 2.25,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 1424,
+    "listingUrl": "https://www.zillow.com/homedetails/8-Trapper-Ridge-Trl-Lander-WY-82520/111019504_zpid/",
+    "status": "active",
+    "verified": true,
+    "lastCheckedAt": "2026-12-27T06:18:42.490Z",
+    "logConstructionEvidence": "Source description identifies the primary residence as a log cabin.",
+    "photo": {
+      "url": "https://photos.zillowstatic.com/fp/dd673eeeac4c1502d3e47b44d2134a8f-uncropped_scaled_within_1536_1152.jpg",
+      "alt": "Exterior of the log cabin at 8 Trapper Ridge Trail in Lander, Wyoming",
+      "credit": "WYOMLS / Home Source Realty-Lander / Zillow",
+      "sourceUrl": "https://www.zillow.com/homedetails/8-Trapper-Ridge-Trl-Lander-WY-82520/111019504_zpid/",
+      "width": 1536,
+      "height": 864,
+      "allowCropping": false,
+      "variants": []
+    }
   }
 ]
