@@ -1804,5 +1804,30 @@
       "allowCropping": false,
       "variants": []
     }
+  },
+  {
+    "id": "mls:684454",
+    "title": "856 Salem Church Road",
+    "location": "Mount Sidney, Virginia",
+    "price": 625000,
+    "acreage": 12.86,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFeet": 3007,
+    "listingUrl": "https://www.funkhousergroup.com/property/856-salem-church-road-mount-sidney-va-24467/112594818/",
+    "status": "pending",
+    "verified": true,
+    "lastCheckedAt": "2026-12-27T06:27:30.706Z",
+    "logConstructionEvidence": "Broker describes a custom Amish-built log home from 1993; construction materials list log.",
+    "photo": {
+      "url": "https://photos.zillowstatic.com/fp/2c53dcbd1b318052f79d4018438bcb16-uncropped_scaled_within_1536_1152.jpg",
+      "alt": "Exterior of the log home at 856 Salem Church Road in Mount Sidney, Virginia, at dusk",
+      "credit": "CAAR / Massanutten Realty / Zillow",
+      "sourceUrl": "https://www.zillow.com/homedetails/856-Salem-Church-Rd-Mount-Sidney-VA-24467/107816907_zpid/",
+      "width": 1536,
+      "height": 1024,
+      "allowCropping": false,
+      "variants": []
+    }
   }
 ]
