@@ -1836,5 +1836,30 @@
     "verified": true,
     "saleStatus": "pending",
     "lastCheckedAt": "2026-12-27T06:27:30.706Z"
+  },
+  {
+    "id": "zillow:122819119",
+    "title": "44 Porcupine Drive",
+    "location": "Dubois, Wyoming",
+    "price": 699000,
+    "acreage": 2.5,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "squareFeet": 2500,
+    "propertyType": "Log cabin",
+    "listingUrl": "https://www.zillow.com/homedetails/44-Porcupine-Dr-Dubois-WY-82513/122819119_zpid/",
+    "photo": {
+      "url": "https://photos.zillowstatic.com/fp/fb9abf2bbf464995fdb4f099099a0ee4-uncropped_scaled_within_1536_1152.jpg",
+      "sourceUrl": "https://www.zillow.com/homedetails/44-Porcupine-Dr-Dubois-WY-82513/122819119_zpid/",
+      "alt": "Exterior of the log cabin at 44 Porcupine Drive in Dubois, Wyoming",
+      "credit": "WYOMLS / Gannett Realty / Zillow",
+      "width": 1536,
+      "height": 1152,
+      "allowCropping": false,
+      "variants": []
+    },
+    "verified": true,
+    "saleStatus": "active",
+    "lastCheckedAt": "2026-12-27T17:51:03.204Z"
   }
 ]

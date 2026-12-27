@@ -3039,6 +3039,59 @@
           "imageUrl": "https://photos.zillowstatic.com/fp/950e4877ac18484db8c8d9d9747afb75-uncropped_scaled_within_1536_1152.jpg"
         }
       ]
+    },
+    {
+      "id": "porcupine-drive-wy",
+      "headline": "Log Cabin In The Wyoming Pines",
+      "checkedAt": "2026-12-27T17:51:03.204Z",
+      "listing": {
+        "id": "zillow:122819119",
+        "title": "44 Porcupine Drive",
+        "location": "Dubois, Wyoming",
+        "price": 699000,
+        "acreage": 2.5,
+        "bedrooms": 2,
+        "bathrooms": 1,
+        "squareFeet": 2500,
+        "listingUrl": "https://www.zillow.com/homedetails/44-Porcupine-Dr-Dubois-WY-82513/122819119_zpid/",
+        "propertyType": "Log cabin",
+        "photo": {
+          "url": "https://photos.zillowstatic.com/fp/fb9abf2bbf464995fdb4f099099a0ee4-uncropped_scaled_within_1536_1152.jpg",
+          "alt": "Exterior of the log cabin at 44 Porcupine Drive in Dubois, Wyoming",
+          "credit": "WYOMLS / Gannett Realty / Zillow",
+          "sourceUrl": "https://www.zillow.com/homedetails/44-Porcupine-Dr-Dubois-WY-82513/122819119_zpid/",
+          "width": 1536,
+          "height": 1152,
+          "allowCropping": false,
+          "variants": []
+        },
+        "verified": true,
+        "saleStatus": "active",
+        "lastCheckedAt": "2026-12-27T17:51:03.204Z"
+      },
+      "caption": "Log Cabin In The Wyoming Pines\n\n44 Porcupine Drive · Dubois, Wyoming\n$699,000 · 2.5 acres\n2 beds · 1 bath · 2,500 sq ft\n\nhttps://www.zillow.com/homedetails/44-Porcupine-Dr-Dubois-WY-82513/122819119_zpid/\n\n#LogCabin #LogHome #CabinForSale #WyomingRealEstate #WindRiverMountains\n\nPhotos: WYOMLS / Gannett Realty / Zillow.",
+      "slides": [
+        {
+          "role": "cover",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/fb9abf2bbf464995fdb4f099099a0ee4-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://raw.githubusercontent.com/nolawi/logcabinscout/main/public/social/instagram/covers/361724e6435192a20f18.jpg"
+        },
+        {
+          "role": "exterior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/e60d89456e274ce50e06cf464a3b3acc-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/e60d89456e274ce50e06cf464a3b3acc-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "land",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/6e30625193889474df80a2bc81a78ef0-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/6e30625193889474df80a2bc81a78ef0-uncropped_scaled_within_1536_1152.jpg"
+        },
+        {
+          "role": "interior",
+          "sourceUrl": "https://photos.zillowstatic.com/fp/7801752c4f0534ba0fd60e01aaf8c7ec-uncropped_scaled_within_1536_1152.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/7801752c4f0534ba0fd60e01aaf8c7ec-uncropped_scaled_within_1536_1152.jpg"
+        }
+      ]
     }
   ]
 }

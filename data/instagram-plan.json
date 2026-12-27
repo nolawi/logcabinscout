@@ -785,6 +785,19 @@
         "interior": 10
       },
       "extraTag": "#BlueRidgeMountains"
+    },
+    {
+      "id": "porcupine-drive-wy",
+      "listingId": "zillow:122819119",
+      "headline": "Log Cabin In The Wyoming Pines",
+      "coverLocation": "Dubois, WY",
+      "photoIndexes": {
+        "cover": 1,
+        "exterior": 2,
+        "land": 33,
+        "interior": 12
+      },
+      "extraTag": "#WindRiverMountains"
     }
   ]
 }
