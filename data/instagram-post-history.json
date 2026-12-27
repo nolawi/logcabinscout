@@ -624,8 +624,12 @@
     {
       "queueId": "trapper-ridge-wy",
       "listingId": "zillow:111019504",
-      "state": "publishing",
-      "startedAt": "2026-12-27T06:21:47.258Z"
+      "state": "published",
+      "startedAt": "2026-12-27T06:21:47.258Z",
+      "publishedAt": "2026-12-27T06:22:19.674Z",
+      "mediaId": "18149817016608950",
+      "permalink": "https://www.instagram.com/p/DhcRewjjbe7/",
+      "imageCount": 4
     }
   ],
   "failedAttempts": [
